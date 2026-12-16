@@ -20,6 +20,12 @@ def build(output_dir: Path) -> Path:
     if match is None:
         raise ValueError("Missing public version in SKILL.md")
     version = match.group(1)
+    entry = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+    if "Development preview:" in entry:
+        preview = re.search(r"^Development preview: v(\d+\.\d+\.\d+-preview\.\d+)$", entry, re.M)
+        if not preview:
+            raise ValueError("Malformed development version")
+        version = preview.group(1)
     # The existing root LICENSE has extra explanatory links; preserve both texts.
     for location in (ROOT / "LICENSE", SKILL / "LICENSE"):
         license_text = location.read_text(encoding="utf-8")

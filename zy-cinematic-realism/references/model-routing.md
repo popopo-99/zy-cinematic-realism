@@ -11,6 +11,12 @@ Use one locked Scene Master and compile it into native model language. Model sel
 
 `One Scene Master, multiple native model prompts.`
 
+## Capability maintenance
+
+Use [registry](models/registry.json) as the machine-readable index. The date records the adapter evidence date, not a new render test. For a new release, a conflicting interface, or a request for current support, verify official version documentation first. Distinguish app, API and account access. If verification fails keep the last known profile and disclose the uncertainty. Never silently upgrade an explicit target.
+
+For each reviewed research item record the source and date, prior behavior, changed control, affected adapter, one minimal trial and its observed or pending result. Update the adapter, index, routing and matching regression together only when evidence supports the change. Leave unrelated models untouched. Run scripts/test_director_preview.py from the source checkout. This index does not poll services.
+
 ## Resolve the Target
 
 1. If the user names a supported model or alias, load its adapter and do not ask again.

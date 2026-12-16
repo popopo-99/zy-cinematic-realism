@@ -7,6 +7,8 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 Use for video prompts, breakdowns and shot timing. Resolve the requested medium before choosing a model. Keep unspecified video targets neutral. A model name on an input image does not select the video model.
 
+For staging choices consult [Film language](film-language.md). For a submitted result start with [Dream Critic](dream-critic.md), then use this workflow only to compile the selected repair. Do not restart diagnosis.
+
 ## Project state
 
 Read the most recently confirmed [continuity cards](continuity-cards.md). Track locked identity, wardrobe, medium, palette, screen direction, light and sound, separately from open decisions. Record revisions as old value → new value, affected beats and unchanged locks. Apply local overrides locally. Return a reusable card on request. Do not claim persistence across sessions without saved state.

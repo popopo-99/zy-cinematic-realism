@@ -1,6 +1,6 @@
 ---
 name: zy-cinematic-realism
-description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
+description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, Dream Critic (审片), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
 ---
 
 <!--
@@ -12,7 +12,7 @@ Source: https://github.com/popopo-99/zy-cinematic-realism
 
 # 造梦师 · ZY Cinematic Realism
 
-Development preview: v3.0 motion and V9 routing. Last public edition: 《造梦师 v2.7.0 — 摄影设定与解梦 / Dream Director v2.7.0 — Capture Design & Dream Decode》.
+Public edition: 《造梦师 v2.7.0 — 摄影设定与解梦 / Dream Director v2.7.0 — Capture Design & Dream Decode》.
 
 Existing v2.6 story and asset workflows remain included. Capture planning and equipment-to-visible-behavior work build on Jury's workflow contributions; see [capture-design.md](references/capture-design.md).
 
@@ -34,7 +34,11 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
+Development preview: v3.0.0-preview.2
+
 ## Mode Selection
+
+For 创意探索, alternate staging or a request to direct a scene, use [Creative Exploration](references/creative-exploration.md) and [Film language](references/film-language.md). For 审片, failure diagnosis or reviewing outputs use [Dream Critic](references/dream-critic.md) before generating a repair. For model selection or changing capabilities consult the [model registry](references/models/registry.json) with [routing](references/model-routing.md). Respect prompt-only output. Do not show internal worksheets by default.
 
 Route by deliverable before the image model gate. For moving footage, video breakdowns or timed shot plans, load [Motion Director](references/motion-director.md). For Kling 4.5 Preview, also load [Kling](references/models/kling-45.md). For a still first frame only, use the image workflow. For both, share Scene Master and compile two separate outputs. Image-only format rules apply only to the still.
 

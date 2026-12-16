@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "mj9",
+      "adapter": "midjourney-v9.md",
+      "task": "still",
+      "adapter_checked": "2026-12-16",
+      "source": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "evidence": "adapter documentation",
+      "rule": "Default MJ generation. Optional Thinking."
+    },
+    {
+      "id": "mj82",
+      "adapter": "midjourney.md",
+      "task": "still",
+      "adapter_checked": "2026-09-03",
+      "source": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "evidence": "adapter documentation",
+      "rule": "Explicit V8.2 generation and V9 Edit Model handoff."
+    },
+    {
+      "id": "kling45",
+      "adapter": "kling-45.md",
+      "task": "motion",
+      "adapter_checked": "2026-12-16",
+      "source": "https://www.ithome.com/1/041/808.htm",
+      "evidence": "release coverage",
+      "rule": "Preview. Verify controls and take the lower duration cap.",
+      "max_seconds": 45
+    },
+    {
+      "id": "gpt-image",
+      "adapter": "gpt-image-2.md",
+      "task": "still",
+      "adapter_checked": "2026-09-09",
+      "source": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "evidence": "adapter documentation",
+      "rule": "Preserve explicit GPT Image 2. Default profile 2.5."
+    },
+    {
+      "id": "seedream55",
+      "adapter": "seedream-5-5.md",
+      "task": "still",
+      "adapter_checked": "2026-11-17",
+      "source": "https://seed.bytedance.com/en/seedream5_5",
+      "evidence": "adapter documentation",
+      "rule": "Default Seedream. Check active frontend."
+    },
+    {
+      "id": "seedream50",
+      "adapter": "seedream-5-pro.md",
+      "task": "still",
+      "adapter_checked": "2026-08-29",
+      "source": "https://seed.bytedance.com/en/seedream5_0_pro",
+      "evidence": "adapter documentation",
+      "rule": "Explicit 5.0 Pro."
+    },
+    {
+      "id": "nano",
+      "adapter": "nano-banana.md",
+      "task": "still",
+      "adapter_checked": "2026-08-29",
+      "source": "https://ai.google.dev/gemini-api/docs/image-generation",
+      "evidence": "adapter documentation",
+      "rule": "Preserve the named family member."
+    }
+  ]
+}

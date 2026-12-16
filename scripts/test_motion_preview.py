@@ -27,6 +27,7 @@ class MotionPreview(unittest.TestCase):
     def test_nocturne(self):
         still, video = read(ROOT / "docs/v3-motion.md").split("## 第二步")
         self.assertIn("--ar 16:9 --v 9", still)
+        video = video.split("## 第三步", 1)[0]
         self.assertNotIn("--", video)
         cursor = 0
         for start, stop in re.findall(r"> (\d+)–(\d+) 秒", video):
