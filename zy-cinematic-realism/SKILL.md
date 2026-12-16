@@ -34,7 +34,9 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
-Development preview: v3.0.0-preview.3
+Development preview: v3.0.0-beta.1
+
+Active build: Dream Director 3.0 Beta 1 (公开测试版). The public edition above identifies the stable fallback.
 
 ## Mode Selection
 

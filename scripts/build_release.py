@@ -22,7 +22,7 @@ def build(output_dir: Path) -> Path:
     version = match.group(1)
     entry = (SKILL / "SKILL.md").read_text(encoding="utf-8")
     if "Development preview:" in entry:
-        preview = re.search(r"^Development preview: v(\d+\.\d+\.\d+-preview\.\d+)$", entry, re.M)
+        preview = re.search(r"^Development preview: v(\d+\.\d+\.\d+-(?:preview|beta)\.\d+)$", entry, re.M)
         if not preview:
             raise ValueError("Malformed development version")
         version = preview.group(1)

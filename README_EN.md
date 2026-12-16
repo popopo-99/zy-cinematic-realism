@@ -2,7 +2,9 @@
 
 # Dream Director · 造梦师
 
-**v3.0 development branch** · [MJ V9 and Kling 4.5 walkthrough (Chinese)](docs/v3-motion.md). Release downloads below still contain v2.7.0.
+**Dream Director 3.0 Beta 1 · Public test**　[Download Beta ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta1.zip) · [Install and roll back](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [Beta source](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
+
+Try MJ V9 and Kling 4.5 Preview prompting and visual review. Model testing is ongoing. Stable remains 2.7.
 
 **Turn an idea into a visual plan you can generate, revise, and continue.**
 
