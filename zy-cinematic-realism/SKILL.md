@@ -1,6 +1,6 @@
 ---
 name: zy-cinematic-realism
-description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, Dream Critic (审片), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
+description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, aesthetic direction and Dream Critic (审片、AI感、画面层次), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
 ---
 
 <!--
@@ -34,9 +34,11 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
-Development preview: v3.0.0-preview.2
+Development preview: v3.0.0-preview.3
 
 ## Mode Selection
+
+For aesthetics, art direction, perceived AI artifacts or comparing variants, consult [Aesthetic direction](references/aesthetic-direction.md). With supplied results use Dream Critic. For new work choose a perceptual goal and one supporting decision before compiling. Honor locked choices and prompt-only requests.
 
 For 创意探索, alternate staging or a request to direct a scene, use [Creative Exploration](references/creative-exploration.md) and [Film language](references/film-language.md). For 审片, failure diagnosis or reviewing outputs use [Dream Critic](references/dream-critic.md) before generating a repair. For model selection or changing capabilities consult the [model registry](references/models/registry.json) with [routing](references/model-routing.md). Respect prompt-only output. Do not show internal worksheets by default.
 
