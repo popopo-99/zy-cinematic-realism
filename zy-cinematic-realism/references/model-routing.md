@@ -23,7 +23,8 @@ Supported adapters:
 
 - `GPT Image`, `OpenAI image`, `ChatGPT 生图`, `ChatGPT Images 2.5`, `GPT Image 2.5`, `Images 2.5` → current [ChatGPT Images 2.5-compatible adapter](models/gpt-image-2.md)
 - Explicit `GPT Image 2`, `GPT-Image-2`, `gpt-image-2` → [the same adapter](models/gpt-image-2.md), retaining the requested legacy target or legacy-prompt compatibility task
-- `Midjourney`, `MJ`, `Midjourney V8`, `Midjourney V8.2`, `MJ V8.2` → [models/midjourney.md](models/midjourney.md), using V8.2 as the default target
+- MJ / Midjourney / V9 → [V9 generation](models/midjourney-v9.md). Explicit MJ V8 or V8.2 and V9 editing → [V8.2](models/midjourney.md).
+- Kling / Keling / 可灵 4.5 Preview → [motion](motion-director.md) and [Preview constraints](models/kling-45.md). Respect explicit other versions.
 - Explicit `Seedream 5.5` or `即梦 5.5` → [models/seedream-5-5.md](models/seedream-5-5.md)
 - Explicit `Seedream 5.0 Pro` or an established 5.0 Pro conversation → [models/seedream-5-pro.md](models/seedream-5-pro.md)
 - A fresh unqualified `Seedream` request, or `即梦` when the context clearly means Seedream prompting → [models/seedream-5-5.md](models/seedream-5-5.md). Preserve an established version. A frontend name alone does not verify its available model or controls.
@@ -34,7 +35,7 @@ For any other model, stay model-neutral unless reliable current documentation is
 ## Routing Heuristics
 
 - Prefer **ChatGPT Images 2.5 / GPT Image 2.5** for a structured production brief, high-fidelity image input, or conversational generation/editing in an OpenAI workflow.
-- Prefer **Midjourney V8.2** for prompt-led visual exploration, native parameterized iteration, role-specific reference workflows, and current Edit Model generation or repair.
+- Prefer **Midjourney V9** for prompt-led visual exploration, native parameterized iteration, role-specific reference workflows, and current Edit Model generation or repair.
 - Use **Seedream 5.5** for a current Seedream scene or editing brief, preserving reference roles and explicit change boundaries. Keep **Seedream 5.0 Pro** for an explicit or established 5.0 Pro workflow. Check the selected frontend before offering annotation, region, or multi-reference controls.
 - Choose the **Nano Banana family** member according to the actual frontend/model: fast iteration, general multi-reference work, or precision production. Never treat all family members as identical.
 

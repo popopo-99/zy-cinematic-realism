@@ -2,6 +2,8 @@
 
 # 造梦师 · DREAM DIRECTOR
 
+**v3.0 开发分支** · [可灵 4.5 与 MJ V9 实战](docs/v3-motion.md)。本页 v2.7.0 下载仍是旧版。
+
 **把一个念头，变成可以生成、修改和延续的视觉方案。**
 
 从故事想法、剧本节选或参考图出发，建立场景、开发视觉世界，再输出适合目标模型的 Prompt 和局部修复指令。
@@ -244,7 +246,7 @@ v2.4 尊重 **轻微 / 明确 / 强烈**；不指定时默认明确。轻微选�
 | 四模型历史图片对照 | [同一个 Scene Master 的解释](docs/model-comparison.md) |
 | 本次升级与版本历史 | [版本说明](RELEASE_NOTES.md) · [CHANGELOG](CHANGELOG.md) |
 
-支持 GPT Image 2.5（兼容明确指定的 GPT Image 2）、Midjourney V8.2、Seedream 5.5、明确指定的 Seedream 5.0 Pro、Nano Banana 和模型中立流程。适配器记录资料核对日期，实际控件以所用界面为准。
+支持 GPT Image 2.5（兼容明确指定的 GPT Image 2）、Midjourney V9 (V8.2 Edit Model)、Seedream 5.5、明确指定的 Seedream 5.0 Pro、Nano Banana 和模型中立流程。适配器记录资料核对日期，实际控件以所用界面为准。
 
 <a id="repository-structure"></a>
 <a id="validation"></a>

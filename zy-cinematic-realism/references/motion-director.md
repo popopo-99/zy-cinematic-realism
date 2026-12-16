@@ -1,0 +1,29 @@
+<!--
+Copyright (c) 2026 ZY / popopo-99
+SPDX-License-Identifier: CC-BY-NC-4.0
+-->
+
+# Motion Director
+
+Use for video prompts, breakdowns and shot timing. Resolve the requested medium before choosing a model. Keep unspecified video targets neutral. A model name on an input image does not select the video model.
+
+## Project state
+
+Read the most recently confirmed [continuity cards](continuity-cards.md). Track locked identity, wardrobe, medium, palette, screen direction, light and sound, separately from open decisions. Record revisions as old value → new value, affected beats and unchanged locks. Apply local overrides locally. Return a reusable card on request. Do not claim persistence across sessions without saved state.
+
+## Decode moving references
+
+Inspect actual footage when available. Start with a contact sheet and refine around cuts, contact, occlusion and changes in direction. Record observed timestamps, screen positions, motion relative to stable landmarks, transitions and visible changes. Separate subject motion from camera motion. Inspect audio separately or mark it unverified. Distinguish observed facts, interpretations and proposed additions. Never describe a reconstructed prompt as the original. For stills alone, do not infer observed timing. Apply [role routing](reference-role-router.md) and select 3–5 authorized transferable rules.
+
+## Build the sequence
+
+- Establish the opening and ending states. Allocate contiguous intervals from 0 to the requested duration. Each beat has an intention, one readable action, camera relationship, exit state and audible cue if requested. Respect exact user timings. Check the sum.
+- Track positions and momentum across boundaries. Show contact, load, release and recovery when weight matters. For a transformation keep one subject, a visible identity anchor and a continuous trajectory.
+- Choose impact to suit the brief. L1 uses an observational hold, L2 motivated reframing, L3 a designed reveal, L4 a readable action reversal, L5 extreme perspective or gravity shifts with a stable landmark. Avoid maximum intensity throughout. Preserve deliberate silence. A single take forbids cuts including hidden edits.
+- Distinguish a continuous generation from a continuous shot. Specify transitions only where useful. Keep dialogue verbatim with named speakers, language and room to speak. Do not add dialogue to a silent brief.
+
+## Compile and inspect
+
+Emit a concise global lock paragraph followed by chronological action prose. Keep setup controls and review notes outside the executable prompt. Prompt-only means executable text only. Strip image flags, internal labels and unrelated examples. For a still plus motion request deliver separately labeled outputs unless another format is requested.
+
+Check duration, identity, direction, repeated or missing actors, impossible camera changes and sound sync. If a trial fails, identify the earliest failing beat, change one cause and preserve the preceding exit state. If the shot is overloaded, simplify secondary effects before splitting. Never claim a render was performed without an actual result.

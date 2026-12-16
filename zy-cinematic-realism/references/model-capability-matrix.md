@@ -9,7 +9,7 @@ Verified: 2026-09-09 (OpenAI 2.5 refresh; other provider entries retain their 20
 
 | Task axis | ChatGPT Images 2.5 / GPT Image 2.5 | Midjourney | Seedream 5.0 Pro | Nano Banana family |
 |---|---|---|---|---|
-| Natural-language instruction following | Strong | Good to Strong with concise, concrete relationships in V8.2 | Strong | Strong |
+| Natural-language instruction following | Strong | Good to Strong with concise, concrete relationships in V9 | Strong | Strong |
 | Cinematic single-image generation | Strong | Strong | Strong | Strong |
 | Stylistic exploration | Good | Strong | Good | Good |
 | Multi-reference handling | Strong with explicit roles and user priorities | Strong through V8.2 Edit Model with up to four supplied references | Strong / frontend-dependent | Model-dependent; Strong on current generalist/pro members |
@@ -39,12 +39,12 @@ The current baseline emphasizes natural-language instructions, high-fidelity ima
 
 ChatGPT / Codex users receive a visual brief, not an API configuration. For API tasks, Flare favors fast high-quality generation; Sunburst favors editing precision with longer generation time. Test validated GPT Image 2 prompts unchanged first and keep legacy compatibility. See the [OpenAI adapter](models/gpt-image-2.md) for migration, capability changes, and product/API boundaries.
 
-## Midjourney V8.2 routing notes
+## Midjourney V9 routing notes
 
-- V8.2 is the default adapter for unqualified Midjourney or MJ requests; a version flag is optional, not an automatic suffix.
+- V9 is the default adapter for unqualified Midjourney or MJ requests; a version flag is optional, not an automatic suffix.
 - Image Prompts influence content, composition, and colors; Style References influence aesthetic language rather than identity; Edit Model References carry supplied people, objects, or images into V8.2 editing and recombination.
 - V8.2 Edit Model replaces Omni Reference, Character Reference, and the separate Retexture tool as the default current workflow.
-- Standard and HD generation are available. Current official limits allow aspect ratios up to 14:1 in SD and 4:1 in HD; a Transcode Lock must not be silently reshaped to fit a mode.
+- Standard and HD generation are available. Verify limits for the selected version before changing any aspect ratio.
 - Personalization and Moodboards are aesthetic controls, not scene, composition, or identity locks. Use only a profile the user supplies or confirms is active.
 - Raw, stylize, weird, seed, references, and other parameters are request-driven controls. Do not build a permanent suffix template.
 

@@ -1,6 +1,6 @@
 ---
 name: zy-cinematic-realism
-description: Develop stories, scene ideas or references into visual concepts and model-native image prompts. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
+description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
 ---
 
 <!--
@@ -12,7 +12,7 @@ Source: https://github.com/popopo-99/zy-cinematic-realism
 
 # 造梦师 · ZY Cinematic Realism
 
-Public edition: 《造梦师 v2.7.0 — 摄影设定与解梦 / Dream Director v2.7.0 — Capture Design & Dream Decode》.
+Development preview: v3.0 motion and V9 routing. Last public edition: 《造梦师 v2.7.0 — 摄影设定与解梦 / Dream Director v2.7.0 — Capture Design & Dream Decode》.
 
 Existing v2.6 story and asset workflows remain included. Capture planning and equipment-to-visible-behavior work build on Jury's workflow contributions; see [capture-design.md](references/capture-design.md).
 
@@ -35,6 +35,9 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
 ## Mode Selection
+
+Route by deliverable before the image model gate. For moving footage, video breakdowns or timed shot plans, load [Motion Director](references/motion-director.md). For Kling 4.5 Preview, also load [Kling](references/models/kling-45.md). For a still first frame only, use the image workflow. For both, share Scene Master and compile two separate outputs. Image-only format rules apply only to the still.
+
 
 Infer the mode from the request. Do not print a menu.
 
@@ -68,7 +71,7 @@ If the user requests prompt-only output, return only the requested prompt. Compl
 
 Generic `GPT Image`, `OpenAI image`, `ChatGPT 生图`, `GPT Image 2.5`, or `Images 2.5` requests use the ChatGPT Images 2.5-compatible adapter. Explicit `GPT Image 2`, `GPT-Image-2`, or `gpt-image-2` requests retain legacy compatibility. For migration, test validated prompts unchanged first; repair only evaluated failures. The Skill does not pin a ChatGPT / Codex image model or invoke an API model ID. Keep API details out of ordinary prompt output.
 
-Unqualified `Midjourney` or `MJ` routes to the current Midjourney V8.2 adapter. Treat an explicitly requested V6, V6.1, or V7 target as legacy and verify its compatibility rather than silently applying V8.2 behavior.
+Unqualified `Midjourney` or `MJ` routes to the [Midjourney V9 adapter](references/models/midjourney-v9.md) for generation. Preserve explicit V8.2. V9 edits use the V8.2 Edit Model. Treat an explicitly requested V6, V6.1, or V7 target as legacy and verify its compatibility rather than silently applying V8.2 behavior.
 
 Explicit `Seedream 5.5` uses its independent adapter. Explicit `Seedream 5.0 Pro` keeps the existing adapter. Preserve any model/version established in the conversation; only a new unqualified Seedream / 即梦 request without an established version uses 5.5. Never rename a 5.0 Pro test or result as 5.5 evidence.
 
@@ -131,7 +134,8 @@ Load only the branch required for the active mode.
 Model adapters:
 
 - [ChatGPT Images 2.5 / GPT Image 2.5, plus GPT Image 2 legacy compatibility](references/models/gpt-image-2.md)
-- [Midjourney V8.2](references/models/midjourney.md)
+- [Midjourney V9](references/models/midjourney-v9.md)
+- [Midjourney V8.2 and edits](references/models/midjourney.md)
 - [Seedream 5.5](references/models/seedream-5-5.md)
 - [Seedream 5.0 Pro — explicit version compatibility](references/models/seedream-5-pro.md)
 - [Nano Banana family](references/models/nano-banana.md)

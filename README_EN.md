@@ -2,6 +2,8 @@
 
 # Dream Director · 造梦师
 
+**v3.0 development branch** · [MJ V9 and Kling 4.5 walkthrough (Chinese)](docs/v3-motion.md). Release downloads below still contain v2.7.0.
+
 **Turn an idea into a visual plan you can generate, revise, and continue.**
 
 Start with a story, screenplay excerpt, or references. Establish the scene, develop the visual world, and compile model-native prompts and scoped repair instructions.
@@ -246,7 +248,7 @@ Model syntax can change; locked scene facts cannot change silently.
 | Historical four-model image comparison | [One Scene Master, multiple interpretations](docs/model-comparison.md) |
 | Release changes | [Release notes](RELEASE_NOTES.md#release-notes-en) · [CHANGELOG](CHANGELOG.md) |
 
-Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney V8.2, Seedream 5.5, explicit Seedream 5.0 Pro requests, Nano Banana, and model-neutral work. Adapters record when documentation was checked. Available controls depend on your current interface.
+Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney V9 (V8.2 Edit Model), Seedream 5.5, explicit Seedream 5.0 Pro requests, Nano Banana, and model-neutral work. Adapters record when documentation was checked. Available controls depend on your current interface.
 
 <a id="repository-structure"></a>
 <a id="validation"></a>

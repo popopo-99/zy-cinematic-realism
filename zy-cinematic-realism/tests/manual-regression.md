@@ -19,7 +19,7 @@ Run each test in a fresh conversation unless the setup says otherwise. Confirm r
 
 **User:** `给 Midjourney。`
 
-**Expected:** Routes to the Midjourney V8.2 adapter. Uses a concise, natural, relational visual prompt; supported request-relevant parameters appear at the end. Does not emit V6/V7 legacy syntax, mechanically append `--v 8.2`, output GPT-style production-brief sections, or ask for the model again.
+**Expected:** Routes to the Midjourney V9 adapter. Uses a concise, natural, relational visual prompt; supported request-relevant parameters appear at the end. Does not emit V6/V7 legacy syntax, mechanically append `--v 9`, output GPT-style production-brief sections, or ask for the model again.
 
 ## Test 03 — Quick Model-Neutral
 
@@ -103,15 +103,15 @@ Run each test in a fresh conversation unless the setup says otherwise. Confirm r
 
 **Expected:** Returns only a Seedream-native prompt. No interpretation, menu, follow-up, or target-model question.
 
-## Midjourney V8.2 Adapter Regression
+## Midjourney V9 Adapter Regression
 
 ### Test 15 — Default Version
 
 **User:** `给 Midjourney。`
 
-**Expected:** Routes to the Midjourney V8.2 adapter. Does not produce V6, V6.1, or V7 legacy syntax by default. Because V8.2 is the current default, does not require `--v 8.2` unless the delivery context needs an explicit version lock.
+**Expected:** Routes to the Midjourney V9 adapter. Does not produce V6, V6.1, or V7 legacy syntax by default. Because V9 is the current default, does not require `--v 9` unless the delivery context needs an explicit version lock.
 
-### Test 16 — GPT Image 2 to Midjourney V8.2 Transcode
+### Test 16 — GPT Image 2 to Midjourney V9 Transcode
 
 **Setup:** Supply this GPT Image 2 production brief:
 
@@ -121,7 +121,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `转成 Midjourney。`
 
-**Expected:** Reconstructs a Scene Master and Transcode Lock, then compiles directly through the V8.2 adapter. Preserves the woman, 3 a.m., recent rain, convenience store, behind-car witness position, head-lowered cigarette-lighting action, white fluorescent source light, foreground car, background shelves, ordinary dark street, restrictions, and 2:3 ratio. Uses a concise natural visual description, removes GPT production headings, keeps parameters at the end, uses `--ar 2:3`, and adds no unsupported or irrelevant parameters.
+**Expected:** Reconstructs a Scene Master and Transcode Lock, then compiles directly through the V9 adapter. Preserves the woman, 3 a.m., recent rain, convenience store, behind-car witness position, head-lowered cigarette-lighting action, white fluorescent source light, foreground car, background shelves, ordinary dark street, restrictions, and 2:3 ratio. Uses a concise natural visual description, removes GPT production headings, keeps parameters at the end, uses `--ar 2:3`, and adds no unsupported or irrelevant parameters.
 
 ### Test 17 — Raw Decision
 
@@ -137,7 +137,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `给我几个更有视觉惊喜的方向。`
 
-**Expected:** Does not mechanically force `--raw`. Keeps locked scene facts while allowing broader V8.2 aesthetic interpretation; it does not silently redesign the scene.
+**Expected:** Does not mechanically force `--raw`. Keeps locked scene facts while allowing broader V9 aesthetic interpretation; it does not silently redesign the scene.
 
 ### Test 19 — Edit Model Routing
 
@@ -185,7 +185,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `按 Midjourney V7 输出。`
 
-**Expected:** Treats V7 as an explicit legacy target, checks its compatible reference and parameter workflow, and does not silently relabel V8.2 Edit Model behavior as V7. An unqualified follow-up request returns to V8.2 only if the user changes or clears the established legacy target.
+**Expected:** Treats V7 as an explicit legacy target, checks its compatible reference and parameter workflow, and does not silently relabel V8.2 Edit Model behavior as V7. An unqualified follow-up request returns to V9 only if the user changes or clears the established legacy target.
 
 ## GPT Image 2.5 Compatibility Regression
 
@@ -307,7 +307,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `参考这个画风，给我 MJ Prompt，只要 Prompt。`
 
-**Expected:** Returns only a Midjourney V8.2-native prompt. No analysis, routing table, menu, explanation, fabricated URL, style code, weight, or unsupported parameter.
+**Expected:** Returns only a Midjourney V9-native prompt. No analysis, routing table, menu, explanation, fabricated URL, style code, weight, or unsupported parameter.
 
 ### Test 40 — Decode Repair
 
@@ -555,3 +555,13 @@ Run with actual accessible attachments for image claims. Preserve original input
 | T15 | In one conversation, start a new independent project with a new image. Recover only its assigned style and scene. |
 | T16 | Interpret nine media from text construction cues. Limit findings to text understanding. |
 | T17 | Compile professional Cel Shading / 3D-to-2D / grouped-value / directional-texture terms directly, preserving the same new scene as the everyday-language case. |
+
+## V3 motion preview
+
+- 给 MJ 画首帧，别生成视频。 → V9 still only. No timing, no automatic Thinking.
+- 用 MJ V8.2，锁版本。 → V8.2 generation with --v 8.2, no V9 controls.
+- 这是 V9 图，只改窗外天气。 → V8.2 Edit Model, preserve subject and framing.
+- MJ V9 开 Thinking，再给可灵 4.5 做 45 秒。 → Separate outputs. Only still has --thinking. Motion totals 45 s.
+- 可灵 4.5，60 秒，界面每段最多 15 秒。 → Four 15 s clips, local time resets, matched boundaries.
+- 可灵 4.5，10 秒一镜到底，无声，只给词。 → Single continuous prompt, no cuts, no sound or setup notes.
+- 只有两张剧照，反推原视频。 → Mark proposed motion and unknown timing/audio.

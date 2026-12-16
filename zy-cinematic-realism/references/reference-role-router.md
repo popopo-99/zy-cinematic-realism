@@ -101,7 +101,7 @@ Example: a reference uses a tiny person inside dominant architecture, while the 
 After roles are resolved, map them to the selected adapter without inventing controls:
 
 - **GPT Image 2.5:** describe each supplied image's brief-level responsibility; do not invent attachment fields or strengths.
-- **Midjourney V8.2:** choose among Image Prompt, Style Reference, Edit Model Reference, or an established Moodboard/Personalization profile according to actual user inputs. Do not fabricate URLs, codes, weights, or profiles.
+- **Midjourney V9 / V8.2:** choose among Image Prompt, Style Reference, Edit Model Reference, or an established Moodboard/Personalization profile according to actual user inputs. Do not fabricate URLs, codes, weights, or profiles.
 - **Seedream 5.0 Pro:** name base and auxiliary image roles and use regional controls only when the active interface exposes them.
 - **Nano Banana:** assign one role per image and verify the selected family member before making multi-reference or API-specific claims.
 

@@ -149,13 +149,15 @@ Dream Decode preflight:
 
 Native shapes:
 
-- **Midjourney V8.2:** concise, concrete natural visual description optimized for current V8.2 prompt understanding, preserving story, spatial, camera, light, material, and restriction relationships; append only request-relevant supported native parameters.
+- **Midjourney V9:** concise, concrete natural visual description optimized for V9 prompt understanding, preserving story, spatial, camera, light, material, and restriction relationships; append only request-relevant supported native parameters.
 - **ChatGPT Images 2.5 / GPT Image 2.5:** structured natural-language production brief with integrated constraints; explicit GPT Image 2 targets retain legacy compatibility.
 - **Seedream 5.0 Pro:** clear spatial creative brief with explicit relationships and edit regions when supplied.
 - **Seedream 5.5:** clear natural-language scene or edit brief with explicit reference roles, preserve/change boundaries, spatial relationships, and the resolved capture behavior.
 - **Nano Banana:** direct conversational generation or editing instruction with explicit preserve/change language.
 
-For Midjourney, decide between ordinary Imagine/generation and the V8.2 Edit Model before compiling. An existing-image change, selected-area repair, perspective change with reference preservation, or multi-reference recombination is an Edit Model task, not merely a shorter Imagine prompt. Because V8.2 is the current default target, omit `--v 8.2` unless the user requests a Discord-complete or version-locked prompt, or the workflow must prevent version drift.
+For Kling video, compile the Scene Master through [Motion Director](motion-director.md) and [Kling Preview](models/kling-45.md). Strip image parameter syntax.
+
+For Midjourney, decide between ordinary Imagine/generation and the V8.2 Edit Model before compiling. An existing-image change, selected-area repair, perspective change with reference preservation, or multi-reference recombination is an Edit Model task, not merely a shorter Imagine prompt. For default V9 generation omit `--v 9` unless the user requests a Discord-complete or version-locked prompt, or the workflow must prevent version drift.
 
 ## Multi-model Pack
 
