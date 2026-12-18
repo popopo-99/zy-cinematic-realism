@@ -17,6 +17,12 @@ Use [registry](models/registry.json) as the machine-readable index. The date rec
 
 For each reviewed research item record the source and date, prior behavior, changed control, affected adapter, one minimal trial and its observed or pending result. Update the adapter, index, routing and matching regression together only when evidence supports the change. Leave unrelated models untouched. Run scripts/test_director_preview.py from the source checkout. This index does not poll services.
 
+## Dispatch before model choice
+
+- An opening-frame decision uses [First Frame](first-frame.md) even when the source came from MJ. Do not ask for an output model to rank an image or assess its readiness.
+- For footage comparisons use [Dream Critic](dream-critic.md) and [Motion Review](motion-review.md). For video creation use [Motion Director](motion-director.md). Keep the video model neutral unless specified. Never inherit an input image's generator as the video target.
+- Apply the image gate below only to requested still output. With both media, compile the same accepted opening state twice. An image flag never enters a motion prompt.
+
 ## Resolve the Target
 
 1. If the user names a supported model or alias, load its adapter and do not ask again.

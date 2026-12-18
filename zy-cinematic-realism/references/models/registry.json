@@ -27,7 +27,11 @@
       "source": "https://www.ithome.com/1/041/808.htm",
       "evidence": "release coverage",
       "rule": "Preview. Verify controls and take the lower duration cap.",
-      "max_seconds": 45
+      "max_seconds": 45,
+      "limit_basis": "reported_ceiling",
+      "verify_in_client": ["duration", "frame_inputs", "resolution", "audio"],
+      "endpoint_guide": "../first-frame.md",
+      "review_guide": "../motion-review.md"
     },
     {
       "id": "gpt-image",

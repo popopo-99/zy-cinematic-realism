@@ -1,6 +1,6 @@
 ---
 name: zy-cinematic-realism
-description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, aesthetic direction and Dream Critic (审片、AI感、画面层次), motion planning, keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
+description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, aesthetic direction and Dream Critic (审片、AI感、画面层次), motion planning, first-frame selection (选首帧、首尾帧、循环), comparing takes (选片、是否上高清), keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
 ---
 
 <!--
@@ -34,9 +34,9 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
-Development preview: v3.0.0-beta.1
+Development preview: v3.0.0-beta.2
 
-Active build: Dream Director 3.0 Beta 1 (公开测试版). The public edition above identifies the stable fallback.
+Active build: Dream Director 3.0 Beta 2 (公开测试版). The public edition above identifies the stable fallback.
 
 ## Mode Selection
 
@@ -44,7 +44,12 @@ For aesthetics, art direction, perceived AI artifacts or comparing variants, con
 
 For 创意探索, alternate staging or a request to direct a scene, use [Creative Exploration](references/creative-exploration.md) and [Film language](references/film-language.md). For 审片, failure diagnosis or reviewing outputs use [Dream Critic](references/dream-critic.md) before generating a repair. For model selection or changing capabilities consult the [model registry](references/models/registry.json) with [routing](references/model-routing.md). Respect prompt-only output. Do not show internal worksheets by default.
 
-Route by deliverable before the image model gate. For moving footage, video breakdowns or timed shot plans, load [Motion Director](references/motion-director.md). For Kling 4.5 Preview, also load [Kling](references/models/kling-45.md). For a still first frame only, use the image workflow. For both, share Scene Master and compile two separate outputs. Image-only format rules apply only to the still.
+Route by deliverable before the image model gate. Use the first matching intent, chaining only requested deliverables.
+
+- Compare finished clips, diagnose a loop, decide on HD or repair video → [Dream Critic](references/dream-critic.md), then [Motion Review](references/motion-review.md). Lead with the decision. A still critique stays in the image workflow.
+- Choose or design an opening image for motion, evaluate an image's potential, or decide on an end frame → [First Frame](references/first-frame.md). A selection alone needs no model. For a still first frame only, use the image workflow after choosing the instant. Ordinary stills skip motion rules.
+- Video prompts, shot timing or moving-reference analysis → [Motion Director](references/motion-director.md). For Kling 4.5 Preview also load [Kling](references/models/kling-45.md). An unnamed video target stays neutral. For still plus video, share Scene Master and compile two separate outputs. Image-only format rules apply only to the still.
+- Keep analysis private for 只给词. For 再大胆一点, commit to one legible change in viewpoint, timing or visual scale, retaining locked style. Offer multiple options only for exploration.
 
 
 Infer the mode from the request. Do not print a menu.
@@ -68,6 +73,8 @@ Infer the mode from the request. Do not print a menu.
 - **Project Handoff** — summarize accepted project state for reuse, or restore from a user-supplied card; no automatic storage.
 
 ## Target Model Gate
+
+This gate is for still generation. Frame selection, motion and review follow the deliverable routes above.
 
 When the user wants a prompt ready for generation and the target model is unknown, ask only:
 

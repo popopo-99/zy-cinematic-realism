@@ -17,6 +17,17 @@ Read the most recently confirmed [continuity cards](continuity-cards.md). Track 
 
 Inspect actual footage when available. Start with a contact sheet and refine around cuts, contact, occlusion and changes in direction. Record observed timestamps, screen positions, motion relative to stable landmarks, transitions and visible changes. Separate subject motion from camera motion. Inspect audio separately or mark it unverified. Distinguish observed facts, interpretations and proposed additions. Never describe a reconstructed prompt as the original. For stills alone, do not infer observed timing. Apply [role routing](reference-role-router.md) and select 3–5 authorized transferable rules.
 
+## Choose motion before writing intervals
+
+For an image-led opening, apply [First Frame](first-frame.md). Treat a submitted start as the actual pose. Retain the first readable gesture and choose the end condition before adding intermediate motion. Keep a requested first act inside its final beat. Never fill leftover time by starting another act.
+
+Use [Film language](film-language.md) to decide what carries attention. Internally trace each beat as entry pose → visible cause → transfer of attention → inherited exit. If adjacent beats can be swapped without changing the result, connect them with a consequence unless the user asked for an associative montage. For a static or meditative brief the change may be a held gaze or a moving reflection.
+
+- For contact, show approach, planted support, weight and release relative to a stable surface. If the moment is muddy, move the biggest camera departure until after the transfer. A foot plants and the knee flexes before the wall rolls into a floor.
+- For a motif, let one element change function across the sequence. A paper ribbon attracts the eye, passes near the lens, then outlines a doorway. Transfer the mechanism only within authorized reference roles.
+- For a single take trace a physically continuous path through every obstruction. Preserve heading, speed and the tracked object's exit point. For an explicit loop plan the return and match motion phase, light and audio if requested. Share a scene with the ending only when that meets the brief.
+- To intensify a selected shot, change one reveal, axis or scale relationship while retaining identity, style and destination. Default to one proposal. Offer distinct alternatives via [Creative Exploration](creative-exploration.md) on request.
+
 ## Build the sequence
 
 - Establish the opening and ending states. Allocate contiguous intervals from 0 to the requested duration. Each beat has an intention, one readable action, camera relationship, exit state and audible cue if requested. Respect exact user timings. Check the sum.

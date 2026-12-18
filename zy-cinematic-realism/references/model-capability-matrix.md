@@ -54,3 +54,7 @@ ChatGPT / Codex users receive a visual brief, not an API configuration. For API 
 - Midjourney: [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), [Prompt Basics](https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics), [Parameter List](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), [Image Prompts](https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts), [Style Reference](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference), and [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model)
 - ByteDance Seed: [Seedream 5.0 Pro](https://seed.bytedance.com/en/seedream5_0_pro) and [official launch article](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro)
 - Google: [Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation)
+
+## Motion routing
+
+For [Kling 4.5 Preview](models/kling-45.md), separate reported limits in the [registry](models/registry.json) from controls in the current client and from outcomes actually observed in a take. Verify duration, frame inputs, resolution and audio individually. Unknown access stays unknown. Choose a [frame strategy](first-frame.md) by intent and review a returned take with [Motion Review](motion-review.md). Keep other video models neutral without a verified adapter.

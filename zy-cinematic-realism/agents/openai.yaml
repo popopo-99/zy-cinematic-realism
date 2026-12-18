@@ -1,4 +1,4 @@
 interface:
-  display_name: "造梦师 · Dream Director 3.0 Beta 1"
-  short_description: "从故事或参考开发画面，用口语或器材设定摄影方案，输出 Prompt 与镜头资产"
-  default_prompt: "Use $zy-cinematic-realism to develop a visual direction, resolve photographic choices from ordinary language or equipment references, prepare needed shot assets, or compile a model-native plain-text image prompt when requested."
+  display_name: "造梦师 · Dream Director 3.0 Beta 2"
+  short_description: "设计画面、选择首帧、编排镜头、编写图像与视频提示词，比较样片并精准返修"
+  default_prompt: "Use $zy-cinematic-realism to develop a visual direction, resolve photographic choices from ordinary language or equipment references, select an opening frame, plan motion, review takes, or write a model-native plain-text image prompt or timed video prompt as requested."

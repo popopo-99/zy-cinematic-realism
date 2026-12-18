@@ -2,9 +2,9 @@
 
 # 造梦师 · DREAM DIRECTOR
 
-**造梦师 3.0 Beta 1 · 公开测试版**　[下载测试版 ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta1.zip) · [安装、试用与回退](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [测试版源码](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
+**造梦师 3.0 Beta 2 · 公开测试版**　[下载测试版 ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [安装与回退](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [15 秒原创练习](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/examples/v3-motion/README.md) · [测试版源码](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
 
-新增 MJ V9、可灵 4.5 Preview 提示词适配与审片流程。实测进行中，正式版仍为 2.7。
+选首帧、设计一镜到底、比较样片，判断是否值得上高清。真实模型对照待测，正式版仍为 2.7。
 
 **把一个念头，变成可以生成、修改和延续的视觉方案。**
 

@@ -7,6 +7,8 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 Review the supplied result against the brief, approved references and [continuity cards](continuity-cards.md). If no media is accessible, label the diagnosis as a hypothesis from the user's report. Do not invent frames, sound, model settings or the original prompt.
 
+For video, apply [Motion Review](motion-review.md) within this pass. Decide what can be kept before writing a repair.
+
 For aesthetic concerns use [Aesthetic direction](aesthetic-direction.md). First establish what should remain untouched. If the observed feature supports the intended effect, preserve it. When evidence is missing, offer a discriminating check before suggesting a fix.
 
 1. Inspect a still at composition and detail scales. For video sample beginning, turn and end, then bracket a suspected failure with adjacent frames. Record observed time, position and visible discrepancy. If only sparse frames are available report a range, not a precise first failure. Check audio separately when available. Preserve unknowns.

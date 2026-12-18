@@ -65,7 +65,27 @@ def build(output_dir: Path) -> Path:
     return target
 
 
+def verify_download(built: Path, download: Path) -> None:
+    """Compare ZIP members independently of the local zlib version."""
+    digest = hashlib.sha256(download.read_bytes()).hexdigest()
+    expected = f"{digest}  {download.name}\n"
+    if download.with_suffix(".zip.sha256").read_text(encoding="utf-8") != expected:
+        raise ValueError("Published checksum or filename does not match")
+    with zipfile.ZipFile(built) as source, zipfile.ZipFile(download) as published:
+        names = source.namelist()
+        if sorted(names) != sorted(published.namelist()):
+            raise ValueError("Published file list differs from build")
+        for name in names:
+            if source.read(name) != published.read(name):
+                raise ValueError(f"Published content differs: {name}")
+    print(f"Verified {download.name}: {len(names)} entries, SHA256 {digest}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "dist")
-    build(parser.parse_args().output_dir.resolve())
+    parser.add_argument("--verify-download", type=Path)
+    args = parser.parse_args()
+    result = build(args.output_dir.resolve())
+    if args.verify_download:
+        verify_download(result, args.verify_download)

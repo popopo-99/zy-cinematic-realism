@@ -1,5 +1,12 @@
 # Changelog
 
+## Dream Director 3.0 Beta 2 — 2026-12-18 · Public workflow preview
+
+- Choose opening frames and endpoint controls by intent. Protect contact before a large camera move.
+- Compare takes by event, isolate one repair and check loop seams before moving to HD.
+- Add a 15-second original exercise, retain the 45-second reconstruction and document pending live trials.
+- Share the installation name with 2.7 and Beta 1. Back up before replacing. See [installation](docs/beta.md).
+
 ## v2.7.0 — Capture Design & Dream Decode
 
 - **Camera & Lens Arsenal.** 53 indexed photography terms, sourced camera and lens cards, film and scene methods, and conversational photography guidance share one Capture Design in the Scene Master. Source scope, accepted locks and parameter dependencies carry through the existing workflows.

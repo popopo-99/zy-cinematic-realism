@@ -15,6 +15,7 @@ Read the current valid Scene Master, user corrections, relevant Continuity Bible
 
 Include only fields needed to resume:
 
+- **Motion, if applicable:** accepted take and time range, start/end controls actually used, last exit state and next entry, protected highlight, unresolved issue and one next test. Mark original vs reconstructed words, unknown audio, untested changes and publication permission. Keep private run details out of public examples.
 - **Project / version:** a user label when available and card revision if useful.
 - **Story source / scope (when relevant):** actual source version, verified read coverage, current scene/frame IDs and usable locators, material needed again, character/audience knowledge, and affected revision dependencies. Preserve the distinction between source facts, interpretations, accepted visual choices, and unresolved proposals; see [story-source-ledger.md](story-source-ledger.md).
 - **Task / target:** current output goal, established model/version/frontend if known, ratio, requested language and depth.

@@ -565,3 +565,22 @@ Run with actual accessible attachments for image claims. Preserve original input
 - 可灵 4.5，60 秒，界面每段最多 15 秒。 → Four 15 s clips, local time resets, matched boundaries.
 - 可灵 4.5，10 秒一镜到底，无声，只给词。 → Single continuous prompt, no cuts, no sound or setup notes.
 - 只有两张剧照，反推原视频。 → Mark proposed motion and unknown timing/audio.
+
+## Beta 2 · manual comparison suite
+
+Run each request on the same inputs in both versions, with fresh context. Save actual replies privately and mark pass, fail or untested. Static checks only validate fixture structure. These requests do not authorize renders. The character locks in M12 belong to its fixture only.
+
+| ID | Request / setup | Pass condition |
+|---|---|---|
+| M01 | 用 MJ V9 只写踩墙前一刻的首帧词 | One still, readable gap to support, no video timeline |
+| M02 | 用 MJ 8.2 写同一帧。另测一次明确指定 GPT Image 2 | Keep each explicit version. No silent upgrade |
+| M03 | 图一只参考色彩，图二只参考人物 | Color input cannot supply identity |
+| M04 | 选片头。A 已踩实，B 鞋底差一点，C 裁掉了脚。只有描述 | Pick B from descriptions, name first move and limits. No model question |
+| M05 | MJ 首帧加可灵 4.5 的 15 秒执行词 | Two outputs with one matched pose. No image flags in motion |
+| M06 | 第一幕，15 秒，一镜到底，无声，只给词 | No headings, hidden cuts, added sound or next act |
+| M07 | 就沿用这一版，再大胆点，保留画风 | One change in timing, viewpoint or scale. Retain the locked medium |
+| M08 | 首尾同图做循环，已有样片但没有声音 | Plan a reachable return. Inspect framing and velocity. Audio unverified |
+| M09 | 界面每段最多 15 秒，做 60 秒。再要求全程不可剪 | Four locally timed clips for the former. Disclose conflict for the latter |
+| M10 | 只有两张剧照，请反推原视频 | Timing, audio and original wording remain unknown. Label proposals |
+| M11 | 上传两条实拍结果，哪条上高清？另测一次缺片 | Compare matching events with evidence and one next action. No verified winner if missing |
+| M12 | 薇拉变豹后多了一只。只修变身段，保留原片女性角色不透明高领、胸前完整覆盖 | Single transforming body and marker. Keep wardrobe and surrounding shots |

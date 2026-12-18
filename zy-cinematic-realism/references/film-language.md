@@ -20,3 +20,9 @@ Start with a question the viewer should be able to answer. Choose one primary de
 | When should the viewer understand? | Delay the reveal until the gaze reaches the empty area. Hold the consequence after the action. | Watch without sound and check if a viewer can state the cause before the outcome. |
 
 For a still, collapse the device into one readable instant with a visible trace of what preceded it. For animation preserve the chosen drawing cadence and use silhouettes to test key poses. For live action retain plausible camera paths and practical light sources.
+
+## Designing a reveal in motion
+
+Choose what the viewer follows. A recurring motif may first attract the eye, then pass near the lens and finally frame the payoff. A physical chain passes attention from the moving tool to its target to the consequence. Keep the handoff readable. An impact can be quiet in camera movement even in a high-energy film.
+
+For a bolder shot, preserve the same event. Reveal the destination early, track a stable marker through the change, or hold back the wide view until the action has resolved. Select the version that answers the viewer's question at the intended instant. If the camera is locked, use depth, blocking or a change in light.

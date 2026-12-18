@@ -11,6 +11,8 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 The Scene Master is the source of truth for scene facts. It is an internal structure unless the user explicitly requests it. When Dream Decode is active, Decoded Visual Grammar is a separate compiler input; do not merge reference-derived style behavior into scene facts.
 
+For a still designed to move, choose the [opening state](first-frame.md) first. When both media are requested, export its visible blocking, open space and locks to [Motion Director](motion-director.md). If an actual generated still is supplied later, reconcile visible deviations before writing action. Keep model flags, image-edit syntax and technical worksheet labels out of motion prose.
+
 ## Scene Master Schema
 
 - **Fixed Facts:** user-supplied era, place, people, event, mood, time, weather, ratio, model, and restrictions.

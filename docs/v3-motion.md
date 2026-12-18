@@ -1,17 +1,22 @@
 # 造梦师 3.0 开发预览 · 一张首帧如何带出 45 秒追逐
 
+第一次试用可从 [15 秒原创练习](examples/v3-motion/README.md) 开始。
+
 本例根据《第七号夜曲》成片重建，未用新版重新生成。时间段是建议，画面观察点来自成片。先看 00:05 和 00:07 的窗框方向，再对照 00:15 的黑豹、00:27 的白发束和 00:37 的钟面。
 
 ## 第一步，确定首帧
 
 已有原图直接沿用。重新构思时可以给 MJ V9 以下指令。黑白两人的距离留给第一个动作。
 
+<!-- still:start -->
 > 1990s American hand-painted cel animation, Dark Deco city in rain, Vera at upper left diving toward a silver-haired rival in a white coat at lower right. Vera has bronze skin, slick black hair with one ivory streak, opaque black jacket zipped to the throat fully covering the chest. Open diagonal gap between the two figures, steep view down converging façades, violet shadows and amber windows --ar 16:9 --v 9
+<!-- still:end -->
 
 ## 第二步，给可灵 4.5 Preview 一张首帧
 
 选择横屏 16:9，45 秒，尾帧留空。若有样片选项，先检查动作再做高清。以下是一条多镜头提示词。
 
+<!-- motion:start -->
 > 延续首帧的美式手绘赛璐珞画风，深紫雨夜，纯黑阴影，暖金窗光。薇拉古铜肤色，黑发一束象牙白，不透明黑夹克拉至领口，胸前完整覆盖。对手银白短发、白色长外套。全程无对白，雨声贯穿。
 >
 > 0–9 秒。贴着薇拉肩后向右下俯冲。白衣人迎面翻身，两人短暂接触后分开。摄影机顺肩线翻转，让竖直窗格逐渐变为脚下跑道。薇拉屈膝蹬墙，追向亮窗。
@@ -23,6 +28,7 @@
 > 29–37 秒。拉远交代列车与钟楼的距离。两人跃入机械层，轮齿依次遮挡前景。沿传动轴推向发光的圆形钟面，机械声停半拍。
 >
 > 37–45 秒。薇拉再次化豹，与白衣人冲破钟面。切侧面远景，黑白身影向右飞出，金屑留在身后。撞击声衰减，只剩风雨。
+<!-- motion:end -->
 
 ## 第三步，一次修一个问题
 
