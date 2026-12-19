@@ -23,6 +23,8 @@ For a still, collapse the device into one readable instant with a visible trace 
 
 ## Designing a reveal in motion
 
+For a relay, give each receiver a visible waiting state. Let the cue reach the first receiver before the next one responds. A shared shot can establish direction. With cuts allowed, adjacent shots can echo a contour, motion or pause across materials. Keep a tiny final response legible at delivery size if required. For a mood piece, permit stillness without inventing a trigger.
+
 Choose what the viewer follows. A recurring motif may first attract the eye, then pass near the lens and finally frame the payoff. A physical chain passes attention from the moving tool to its target to the consequence. Keep the handoff readable. An impact can be quiet in camera movement even in a high-energy film.
 
 For a bolder shot, preserve the same event. Reveal the destination early, track a stable marker through the change, or hold back the wide view until the action has resolved. Select the version that answers the viewer's question at the intended instant. If the camera is locked, use depth, blocking or a change in light.

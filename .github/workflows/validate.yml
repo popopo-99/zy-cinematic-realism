@@ -21,5 +21,5 @@ jobs:
         run: python -B scripts/validate_skill.py
       - name: Run regression and preview tests
         run: python -B -m unittest discover -s scripts -p 'test_*.py'
-      - name: Compare the public Beta 2 download with a fresh build
-        run: python -B scripts/build_release.py --verify-download downloads/DreamDirector-3.0-Beta2.zip
+      - name: Compare the public Beta 3 download with a fresh build
+        run: python -B scripts/build_release.py --verify-download downloads/DreamDirector-3.0-Beta3.zip

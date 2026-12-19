@@ -2,9 +2,9 @@
 
 # Dream Director · 造梦师
 
-**Dream Director 3.0 Beta 2 · Public test**　[Download Beta ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [Install and roll back](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [15-second exercise](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/examples/v3-motion/README.md) · [Beta source](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
+**Dream Director 3.0 Beta 3 · Public test**　[Download Beta ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta3.zip) · [Install and roll back](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [15-second exercise](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/examples/v3-motion/README.md) · [Beta source](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
 
-Choose an opening, plan a continuous shot and compare takes before HD. Live model trials are pending. Stable remains 2.7.
+Turn art direction into motion. Separate storyboards from opening frames, check prop identity and reactions, then decide which take to keep and whether HD is warranted. [Seven exercises](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta3-cases.md) · Stable remains 2.7.
 
 **Turn an idea into a visual plan you can generate, revise, and continue.**
 

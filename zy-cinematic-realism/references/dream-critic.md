@@ -7,14 +7,14 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 Review the supplied result against the brief, approved references and [continuity cards](continuity-cards.md). If no media is accessible, label the diagnosis as a hypothesis from the user's report. Do not invent frames, sound, model settings or the original prompt.
 
-For video, apply [Motion Review](motion-review.md) within this pass. Decide what can be kept before writing a repair.
+For video, apply [Motion Review](motion-review.md) within this pass. Keep the original brief as the yardstick. Separate a usable shot from a recommendation to spend. When a visible event is being used to infer intent, describe what remains ambiguous. If there is no supported failure, skip the repair and retain the best state.
 
 For aesthetic concerns use [Aesthetic direction](aesthetic-direction.md). First establish what should remain untouched. If the observed feature supports the intended effect, preserve it. When evidence is missing, offer a discriminating check before suggesting a fix.
 
 1. Inspect a still at composition and detail scales. For video sample beginning, turn and end, then bracket a suspected failure with adjacent frames. Record observed time, position and visible discrepancy. If only sparse frames are available report a range, not a precise first failure. Check audio separately when available. Preserve unknowns.
 2. Rank by broken user locks, unreadable action, then polish. Keep deliberate stylization. Separate evidence from a likely explanation and a competing explanation. When a shot already passes, preserve it.
 3. Pick the earliest supported cause. Consult [Film language](film-language.md). For stills use [Result Repair](result-repair.md). For motion keep prior exit and next entry states, revise only the affected beat through [Motion Director](motion-director.md). Editing text does not guarantee a local rerender.
-4. Deliver the observation, one proposed change, a copyable replacement clause and a visible pass condition. For prompt-only return just the repair prompt. Retain model, input and seed when supported for an A/B comparison. Never claim a test passed without a new sample.
+4. For a supported repair, deliver the observation, one proposed change, a copyable replacement clause and a visible pass condition. For prompt-only return just the repair prompt. Retain model, input and seed when supported for an A/B comparison. Never claim a test passed without a new sample.
 
 | Symptom | Isolate before revising | Verify |
 |---|---|---|

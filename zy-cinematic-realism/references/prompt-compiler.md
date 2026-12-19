@@ -13,6 +13,8 @@ The Scene Master is the source of truth for scene facts. It is an internal struc
 
 For a still designed to move, choose the [opening state](first-frame.md) first. When both media are requested, export its visible blocking, open space and locks to [Motion Director](motion-director.md). If an actual generated still is supplied later, reconcile visible deviations before writing action. Keep model flags, image-edit syntax and technical worksheet labels out of motion prose.
 
+For a moving shot or a local motion repair, check each action verb against the allowed changes in [Continuity](continuity-cards.md). Resolve a collision by changing only the offending path or verb. Preserve the requested effect, preceding exit and following entry. An attached graphic can rush across connected surfaces. An explicitly authorized change of medium can lift it off. Keep both branches out of ordinary still prompts. A change-only request outputs the requested span, without a new scene or setup instructions.
+
 ## Scene Master Schema
 
 - **Fixed Facts:** user-supplied era, place, people, event, mood, time, weather, ratio, model, and restrictions.

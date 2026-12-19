@@ -91,13 +91,14 @@ class MotionPreview(unittest.TestCase):
     def test_manual_fixtures(self):
         text = read(SKILL / "tests/manual-regression.md")
         self.assertEqual(re.findall(r"^\| M(\d+) \|", text, re.M),
-                         [f"{n:02d}" for n in range(1, 13)])
+                         [f"{n:02d}" for n in range(1, 29)])
 
     def test_public_version(self):
-        self.assertIn("Development preview: v3.0.0-beta.2", read(SKILL / "SKILL.md"))
-        self.assertIn("3.0 Beta 2", read(SKILL / "agents/openai.yaml"))
+        self.assertIn("Development preview: v3.0.0-beta.3", read(SKILL / "SKILL.md"))
+        self.assertIn("3.0 Beta 3", read(SKILL / "agents/openai.yaml"))
         for path in ("README.md", "README_EN.md", "docs/beta.md"):
-            self.assertIn("beta/downloads/DreamDirector-3.0-Beta2.zip)", read(ROOT / path))
+            self.assertIn("beta/downloads/DreamDirector-3.0-Beta3.zip)", read(ROOT / path))
+        self.assertIn("DreamDirector-3.0-Beta2.zip)", read(ROOT / "docs/beta.md"))
         self.assertIn("DreamDirector-3.0-Beta1.zip)", read(ROOT / "docs/beta.md"))
 
 

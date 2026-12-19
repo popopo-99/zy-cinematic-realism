@@ -172,7 +172,7 @@ def main() -> int:
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"Static Skill validation passed: v2.7.0 candidate, {len(director_files)} directors, retained Story/Asset/Dream Decode resources, Capture Design, dynamic camera-language contracts and guided Capture/Jury still resources, Seedream adapters, {len(cases)} preserved image-level manual specifications, README anchors, and local links.")
+    print(f"Static Skill validation passed: v2.7.0 stable contracts, {len(director_files)} directors, retained Story/Asset/Dream Decode resources, Capture Design, dynamic camera-language contracts and guided Capture/Jury still resources, Seedream adapters, {len(cases)} preserved image-level manual specifications, README anchors, and local links.")
     if args.allow_sparse:
         print("Sparse checkout mode: absent reference targets are accepted only when marked skip-worktree in the Git index.")
     print("Image generation and human scoring: NOT AUTOMATICALLY VERIFIED.")

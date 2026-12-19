@@ -19,6 +19,8 @@ After role assignment, run [medium-router.md](medium-router.md) for each image. 
 
 Never treat every uploaded image as a style reference, and never let the presence of an image overwrite explicit scene facts.
 
+For moving work, describe a lead and supporting reference by the decisions each owns. Never infer numeric weights from that hierarchy. A board may supply framing or action order without becoming an upload. Allocate actual endpoints through [First Frame](first-frame.md). A color-only reference cannot import a moving motif, prop or person.
+
 ## Role Vocabulary
 
 Assign one primary role per image when possible. Combine roles only when the user clearly asks one image to control more than one dimension.

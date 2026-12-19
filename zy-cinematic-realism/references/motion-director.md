@@ -28,6 +28,14 @@ Use [Film language](film-language.md) to decide what carries attention. Internal
 - For a single take trace a physically continuous path through every obstruction. Preserve heading, speed and the tracked object's exit point. For an explicit loop plan the return and match motion phase, light and audio if requested. Share a scene with the ending only when that meets the brief.
 - To intensify a selected shot, change one reveal, axis or scale relationship while retaining identity, style and destination. Default to one proposal. Offer distinct alternatives via [Creative Exploration](creative-exploration.md) on request.
 
+## Make the artwork carry the event
+
+When the art leads, take one authorized rule from [Dream Decode](dream-decode.md). Use the actual silhouette, support, negative space or material response to choose movement. For example, in a cut-paper harbor a folded sail catches the wind, its crease opens and the shadow uncovers a waiting boat. Keep the visible crease through the reveal. Skip this device if the user requested only an edit to timing or a quiet hold.
+
+For causal stories, decide what must be visible before writing intervals. Show the cue, leave a perceptible response and keep the consequence on screen. For a decision, give the character time to notice the cue before acting. For a relay, keep the next receiver at rest until its turn. Same-frame interaction and a matched action across permitted cuts are both viable. For silence, the picture must carry the required beat. Never turn a required ending into an optional flourish after seeing a weak result.
+
+Before emitting text, trace the most fragile change against the [moving-shot constraints](continuity-cards.md). Resolve conflicting verbs locally. Write the path over connected surfaces when an image must stay attached. Preserve a deliberate break in attachment when explicitly requested. Use the medium's own mechanics, such as a rigid hinge opening where a soft shape would stretch. For a partial rewrite, return the changed interval alone in the requested form.
+
 ## Build the sequence
 
 - Establish the opening and ending states. Allocate contiguous intervals from 0 to the requested duration. Each beat has an intention, one readable action, camera relationship, exit state and audible cue if requested. Respect exact user timings. Check the sum.

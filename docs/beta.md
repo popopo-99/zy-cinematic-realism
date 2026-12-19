@@ -1,33 +1,39 @@
-# 造梦师 3.0 Beta 2 · 公开试用
+# 造梦师 3.0 Beta 3 · 公开试用
 
-[下载安装包](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [SHA-256](../downloads/DreamDirector-3.0-Beta2.zip.sha256) · [15 秒原创练习](examples/v3-motion/README.md) · [45 秒成片复盘](v3-motion.md)
+[下载安装包](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta3.zip) · [SHA-256](../downloads/DreamDirector-3.0-Beta3.zip.sha256) · [七个试用场景](beta3-cases.md) · [15 秒原创练习](examples/v3-motion/README.md) · [45 秒成片复盘](v3-motion.md)
 
-这一版可以帮你选首帧、设计镜头、决定是否需要尾帧，再比较两条成片，找出值得保留和需要修改的地方。兼容此前的出图工作流。当前开放的是提示词与审片工作流，真实模型对照待测。生成服务、账号和积分另备。
+这一版把参考图中的形状、材质与构图写成动作。它能区分给导演看的分镜和真正要上传的首帧，也会分别回答“哪条值得留”和“是否值得上高清”。沿用出图、局部精修和影片提示词工作流。生成服务、账号和积分另备。
 
 ## 安装与回退
 
-1. 下载上方单独的 ZIP，保持压缩状态。支持导入 Skill ZIP 的客户端可以直接导入。手动安装时只复制解压后的 `zy-cinematic-realism` 完整目录。源码安装选 `beta` 分支的同名子目录。
-2. 2.7、Beta 1 和 Beta 2 共用调用名。已安装旧版时先备份，使用独立环境或替换整个旧目录，避免混合安装。重新加载后查看 `SKILL.md` 中的 `Development preview: v3.0.0-beta.2`。
-3. 要回退，移除新版并恢复备份，或安装 [Beta 1](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta1.zip) 或 [2.7 正式版](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0)。
+1. 使用上方的独立 ZIP。支持导入 Skill ZIP 的客户端可以直接导入。手动安装时复制解压后的整个 `zy-cinematic-realism` 目录。源码安装选 `beta` 分支的同名子目录。
+2. 2.7 与各测试版共用调用名。先备份当前目录，再整体替换，避免两版内容混用。重新加载后，核对 `SKILL.md` 中的 `Development preview: v3.0.0-beta.3` 和显示名“造梦师 · Dream Director 3.0 Beta 3”。文件中的 2.7 标注指正式版。
+3. 回退时恢复备份，或重新安装 [Beta 2](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [Beta 1](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta1.zip) · [2.7 正式版](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0)。
 
-## 第一次试用，不需要生成积分
+## 三道不需要生成积分的试用题
 
-> 用造梦师帮我选一张做 15 秒片头。同一个人物沿玻璃外墙下坠，接下来要踩墙奔跑。A 已经踩实，B 鞋底离右侧窗框还有一小段，C 裁掉了脚。只有这些文字描述，直接选一张并说清第一步动作。
+**首帧怎么放**
 
-预期选 B，说明依据来自文字描述。接着发下面这句。
+> 造梦师，我有一张竖排三格分镜。上格是电车，中格是几张朝它望去的脸，下格是俯视高架。入口只有首尾帧，第一帧必须满屏电车。该怎么放？只给操作。
 
-> 沿用 B。可灵 4.5，竖屏 15 秒，只用首帧，一镜到底，无声。踩稳后让墙变成脚下的跑道，更大胆一点。只给执行词。
+单独再试“第一帧就要同时出现这三格，随后中格展开”。两次的首帧选择应当不同。
 
-检查能否看清先承重、后翻转，整段没有暗切、额外对白、MJ 参数或解释。要求拆解时再看 [首帧与完整候选词](examples/v3-motion/README.md)。
+**让风格决定动作**
 
-## 带两条原创样片试用
+> 我有一幅套色木刻，折帆上是很密的平行线。只改风吹过船帆、帆影露出小船这两秒，保留墨色。只给动作词。
 
-> 这两版哪条值得上高清？按同一个动作对齐。说出时间、保留的精彩瞬间和一个下一步。没有听到声音就标明未核。
+检查画面里哪部分发生了变化，线条和折痕怎样延续。只要执行词时不应多出分析表。
 
-反馈时请写明版本、客户端、输入模式、预期与实际表现。只附自己有权公开的材料，去掉账号、隐私与未公开项目内容。
+**决定是否追加费用**
+
+> 前景两台机器先后打开了下颌，最后一个远处的动作在手机上只剩一小团白汽。客户要静音播放，还必须看出动作传到了远处。能付费上高清吗？
+
+先看现片能否满足要求。另测所有必要动作都已复核、交付只差像素的情况。应能给出不同的花费建议。
+
+反馈时说明版本、入口、预期以及实际差异。仅附自己有权公开的内容，去掉账号、私链和未发布素材。测试范围见[验证说明](beta3-cases.md#validation)。
 
 ## English
 
-Install the standalone ZIP above or copy only the `zy-cinematic-realism` folder from `beta`. Back up the existing folder and replace it as a unit. Stable and both betas use the same name. Reload and verify `v3.0.0-beta.2` in SKILL.md. Restore the backup or use either older download above to roll back.
+Use the standalone ZIP or copy only the complete `zy-cinematic-realism` folder from the `beta` branch. Back up the previous installation and replace the folder as a unit. Reload the client and check for `Development preview: v3.0.0-beta.3` in SKILL.md. Restore the backup or use the Beta 2 link above to roll back.
 
-Try “Choose the best opening for a wall run. A has planted the foot, B is about to plant and C crops out the foot. Use only these descriptions.” Then ask for a silent, continuous 15-second shot in which the wall becomes the floor. Check for a readable foot plant and an unbroken turn. External rendering and credits are separate. Live comparison trials are pending.
+Try the same storyboard twice. Ask for a full-screen opening, then a deliberate three-panel opening. The input recommendation should change. For a silent film, check that a required distant reaction is visible on a phone before spending on HD. Rendering is separate.

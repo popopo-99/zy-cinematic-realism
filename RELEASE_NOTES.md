@@ -2,6 +2,10 @@
 
 造梦师 v2.7.0 · 摄影设定与解梦
 
+> **独立测试分支 · 3.0 Beta 3**　从分镜选可用的首帧，从画风写出动作，按故事目标决定是否值得付费重生。[下载与回退](docs/beta.md) · [七个试用场景](docs/beta3-cases.md)。与下方 2.7 正式版共用调用名，切换前请备份。
+>
+> **Beta 3 preview**　[Install or roll back](docs/beta.md). The stable release below remains 2.7.
+
 [安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256) · [中文安装指南](docs/getting-started.md) · [English installation guide](docs/getting-started_EN.md)
 
 ## 本次升级

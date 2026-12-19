@@ -1,6 +1,6 @@
 ---
 name: zy-cinematic-realism
-description: Develop stories, scene ideas or references into visual concepts and model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling), creative exploration, aesthetic direction and Dream Critic (审片、AI感、画面层次), motion planning, first-frame selection (选首帧、首尾帧、循环), comparing takes (选片、是否上高清), keyframe analysis and shot timing. Use for cinematic creation, plain-language photography guidance, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual asset preparation and result repair. Infer helpful depth without requiring a beginner/expert mode choice; preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
+description: Develop stories, art references and results into visual concepts, model-native image prompts and Kling 4.5 Preview video prompts (可灵, Keling). Use for creative exploration, aesthetic direction, Dream Critic (审片、AI感、画面层次), visual storytelling (画风驱动动作、因果、道具连续性), first-frame selection (分镜图、首尾帧、循环), comparing takes (选片、是否上高清), keyframes and timing. Covers cinematic creation, plain-language photography, camera/lens/focal-length selection, sourced equipment and film-shot lookup, Dream Decode, continuity, visual assets and repair. Preserve non-photographic media. Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney, Seedream 5.5, explicit Seedream 5.0 Pro, Nano Banana and model-neutral prompts.
 ---
 
 <!--
@@ -34,9 +34,9 @@ For photographic work, keep one optional **Capture Design / 摄影设定** insid
 
 Before compiling photographic work, apply [Capture Strategy Selection](references/capture-design.md#capture-strategy-selection) within the current Capture Design. Use the input, change scope and accepted preservation boundaries to select the generation path, and carry the same locks into repair.
 
-Development preview: v3.0.0-beta.2
+Development preview: v3.0.0-beta.3
 
-Active build: Dream Director 3.0 Beta 2 (公开测试版). The public edition above identifies the stable fallback.
+Active build: Dream Director 3.0 Beta 3 (公开测试版). The public edition above identifies the stable fallback.
 
 ## Mode Selection
 
@@ -45,6 +45,8 @@ For aesthetics, art direction, perceived AI artifacts or comparing variants, con
 For 创意探索, alternate staging or a request to direct a scene, use [Creative Exploration](references/creative-exploration.md) and [Film language](references/film-language.md). For 审片, failure diagnosis or reviewing outputs use [Dream Critic](references/dream-critic.md) before generating a repair. For model selection or changing capabilities consult the [model registry](references/models/registry.json) with [routing](references/model-routing.md). Respect prompt-only output. Do not show internal worksheets by default.
 
 Route by deliverable before the image model gate. Use the first matching intent, chaining only requested deliverables.
+
+For motion work, carry the user's original success condition from planning to review. Separate required outcomes from optional flourishes before judging a result. With visual references, keep board panels separate from upload slots and let a permitted shape, material or color determine the action. For a cause and response, keep their order observable. For “能上高清吗”, distinguish the take worth saving from authorization or readiness to render. Use the relevant route below once. Keep these checks internal for prompt-only requests. Never create images or launch renders when asked only for wording or instructions.
 
 - Compare finished clips, diagnose a loop, decide on HD or repair video → [Dream Critic](references/dream-critic.md), then [Motion Review](references/motion-review.md). Lead with the decision. A still critique stays in the image workflow.
 - Choose or design an opening image for motion, evaluate an image's potential, or decide on an end frame → [First Frame](references/first-frame.md). A selection alone needs no model. For a still first frame only, use the image workflow after choosing the instant. Ordinary stills skip motion rules.

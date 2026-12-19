@@ -1,5 +1,12 @@
 # Changelog
 
+## Dream Director 3.0 Beta 3 — 2026-12-20 · Public workflow preview
+
+- Map boards, single images and intentional split screens to the actual input controls.
+- Carry an authorized visual rule into action. Track surface contact, changes of medium, prop orientation and reactions.
+- Preserve the original goal when comparing takes. Distinguish evidence of an event from an inferred motive and separate retention from HD advice.
+- Add sixteen paired-response test briefs, seven [practice scenarios](docs/beta3-cases.md) and [rollback instructions](docs/beta.md). No new rendering service or mandatory controls.
+
 ## Dream Director 3.0 Beta 2 — 2026-12-18 · Public workflow preview
 
 - Choose opening frames and endpoint controls by intent. Protect contact before a large camera move.

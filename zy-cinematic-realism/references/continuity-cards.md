@@ -13,6 +13,10 @@ When a series uses Dream Decode, keep the Continuity Bible and Decode Card as co
 
 Carry forward the last visible frame's screen side, heading, contact or support, momentum, spatial landmark and sound tail when known. Keep character markers and wardrobe tied to the project. A cut may change viewpoint while preserving the geography. For a transformation track the same body through one load-bearing point and a visible marker. At an occlusion record where the subject must emerge. For a loop compare final exit to initial entry as well. Update affected beats only.
 
+For a prop, mark the identifying feature at its last clear view, at the change, and when it reappears. Distinguish object-relative handedness from screen direction after a turn. If a front view must face screen right, check that specific view. A silhouette may be legible without proving an exact orientation. In wide shots use outline and placement, in close-ups check junctions and material. Do not require invisible detail.
+
+For a flat element, identify its support through each boundary. A painted mark traveling onto a sleeve crosses the seam while remaining attached. If the user explicitly wants one figure to peel free, give that figure a release point and keep everyone else's original medium. Distinguish a second cast shadow from a continuation of a painted edge.
+
 ## Bible Schema
 
 ### Project

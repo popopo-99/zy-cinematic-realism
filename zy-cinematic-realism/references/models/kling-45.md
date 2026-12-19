@@ -17,6 +17,10 @@ For setup advice, record only the controls actually visible or reported by the u
 4. If audio is available separate ambience, contact sounds and spoken lines. Otherwise keep sound notes for post-production. Never invent a voice reference or fake a generated track.
 
 
+## Boards and input limits
+
+When the client offers only first and last frames, allocate no intermediate uploads. Use [First Frame](../first-frame.md) to decide whether the uploaded artwork itself belongs on screen. For an intentional triptych, keep the whole layout. For sequential shots, start with a usable single view and describe intervening beats in text. Do not silently assign a style reference as an endpoint. A final image constrains the landing and does not guarantee the path. Supply operating advice separately when requested.
+
 ## First test and review
 
 Use [First Frame](../first-frame.md) for endpoint choice. A request for one generation can allow cuts. A request for 一镜到底 rules out visible and hidden cuts. For an uninterrupted take exceeding the confirmed cap, report the conflict before proposing segments. For ordinary split output, assign every segment a reachable exit and restart its local clock at zero.
