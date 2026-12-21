@@ -2,7 +2,7 @@
 
 <h1 align="center"><a href="docs/dream-decode-example.md"><img src="docs/brand/dream-director-en.webp" width="100%" alt="Dream Director 3.0 · 造梦师. Two detectives sit apart on a night bus. Open the visual breakdown."></a></h1>
 
-<p align="center"><strong>Dream Director 3.0 · A visual storytelling skill for ChatGPT and Codex</strong><br>Turn a reference or a script into image prompts and shot plans. Compare takes to decide which moment to keep or revise.</p>
+<p align="center"><strong>A visual skill for ChatGPT and Codex</strong><br>Turn artwork into image prompts and shot plans. Review takes and decide what to keep.</p>
 
 <p align="center">
   <a href="https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip"><img src="docs/brand/get-en.svg" width="118" alt="Download v3.0.0 ZIP"></a>&nbsp;
@@ -21,11 +21,17 @@ Two detectives are riding home after a failed interrogation. Neither will speak 
 After installation, attach the [unlettered cover](docs/images/hero-night-bus.png) and paste this request. You can also try the [standalone chat starter](docs/chat-starter-en.md).
 
 ```text
-Use $zy-cinematic-realism. Start from this night bus image alone.
-One eight-second take from the back row. Neither person turns.
-Two faces appear in the right window. Their eyes briefly meet in the glass.
-The reflections fade as the bus passes a streetlight.
-Keep the deep shadows, rain on the glass and cool green ceiling lights.
+Use $zy-cinematic-realism.
+One opening image of a night bus.
+Eight seconds, one continuous take
+from the back row. Both detectives
+keep their heads still.
+Two faces appear in the right
+window. Their eyes briefly meet.
+The reflections fade as the bus
+passes a streetlight. Keep deep
+shadows, rain on the glass and
+cool green ceiling lights.
 Kling 4.5 prompt only.
 ```
 
@@ -37,9 +43,14 @@ This is a new exercise using the cover. Watch the result once on mute. Can you f
 <summary><strong>Prefer a still? Take the light from the bus into a watch repair shop.</strong></summary>
 
 ```text
-Use $zy-cinematic-realism. Borrow only the color contrast, shadows and reflections.
-Before dawn, a watchmaker closes a pocket watch at the bench. Chest-up framing.
-Keep a touch of warmth on the hand and lid. Leave the bus, detectives and clothes behind.
+Use $zy-cinematic-realism.
+Borrow only the color contrast,
+shadows and reflections.
+Before dawn, a watchmaker closes
+a pocket watch at the bench.
+Chest-up. Keep a touch of warmth
+on the hand and lid. Leave the bus,
+detectives and clothes behind.
 Give me a Midjourney V9 prompt.
 ```
 

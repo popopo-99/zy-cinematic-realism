@@ -2,7 +2,7 @@
 
 <h1 align="center"><a href="docs/dream-decode-example.md"><img src="docs/brand/dream-director-zh.webp" width="100%" alt="造梦师 3.0 · Dream Director。雨夜末班车上，两位侦探隔着空座沉默。点击查看画风拆解。"></a></h1>
 
-<p align="center"><strong>造梦师 3.0 · 给 ChatGPT 和 Codex 的视觉创作 Skill</strong><br>从一张参考图或一段剧本出发，写图像提示词、设计镜头，再对照成片找出值得改的那一拍。</p>
+<p align="center"><strong>造梦师 3.0 · ChatGPT / Codex Skill</strong><br>从画风出发，写提示词、做分镜、审片。</p>
 
 <p align="center">
   <a href="https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip"><img src="docs/brand/get-zh.svg" width="108" alt="下载造梦师 v3.0.0 正式版 ZIP"></a>&nbsp;
@@ -21,11 +21,14 @@
 安装后附上[无字原图](docs/images/hero-night-bus.png)，复制下面这段。想先试试，也可以用[免安装聊天版](docs/chat-starter-zh.md)。
 
 ```text
-请用 $zy-cinematic-realism，把这张夜班公交图当作唯一首帧。
-8 秒，一镜到底，机位留在后排。两个人都不回头。
-右侧车窗映出两张脸，视线在玻璃里短暂相遇。
+请用 $zy-cinematic-realism。
+这张夜班公交图是唯一首帧。
+8 秒，一镜到底，机位留在后排。
+两个人都不回头。
+右侧车窗映出两张脸，视线短暂相遇。
 车驶过路灯，倒影淡去。
-保留大面积暗部、玻璃雨痕和冷绿顶灯。只给可灵 4.5 提示词。
+保留大片暗部、玻璃雨痕和冷绿顶灯。
+只给可灵 4.5 提示词。
 ```
 
 这是用封面设计的练习。生成后先静音看一遍。能否在灯光退去前分清两道视线？如果看不清，先只延长反光停留的时间。
@@ -36,9 +39,11 @@
 <summary><strong>想先做一张静帧？试试把公交车的光带进修表铺</strong></summary>
 
 ```text
-请用 $zy-cinematic-realism，只借用参考图里的冷暖关系、暗部和玻璃反射。
-凌晨，修表师在工作台前合上怀表，胸像中景。
-保留手和表盖上的一点暖光。不要带入公交、侦探或原来的服装。
+请用 $zy-cinematic-realism。
+只借参考图的冷暖、暗部和玻璃反射。
+凌晨，修表师在工作台前合上怀表。
+胸像中景，手和表盖上留一点暖光。
+不带入公交、侦探或原来的服装。
 给我 Midjourney V9 提示词。
 ```
 
