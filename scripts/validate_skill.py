@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statically validate the v2.7.0 candidate, resource routes, and retained contracts."""
+"""Statically validate the v3.0.0 release, resource routes, and retained contracts."""
 
 from __future__ import annotations
 
@@ -70,7 +70,7 @@ def main() -> int:
         if re.search(r"[A-Z]:\\Users\\", body):
             errors.append(f"{path.relative_to(ROOT)}: local Windows user path must not be published.")
 
-    require(SKILL / "SKILL.md", ("name: zy-cinematic-realism", "v2.7.0", "medium-router.md", "dream-decode.md", "prompt-compiler.md", "USER-LOCKED", "OPEN", "optional `表达机制`", "story-visual-development.md"), errors)
+    require(SKILL / "SKILL.md", ("name: zy-cinematic-realism", "v3.0.0", "references/motion-cases.md", "medium-router.md", "dream-decode.md", "prompt-compiler.md", "USER-LOCKED", "OPEN", "optional `表达机制`", "story-visual-development.md"), errors)
     story_path = REF / "story-visual-development.md"
     if not story_path.is_file():
         errors.append("Missing story visual development resource.")
@@ -111,11 +111,11 @@ def main() -> int:
     require(REF / "project-handoff.md", ("accepted", "cumulative", "automatic storage", "Result status", "unavailable image", "Newer explicit user instructions"), errors)
     for name in ("chat-starter-zh.md", "chat-starter-en.md"):
         path = ROOT / "docs" / name
-        require(path, ("v2.6.0", "CC BY-NC 4.0"), errors)
+        require(path, ("v3.0.0", "CC BY-NC 4.0"), errors)
         if path.is_file() and re.search(r"\]\((?:\.\./)?(?:zy-cinematic-realism/)?references/", path.read_text(encoding="utf-8")):
             errors.append(f"{name}: basic chat rules depend on external reference files.")
     for path in (ROOT / "docs" / "getting-started.md", ROOT / "docs" / "getting-started_EN.md"):
-        require(path, ('<a id="install-codex"></a>', '<a id="use-chatgpt"></a>', "v2.6.0"), errors)
+        require(path, ('<a id="install-codex"></a>', '<a id="use-chatgpt"></a>', "v3.0.0"), errors)
     metadata = SKILL / "agents" / "openai.yaml"
     require(metadata, ("$zy-cinematic-realism", "model-native", "plain-text image prompt"), errors)
     if metadata.is_file() and "model-native cinematic image prompt" in metadata.read_text(encoding="utf-8"):
@@ -172,7 +172,7 @@ def main() -> int:
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"Static Skill validation passed: v2.7.0 candidate, {len(director_files)} directors, retained Story/Asset/Dream Decode resources, Capture Design, dynamic camera-language contracts and guided Capture/Jury still resources, Seedream adapters, {len(cases)} preserved image-level manual specifications, README anchors, and local links.")
+    print(f"Static Skill validation passed: v3.0.0 stable contracts, {len(director_files)} directors, retained Story/Asset/Dream Decode resources, Capture Design, dynamic camera-language contracts and guided Capture/Jury still resources, Seedream adapters, {len(cases)} preserved image-level manual specifications, README anchors, and local links.")
     if args.allow_sparse:
         print("Sparse checkout mode: absent reference targets are accepted only when marked skip-worktree in the Git index.")
     print("Image generation and human scoring: NOT AUTOMATICALLY VERIFIED.")

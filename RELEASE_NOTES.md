@@ -1,3 +1,28 @@
+# 造梦师 v3.0.0 · 从画风到动作
+
+[下载完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [安装与回退](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/docs/getting-started.md) · [七案镜头笔记](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/zy-cinematic-realism/references/motion-cases.md)
+
+- **创作**　从画面里挑一个能驱动动作的细节。先选能独立开场的图，再写角色反应、镜头和落幅。支持 Midjourney V9 原画提示词与可灵 4.5 Preview 分镜提示词，具体控件以用户入口为准。
+- **审片**　按同一个动作比较不同版本，分别判断道具身份、动机、接缝和高清重生风险。保留原有的图像创作、摄影设定、解梦与资产工作流。
+- **七个原创案例**　《白鸽》《台球》《第七号夜曲》《查无此人》《流星的由来》《目送》《共呼吸》随安装包提供。每案附片段观察、提示词改写和选片建议。《目送》保留失败结论。
+- **升级**　备份旧版后整体替换，调用名仍为 `$zy-cinematic-realism`。重载后可直接试 [15 秒一镜到底](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/docs/examples/v3-motion/README.md) 或 [45 秒追逐拆解](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/docs/v3-motion.md)。
+
+<a id="validation-scope"></a>
+
+## 验证范围
+
+自动检查覆盖版本、资源引用、回归规则、干净解压、归档内容与校验值。七案基于 13 条历史样片，公开版仅提供文字复盘。重写片段未用正式版重拍。[28 道手动对照题](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/zy-cinematic-realism/tests/manual-regression.md) 供独立验收，画质和叙事仍需看片判断。
+
+<a id="release-notes-en"></a>
+
+## Dream Director v3.0.0 · Art Direction in Motion
+
+Design a shot around a visual detail, choose a usable opening frame and compare takes by event. The package includes seven written case studies in Chinese, including a failed storyboard opening. They draw on earlier footage. Automated checks cover packaging and workflow contracts. Rewritten examples await new renders.
+
+[Installation guide](https://github.com/popopo-99/zy-cinematic-realism/blob/v3.0.0/docs/getting-started_EN.md) · Back up and replace the complete folder. Keep using `$zy-cinematic-realism`.
+
+---
+
 # Dream Director v2.7.0 — Capture Design & Dream Decode
 
 造梦师 v2.7.0 · 摄影设定与解梦
@@ -20,7 +45,7 @@
 
 把收到的提示词复制到所选生图入口。故事到画面、导演方法、视觉资产和连续性入口继续可用。新对话只写 Seedream 或即梦时采用 5.5，已约定的版本及明确指定的 5.0 Pro 继续沿用。
 
-<a id="validation-scope"></a>
+<a id="validation-v27"></a>
 ## 验证与成像证据
 
 - **器材事实**以原厂资料及影片制作来源为准，分别标明产品规格、影片或段落的已知范围。
@@ -31,7 +56,7 @@
 
 感谢 Jury 为造梦师摄影设定提供的迭代方案、器材研究、结构化摄影字段和实践反馈。项目由 ZY / popopo-99 创建并维护。[完整致谢和资料来源](docs/capture-design-credits.md) · [CC BY-NC 4.0 与授权范围](docs/licensing.md)
 
-<a id="release-notes-en"></a>
+<a id="release-notes-v27-en"></a>
 ## Release notes in English
 
 1. **Camera & Lens Arsenal and conversational capture guidance.** Describe how the shot should look, or specify equipment and parameters directly. Look up [53 camera-language terms](zy-cinematic-realism/references/camera-language-dictionary.md), [cameras and cinema lenses](zy-cinematic-realism/references/equipment-library.md), and [sourced film examples](zy-cinematic-realism/references/cinema-shot-library.md) as needed. [Snowy Western equipment walkthrough in Chinese](docs/v2.7-camera-arsenal-snow-western.md)

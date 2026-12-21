@@ -19,5 +19,39 @@ jobs:
         run: python -B scripts/validate_director_library.py
       - name: Validate current Skill contracts and README navigation
         run: python -B scripts/validate_skill.py
-      - name: Build and inspect the release package
-        run: python -B scripts/build_release.py
+      - name: Run regression and distribution tests
+        run: python -B -m unittest discover -s scripts -p 'test_*.py'
+      - name: Compare the v3.0.0 download with a fresh build
+        run: python -B scripts/build_release.py --verify-download downloads/zy-cinematic-realism-v3.0.0.zip
+
+  release:
+    needs: static-and-package
+    if: >-
+      github.event_name == 'push' &&
+      github.repository == 'popopo-99/zy-cinematic-realism' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.head_commit.message == 'release: Dream Director v3.0.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the release files at the tested commit
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          sed '/^---$/,$d' RELEASE_NOTES.md > "$RUNNER_TEMP/notes.md"
+          grep -q '^# 造梦师 v3.0.0 ' "$RUNNER_TEMP/notes.md"
+          cd downloads
+          sha256sum -c zy-cinematic-realism-v3.0.0.zip.sha256
+      - name: Publish the verified package and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v3.0.0 \
+            downloads/zy-cinematic-realism-v3.0.0.zip \
+            downloads/zy-cinematic-realism-v3.0.0.zip.sha256 \
+            --target "$GITHUB_SHA" --latest \
+            --title "造梦师 3.0 · Dream Director 3.0" \
+            --notes-file "$RUNNER_TEMP/notes.md"

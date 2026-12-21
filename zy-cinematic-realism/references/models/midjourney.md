@@ -6,16 +6,16 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 # Midjourney V8.2 Adapter
 
 - **Model:** Midjourney V8.2
-- **Aliases:** Midjourney, MJ, Midjourney V8, Midjourney V8.2, MJ V8.2, V8.2
-- **Default compilation target:** V8.2
+- **Aliases:** Midjourney V8, Midjourney V8.2, MJ V8.2, V8.2
+- **Explicit compatibility target:** V8.2
 - **Verified date:** 2026-09-03
 - **Official basis:** [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), [Prompt Basics](https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics), [Parameter List](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), [Raw](https://docs.midjourney.com/hc/en-us/articles/32634113811853-Raw), [Stylize](https://docs.midjourney.com/hc/en-us/articles/32196176868109-Stylize), [Image Prompts](https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts), [Style Reference](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference), [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model), [Text Generation](https://docs.midjourney.com/hc/en-us/articles/32502277092109-Text-Generation), [Seeds](https://docs.midjourney.com/hc/en-us/articles/32604356340877-Seeds), and [Aspect Ratio](https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio)
 
 ## Version baseline
 
-Unqualified `Midjourney`, `MJ`, or `编译成 Midjourney` means the current V8.2 adapter. Do not emit a V6, V6.1, or V7 prompt by default and do not silently fall back for compatibility.
+Use [V9](midjourney-v9.md) for unqualified generation. V9 edits use this editing workflow.
 
-V8.2 is the current official default, so adapter selection does not require `--v 8.2` in every prompt. Add an explicit version parameter only when the user requests a complete Discord-ready prompt, asks to lock V8.2, needs protection from version drift, or explicitly targets a historical version.
+For explicit V8.2 generation lock the model in the interface or include `--v 8.2`.
 
 Treat explicit V6, V6.1, or V7 requests as legacy targets. Verify that version's documented parameter and reference compatibility instead of pretending the V8.2 adapter is equivalent.
 
@@ -152,4 +152,4 @@ Do not imply that prompt-only remix can preserve identity, framing, or untouched
 
 ## Common failure modes
 
-Legacy keyword soup; automatic `--raw`; arbitrary stylize values; mechanical `--v 8.2`; lost camera or light relationships; changed aspect ratio; Style Reference treated as identity; seed treated as continuity; fabricated reference data; Edit Model requests routed to Imagine; and V6/V7 reference syntax leaking into the V8.2 default path.
+Legacy keyword soup; automatic `--raw`; arbitrary stylize values; conflicting version flags; lost camera or light relationships; changed aspect ratio; Style Reference treated as identity; seed treated as continuity; fabricated reference data; Edit Model requests routed to Imagine; and V6/V7 reference syntax leaking into the V8.2 compatibility path.

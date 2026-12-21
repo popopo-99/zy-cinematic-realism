@@ -16,8 +16,8 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 SKILL_ROOT = REPO_ROOT / "zy-cinematic-realism"
 DIRECTOR_ROOT = SKILL_ROOT / "references" / "directors"
 INDEX_PATH = DIRECTOR_ROOT / "index.md"
-EXPECTED_VERSION = "2.7.0"
-STABLE_VERSION = "2.6.0"
+EXPECTED_VERSION = "3.0.0"
+STABLE_VERSION = "3.0.0"
 
 REQUIRED_SECTIONS = (
     "Identity",

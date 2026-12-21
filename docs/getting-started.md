@@ -1,9 +1,13 @@
 # 安装与第一次使用
 
-本文对应 **v2.7.0 正式版**。下载[完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip)（[SHA-256 校验文件](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256)），或安装 [main 分支完整源码](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)。具体更新见[版本说明](../RELEASE_NOTES.md)。
+本文对应 **v3.0.0 正式版**。下载[完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)（[SHA-256 校验文件](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)），或安装 [main 分支完整源码](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)。具体更新见[版本说明](../RELEASE_NOTES.md)。
 
 
-安装后用同一个调用名开始创作。摄影武器库、画风迁移和按需 Jury 输出见[一句话上手](v2.7-quick-start.md)。从 v2.6.0 升级时，先备份旧目录，再替换完整 Skill 文件夹。
+**升级或回退**　2.7、3.0 测试版和正式版共用 `$zy-cinematic-realism`。先备份现有目录到 Skills 搜索范围以外，完整替换并重新加载。核对入口 `SKILL.md` 的 Public edition 为 v3.0.0，显示名为“造梦师 · Dream Director 3.0”。回退可恢复备份，或安装 [2.7 旧版](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) 或 [历史测试版](beta.md)。请选带版本号的安装包，GitHub 自动生成的 Source code 包含整个仓库。
+
+**先试一次**　输入“请用 $zy-cinematic-realism 讲《目送》开头为什么失败。我的入口只有首尾帧，开场要满屏，只给一种修改。” 应该先选一格能独立开场的画面，再用文字交代追视顺序。无需消耗生成积分。
+
+[七案镜头笔记](../zy-cinematic-realism/references/motion-cases.md) · [15 秒练习](examples/v3-motion/README.md) · [摄影和画风迁移](v2.7-quick-start.md)
 
 <a id="install-codex"></a>
 ## 安装到 Codex
@@ -24,7 +28,7 @@ https://github.com/popopo-99/zy-cinematic-realism
 
 ### 方法二：手动安装
 
-解压 [v2.7.0 完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip)，或下载 main 分支源码，将完整的 `zy-cinematic-realism` 文件夹复制到用户级 Skills 目录。
+解压 [v3.0.0 完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)，或下载 main 分支源码，将完整的 `zy-cinematic-realism` 文件夹复制到用户级 Skills 目录。
 
 **Windows**
 
@@ -62,7 +66,7 @@ Codex 通常会自动发现变更；如果没有出现，请重新启动 Codex�
 1. 在侧边栏打开 **Plugins / 插件**。
 2. 在 Plugin Directory 中进入 **Skills**。
 3. 选择 **Create**，再选择 **Upload from your computer**。
-4. 下载并上传 [v2.7.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip)；不要只上传入口文件。
+4. 下载并上传 [v3.0.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)；不要只上传入口文件。
 5. 扫描和安装完成后，输入 `$zy-cinematic-realism`，或直接描述电影感 Prompt 任务。
 
 Personal Skills 需要分别添加到桌面端和 Web / 移动端，目前不会自动跨这些界面同步。

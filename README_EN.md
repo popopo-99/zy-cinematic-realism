@@ -2,15 +2,15 @@
 
 # Dream Director · 造梦师
 
-**Dream Director 3.0 Beta 2 · Public test**　[Download Beta ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [Install and roll back](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [15-second exercise](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/examples/v3-motion/README.md) · [Beta source](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
+**v3.0.0 stable · Art Direction in Motion**　[Download ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [Install or upgrade](docs/getting-started_EN.md) · [Release notes](RELEASE_NOTES.md#release-notes-en) · [60-second start](#quick-start)
 
-Choose an opening, plan a continuous shot and compare takes before HD. Live model trials are pending. Stable remains 2.7.
+Where does your eye land when a white wing leaves the frame? What makes a crooked star on a tree recognizable as the one a smith forged? Dream Director 3.0 turns visual details into actions, helps select opening frames and reviews which moments are worth keeping.
 
-**Turn an idea into a visual plan you can generate, revise, and continue.**
+[Seven case studies in Chinese](zy-cinematic-realism/references/motion-cases.md) · [15-second exercise](docs/examples/v3-motion/README.md) · [45-second chase](docs/v3-motion.md) · [Screenplay example](docs/titanic-story-to-frame.md) · [Image gallery](#showcase)
 
-Start with a story, screenplay excerpt, or references. Establish the scene, develop the visual world, and compile model-native prompts and scoped repair instructions.
+> Use `$zy-cinematic-realism`. I have one vintage calendar illustration of a blacksmith. Help viewers recognize the crooked star he hammered when it lands on a tree. Keep the paper grain and gold lines. One opening frame, 25 seconds, Kling 4.5 prompt only.
 
-**v2.7.0 stable · Capture Design & Dream Decode** · [Download ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256) · [Release notes](RELEASE_NOTES.md#release-notes-en) · [Installation](docs/getting-started_EN.md) · [60-second start](#quick-start) · [Screenplay example](docs/titanic-story-to-frame.md) · [Examples](#showcase)
+- **From opening frame to review.** Decide how to use [storyboard panels](zy-cinematic-realism/references/first-frame.md), [plan the action](zy-cinematic-realism/references/motion-director.md) and [compare takes by event](zy-cinematic-realism/references/motion-review.md) before paying for another render.
 
 - **Camera & Lens Arsenal and conversational photography guidance.** Say “keep the background readable,” or specify a camera, lens, focal length and aperture. [53 camera-language terms](zy-cinematic-realism/references/camera-language-dictionary.md), the [camera and lens library](zy-cinematic-realism/references/equipment-library.md) and the [film/shot library](zy-cinematic-realism/references/cinema-shot-library.md) connect on demand within one Scene Master. [Snowy Western equipment walkthrough in Chinese](docs/v2.7-camera-arsenal-snow-western.md) · [Capture Design guide in Chinese](docs/capture-design.md)
 
@@ -222,7 +222,7 @@ Reuse the card in the same conversation; supply its full contents again in a new
 | ChatGPT with Skills | [Upload the complete installation ZIP](docs/getting-started_EN.md#use-chatgpt) |
 | No Skills entry point | [Paste the self-contained basic chat edition](docs/chat-starter-en.md) |
 
-Download the [complete v2.7.0 package](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip) ([SHA-256 checksum](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256)), or install the complete source from [main](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism). [Upgrade and compatibility notes](RELEASE_NOTES.md#release-notes-en)
+Download the [complete v3.0.0 package](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) ([SHA-256 checksum](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)), or install the complete source from [main](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism). [Upgrade and compatibility notes](RELEASE_NOTES.md#release-notes-en)
 
 The installation ZIP has one top-level `zy-cinematic-realism/` folder. Replace the complete old folder and avoid duplicate installations. **SKILL.md alone does not include its referenced method library.**
 
@@ -250,17 +250,19 @@ Model syntax can change; locked scene facts cannot change silently.
 | Historical four-model image comparison | [One Scene Master, multiple interpretations](docs/model-comparison.md) |
 | Release changes | [Release notes](RELEASE_NOTES.md#release-notes-en) · [CHANGELOG](CHANGELOG.md) |
 
-Supports GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney V8.2, Seedream 5.5, explicit Seedream 5.0 Pro requests, Nano Banana, and model-neutral work. Adapters record when documentation was checked. Available controls depend on your current interface.
+Video workflows cover [Kling 4.5 Preview](zy-cinematic-realism/references/models/kling-45.md) prompts and model-neutral shot planning. Image workflows support GPT Image 2.5 with explicit GPT Image 2 compatibility, Midjourney V9 (V8.2 Edit Model), Seedream 5.5, explicit Seedream 5.0 Pro requests, Nano Banana, and model-neutral work. Adapters record when documentation was checked. Available controls depend on your current interface.
 
 <a id="repository-structure"></a>
 <a id="validation"></a>
 ## Validation Status
 
+Seven cases cover 13 previous clips, including a failed opening. Rewritten examples have yet to be rendered. Automated checks cover packaging, documentation and workflow contracts.
+
 The v2.7 equipment walkthrough records an actual text exchange. The observatory case records exploratory observations from user-supplied images. The v2.6 records for text trials, image revisions and feedback on the asset workflow remain available.
 
 **A worked example and general improvement are separate claims.** Historical images are not retests for this upgrade; Expected entries in manual regression are specifications, not execution records. See the validation record for the new example's generation, comparison, and check status.
 
-[v2.7 validation scope](RELEASE_NOTES.md#release-notes-en) · [v2.6 validation record](docs/validation-v2.6.md) · [v2.5 validation history](docs/validation-v2.5.md) · [v2.4 validation history](docs/validation-v2.4.md) · [Manual regression and image comparison protocol](zy-cinematic-realism/tests/manual-regression.md)
+[v3.0 validation scope](RELEASE_NOTES.md#release-notes-en) · [v2.7 history](RELEASE_NOTES.md#release-notes-v27-en) · [v2.6 validation record](docs/validation-v2.6.md) · [v2.5 validation history](docs/validation-v2.5.md) · [v2.4 validation history](docs/validation-v2.4.md) · [Manual regression and image comparison protocol](zy-cinematic-realism/tests/manual-regression.md)
 
 The repository root contains tutorials and work; `zy-cinematic-realism/` is the installable Skill. `scripts/` provides static checks and packaging. The ZIP excludes the showcase gallery.
 

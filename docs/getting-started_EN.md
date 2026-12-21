@@ -1,9 +1,13 @@
 # Installation and First Use
 
-This guide covers **v2.7.0 stable**. Download the [complete installation ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip) ([SHA-256 checksum](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256)), or install the complete [main-branch source](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism). See the [English release notes](../RELEASE_NOTES.md#release-notes-en) for changes.
+This guide covers **v3.0.0 stable**. Download the [complete installation ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) ([SHA-256 checksum](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)), or install the complete [main-branch source](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism). See the [English release notes](../RELEASE_NOTES.md#release-notes-en) for changes.
 
 
-Keep using the same invocation after upgrading. Back up your v2.6.0 folder and replace the complete Skill folder. See the [quick-start guide in Chinese](v2.7-quick-start.md) for the Camera & Lens Arsenal, style transfer and optional Jury output.
+**Upgrade or roll back.** All editions share `$zy-cinematic-realism`. Back up the old folder outside the discovery path, replace it completely and reload. Check for v3.0.0 on the Public edition line in SKILL.md and the display name “造梦师 · Dream Director 3.0”. To roll back, restore the backup or use [2.7](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) or an [archived beta](beta.md). Pick the versioned ZIP. GitHub’s Source code archive contains the entire repository.
+
+**Try it.** Ask “Use $zy-cinematic-realism to explain the failed opening in 目送. I have only first and last frame slots and want a full-screen opening. Give me one fix.” Look for one standalone frame plus written directions for eye tracking. This check requires no render.
+
+[Seven cases](../zy-cinematic-realism/references/motion-cases.md) · [15-second exercise](examples/v3-motion/README.md) · [Photography and style transfer](v2.7-quick-start.md)
 
 <a id="install-codex"></a>
 ## Install in Codex
@@ -24,7 +28,7 @@ If your Codex interface offers a Skills installation or local import entry point
 
 ### Method 2: Install manually
 
-Extract the [complete v2.7.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip), or download main, then copy the complete `zy-cinematic-realism` folder into the user-level Skills directory.
+Extract the [complete v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip), or download main, then copy the complete `zy-cinematic-realism` folder into the user-level Skills directory.
 
 **Windows**
 
@@ -63,7 +67,7 @@ If Skills are available in your account or workspace:
 1. Open **Plugins** in the sidebar.
 2. Open **Skills** in the Plugin Directory.
 3. Choose **Create**, then **Upload from your computer**.
-4. Download and upload the [complete v2.7.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip); do not upload only the entry file.
+4. Download and upload the [complete v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip); do not upload only the entry file.
 5. After scanning and installation finish, enter `$zy-cinematic-realism` or describe a cinematic prompt task directly.
 
 Personal Skills currently need to be added separately in desktop and web/mobile interfaces; they do not automatically synchronize across those interfaces.

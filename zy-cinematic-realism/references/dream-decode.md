@@ -120,6 +120,10 @@ Do not output `cinematic`, `beautiful`, `moody`, `dreamy`, `high-end`, `film loo
 
 Do not treat the full Visual Grammar or complete Decode Card as final-prompt payload. Preserve all five to eight Core Visual Rules for the Decode Card, continuity, and repair; compilation selects three to five Active Core Rules relevant to the new Scene Master, plus Transfer Scope and only necessary supporting Visual Grammar.
 
+### Carry an authorized rule into motion
+
+For an art-led shot, select the smallest useful subset of active rules. Identify what is visible, what can move and which visible property must survive the change. A woodcut's parallel hatching can bend with a sail to reveal wind while ink density stays constant. In a color-only transfer, use the palette on an existing subject. Do not import the sail. Hand the relationship to [Motion Director](motion-director.md) only for motion work.
+
 ## Transfer Scope
 
 Transfer Scope is dynamic. Classify decoded observations according to the user's requested relationship between the reference and the new image.

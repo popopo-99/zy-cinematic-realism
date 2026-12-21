@@ -1,5 +1,25 @@
 # Changelog
 
+## v3.0.0 — 2026-12-21 · Art Direction in Motion
+
+- Publish the motion, first-frame and review workflows alongside the existing still-image tools. Keep the invocation and single-folder installation.
+- Add [seven original case studies](zy-cinematic-realism/references/motion-cases.md) to the installed reference library, including the failed opening of 《目送》 and limits on interpreting earlier footage.
+- Unify package identity, installation guides, checksums and public links. Verify release content against a fresh build before publishing.
+
+## Dream Director 3.0 Beta 3 — 2026-12-20 · Public workflow preview
+
+- Map boards, single images and intentional split screens to the actual input controls.
+- Carry an authorized visual rule into action. Track surface contact, changes of medium, prop orientation and reactions.
+- Preserve the original goal when comparing takes. Distinguish evidence of an event from an inferred motive and separate retention from HD advice.
+- Add sixteen paired-response test briefs, seven [practice scenarios](docs/beta3-cases.md) and [rollback instructions](docs/beta.md). No new rendering service or mandatory controls.
+
+## Dream Director 3.0 Beta 2 — 2026-12-18 · Public workflow preview
+
+- Choose opening frames and endpoint controls by intent. Protect contact before a large camera move.
+- Compare takes by event, isolate one repair and check loop seams before moving to HD.
+- Add a 15-second original exercise, retain the 45-second reconstruction and document pending live trials.
+- Share the installation name with 2.7 and Beta 1. Back up before replacing. See [installation](docs/beta.md).
+
 ## v2.7.0 — Capture Design & Dream Decode
 
 - **Camera & Lens Arsenal.** 53 indexed photography terms, sourced camera and lens cards, film and scene methods, and conversational photography guidance share one Capture Design in the Scene Master. Source scope, accepted locks and parameter dependencies carry through the existing workflows.

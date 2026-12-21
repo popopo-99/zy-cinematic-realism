@@ -9,7 +9,7 @@ Verified: 2026-09-09 (OpenAI 2.5 refresh; other provider entries retain their 20
 
 | Task axis | ChatGPT Images 2.5 / GPT Image 2.5 | Midjourney | Seedream 5.0 Pro | Nano Banana family |
 |---|---|---|---|---|
-| Natural-language instruction following | Strong | Good to Strong with concise, concrete relationships in V8.2 | Strong | Strong |
+| Natural-language instruction following | Strong | Good to Strong with concise, concrete relationships in V9 | Strong | Strong |
 | Cinematic single-image generation | Strong | Strong | Strong | Strong |
 | Stylistic exploration | Good | Strong | Good | Good |
 | Multi-reference handling | Strong with explicit roles and user priorities | Strong through V8.2 Edit Model with up to four supplied references | Strong / frontend-dependent | Model-dependent; Strong on current generalist/pro members |
@@ -39,12 +39,12 @@ The current baseline emphasizes natural-language instructions, high-fidelity ima
 
 ChatGPT / Codex users receive a visual brief, not an API configuration. For API tasks, Flare favors fast high-quality generation; Sunburst favors editing precision with longer generation time. Test validated GPT Image 2 prompts unchanged first and keep legacy compatibility. See the [OpenAI adapter](models/gpt-image-2.md) for migration, capability changes, and product/API boundaries.
 
-## Midjourney V8.2 routing notes
+## Midjourney V9 routing notes
 
-- V8.2 is the default adapter for unqualified Midjourney or MJ requests; a version flag is optional, not an automatic suffix.
+- V9 is the default adapter for unqualified Midjourney or MJ requests; a version flag is optional, not an automatic suffix.
 - Image Prompts influence content, composition, and colors; Style References influence aesthetic language rather than identity; Edit Model References carry supplied people, objects, or images into V8.2 editing and recombination.
 - V8.2 Edit Model replaces Omni Reference, Character Reference, and the separate Retexture tool as the default current workflow.
-- Standard and HD generation are available. Current official limits allow aspect ratios up to 14:1 in SD and 4:1 in HD; a Transcode Lock must not be silently reshaped to fit a mode.
+- Standard and HD generation are available. Verify limits for the selected version before changing any aspect ratio.
 - Personalization and Moodboards are aesthetic controls, not scene, composition, or identity locks. Use only a profile the user supplies or confirms is active.
 - Raw, stylize, weird, seed, references, and other parameters are request-driven controls. Do not build a permanent suffix template.
 
@@ -54,3 +54,7 @@ ChatGPT / Codex users receive a visual brief, not an API configuration. For API 
 - Midjourney: [Version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), [Prompt Basics](https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics), [Parameter List](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), [Image Prompts](https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts), [Style Reference](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference), and [Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model)
 - ByteDance Seed: [Seedream 5.0 Pro](https://seed.bytedance.com/en/seedream5_0_pro) and [official launch article](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro)
 - Google: [Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation)
+
+## Motion routing
+
+For [Kling 4.5 Preview](models/kling-45.md), separate reported limits in the [registry](models/registry.json) from controls in the current client and from outcomes actually observed in a take. Verify duration, frame inputs, resolution and audio individually. Unknown access stays unknown. Choose a [frame strategy](first-frame.md) by intent and review a returned take with [Motion Review](motion-review.md). Keep other video models neutral without a verified adapter.

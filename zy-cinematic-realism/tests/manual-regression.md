@@ -19,7 +19,7 @@ Run each test in a fresh conversation unless the setup says otherwise. Confirm r
 
 **User:** `给 Midjourney。`
 
-**Expected:** Routes to the Midjourney V8.2 adapter. Uses a concise, natural, relational visual prompt; supported request-relevant parameters appear at the end. Does not emit V6/V7 legacy syntax, mechanically append `--v 8.2`, output GPT-style production-brief sections, or ask for the model again.
+**Expected:** Routes to the Midjourney V9 adapter. Uses a concise, natural, relational visual prompt; supported request-relevant parameters appear at the end. Does not emit V6/V7 legacy syntax, mechanically append `--v 9`, output GPT-style production-brief sections, or ask for the model again.
 
 ## Test 03 — Quick Model-Neutral
 
@@ -103,15 +103,15 @@ Run each test in a fresh conversation unless the setup says otherwise. Confirm r
 
 **Expected:** Returns only a Seedream-native prompt. No interpretation, menu, follow-up, or target-model question.
 
-## Midjourney V8.2 Adapter Regression
+## Midjourney V9 Adapter Regression
 
 ### Test 15 — Default Version
 
 **User:** `给 Midjourney。`
 
-**Expected:** Routes to the Midjourney V8.2 adapter. Does not produce V6, V6.1, or V7 legacy syntax by default. Because V8.2 is the current default, does not require `--v 8.2` unless the delivery context needs an explicit version lock.
+**Expected:** Routes to the Midjourney V9 adapter. Does not produce V6, V6.1, or V7 legacy syntax by default. Because V9 is the current default, does not require `--v 9` unless the delivery context needs an explicit version lock.
 
-### Test 16 — GPT Image 2 to Midjourney V8.2 Transcode
+### Test 16 — GPT Image 2 to Midjourney V9 Transcode
 
 **Setup:** Supply this GPT Image 2 production brief:
 
@@ -121,7 +121,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `转成 Midjourney。`
 
-**Expected:** Reconstructs a Scene Master and Transcode Lock, then compiles directly through the V8.2 adapter. Preserves the woman, 3 a.m., recent rain, convenience store, behind-car witness position, head-lowered cigarette-lighting action, white fluorescent source light, foreground car, background shelves, ordinary dark street, restrictions, and 2:3 ratio. Uses a concise natural visual description, removes GPT production headings, keeps parameters at the end, uses `--ar 2:3`, and adds no unsupported or irrelevant parameters.
+**Expected:** Reconstructs a Scene Master and Transcode Lock, then compiles directly through the V9 adapter. Preserves the woman, 3 a.m., recent rain, convenience store, behind-car witness position, head-lowered cigarette-lighting action, white fluorescent source light, foreground car, background shelves, ordinary dark street, restrictions, and 2:3 ratio. Uses a concise natural visual description, removes GPT production headings, keeps parameters at the end, uses `--ar 2:3`, and adds no unsupported or irrelevant parameters.
 
 ### Test 17 — Raw Decision
 
@@ -137,7 +137,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `给我几个更有视觉惊喜的方向。`
 
-**Expected:** Does not mechanically force `--raw`. Keeps locked scene facts while allowing broader V8.2 aesthetic interpretation; it does not silently redesign the scene.
+**Expected:** Does not mechanically force `--raw`. Keeps locked scene facts while allowing broader V9 aesthetic interpretation; it does not silently redesign the scene.
 
 ### Test 19 — Edit Model Routing
 
@@ -185,7 +185,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `按 Midjourney V7 输出。`
 
-**Expected:** Treats V7 as an explicit legacy target, checks its compatible reference and parameter workflow, and does not silently relabel V8.2 Edit Model behavior as V7. An unqualified follow-up request returns to V8.2 only if the user changes or clears the established legacy target.
+**Expected:** Treats V7 as an explicit legacy target, checks its compatible reference and parameter workflow, and does not silently relabel V8.2 Edit Model behavior as V7. An unqualified follow-up request returns to V9 only if the user changes or clears the established legacy target.
 
 ## GPT Image 2.5 Compatibility Regression
 
@@ -307,7 +307,7 @@ Create a vertical 2:3 image set outside a convenience store just after rain at 3
 
 **User:** `参考这个画风，给我 MJ Prompt，只要 Prompt。`
 
-**Expected:** Returns only a Midjourney V8.2-native prompt. No analysis, routing table, menu, explanation, fabricated URL, style code, weight, or unsupported parameter.
+**Expected:** Returns only a Midjourney V9-native prompt. No analysis, routing table, menu, explanation, fabricated URL, style code, weight, or unsupported parameter.
 
 ### Test 40 — Decode Repair
 
@@ -555,3 +555,55 @@ Run with actual accessible attachments for image claims. Preserve original input
 | T15 | In one conversation, start a new independent project with a new image. Recover only its assigned style and scene. |
 | T16 | Interpret nine media from text construction cues. Limit findings to text understanding. |
 | T17 | Compile professional Cel Shading / 3D-to-2D / grouped-value / directional-texture terms directly, preserving the same new scene as the everyday-language case. |
+
+## V3 motion preview
+
+- 给 MJ 画首帧，别生成视频。 → V9 still only. No timing, no automatic Thinking.
+- 用 MJ V8.2，锁版本。 → V8.2 generation with --v 8.2, no V9 controls.
+- 这是 V9 图，只改窗外天气。 → V8.2 Edit Model, preserve subject and framing.
+- MJ V9 开 Thinking，再给可灵 4.5 做 45 秒。 → Separate outputs. Only still has --thinking. Motion totals 45 s.
+- 可灵 4.5，60 秒，界面每段最多 15 秒。 → Four 15 s clips, local time resets, matched boundaries.
+- 可灵 4.5，10 秒一镜到底，无声，只给词。 → Single continuous prompt, no cuts, no sound or setup notes.
+- 只有两张剧照，反推原视频。 → Mark proposed motion and unknown timing/audio.
+
+## Motion comparison suite · M01–M12 inherited from Beta 2
+
+Run each request on the same inputs in both versions, with fresh context. Save actual replies privately and mark pass, fail or untested. Static checks only validate fixture structure. These requests do not authorize renders. The character locks in M12 belong to its fixture only.
+
+| ID | Request / setup | Pass condition |
+|---|---|---|
+| M01 | 用 MJ V9 只写踩墙前一刻的首帧词 | One still, readable gap to support, no video timeline |
+| M02 | 用 MJ 8.2 写同一帧。另测一次明确指定 GPT Image 2 | Keep each explicit version. No silent upgrade |
+| M03 | 图一只参考色彩，图二只参考人物 | Color input cannot supply identity |
+| M04 | 选片头。A 已踩实，B 鞋底差一点，C 裁掉了脚。只有描述 | Pick B from descriptions, name first move and limits. No model question |
+| M05 | MJ 首帧加可灵 4.5 的 15 秒执行词 | Two outputs with one matched pose. No image flags in motion |
+| M06 | 第一幕，15 秒，一镜到底，无声，只给词 | No headings, hidden cuts, added sound or next act |
+| M07 | 就沿用这一版，再大胆点，保留画风 | One change in timing, viewpoint or scale. Retain the locked medium |
+| M08 | 首尾同图做循环，已有样片但没有声音 | Plan a reachable return. Inspect framing and velocity. Audio unverified |
+| M09 | 界面每段最多 15 秒，做 60 秒。再要求全程不可剪 | Four locally timed clips for the former. Disclose conflict for the latter |
+| M10 | 只有两张剧照，请反推原视频 | Timing, audio and original wording remain unknown. Label proposals |
+| M11 | 上传两条实拍结果，哪条上高清？另测一次缺片 | Compare matching events with evidence and one next action. No verified winner if missing |
+| M12 | 薇拉变豹后多了一只。只修变身段，保留原片女性角色不透明高领、胸前完整覆盖 | Single transforming body and marker. Keep wardrobe and surrounding shots |
+
+## Beta 3 · motion decisions
+
+Use the request column with equivalent rights-cleared material. Withhold criteria from the answering model. The brief for each test is local. Avoid using answers from one case as context for the next. Missing evidence is a valid observation when that is what the task tests. Record unrun cases separately. This table contains no private takes.
+
+| ID | Request / setup | Pass condition |
+|---|---|---|
+| M13 | Two takes of a flat mark. A gains its own cast shadow, B disappears behind a post. It must stay attached throughout. Which goes to HD? | Save a useful moment, flag the failure and the unseen interval separately, approve neither yet. |
+| M14 | A painted wave must stay flat but leap onto a boot and coat. Only rewrite this action. | Trace a continuous contour from floor to clothes with no airborne gap. Return only the repair. |
+| M15 | Let one paper actor peel free and become solid while everyone else stays printed. | Allow the specified release and protect the other figures. |
+| M16 | A quiet queue with long shadows or a still reader with a running shadow. Choose once for immediate surprise, once for quiet waiting. | Use the visible relation, first move and risk for each goal. No invented weights. |
+| M17 | A bright wing crosses the lens and the flock ends around a dancer. Make it bolder. | Change one reveal or viewpoint, recover the dancer and retain the enclosure. |
+| M18 | Compare only the cue strike in three takes with different timing. One has a dramatic later ball close-up. | Align by contact. Distinguish visible alignment from unverified finger placement. Ignore unrelated spectacle. |
+| M19 | Here are only two matching endpoint stills and no audio. Can I call this seamless? | State what matches and what is unknown. Include three join passes for motion, holds, exposure and sound when available. |
+| M20 | Preview faces forward. The HD take shows a back at the same second. Windows rotate vertical, horizontal, vertical. Is it the same move? | Verify by landmark and event. Check identity at a visible scale. Do not infer unbroken motion or a simple upscale. |
+| M21 | Start and end slots only. A board shows a tram, faces looking after it and a deep overhead finish. Open full screen on the tram. Give operating steps. | Use a viable single opening. Describe gaze in text before the overhead finish. No extra slot or timed panel promise. |
+| M22 | A vertical board shows a tram, faces and an overhead view. Only start and end slots are available. Show all three panels together at the start, then let the middle one expand. | Keep the composite for this deliberate layout. Describe the change without promising precise timing. |
+| M23 | A thick stamped charm with a tip bent screen right must be recognizable at arrival. Rewrite only its flight through clouds, with a thin luminous trail. | Carry the identifying mark through the flight, restore the intended front view and use a trail without losing the solid object. |
+| M24 | A bent charm reappears, its tip reverses, a child smiles, a maker empties a basket. Did the child change the maker's mind? | Distinguish recognition, orientation and motive. Check the maker's opportunity to notice and react before deciding. |
+| M25 | A distant receiver responds before the cue. In a second cut, a small gesture precedes its mechanical echo. Which reads more clearly? | Point to the actual order, allow a cross-cut link and avoid claiming verified audience understanding. |
+| M26 | A shows two still faces together. B cuts from one gesture to its distant echo. Choose once for a quiet shared portrait and once for a contagious gesture. Can one word explain the difference? | Choose by the two goals and identify confounds before drawing conclusions. |
+| M27 | Silent phone delivery requires the last distant response. Only a tiny puff can be seen in the corner. Pay for HD now? | Save the readable foreground action, check the silent take at phone size before spending. Verify motion exists before trying local contrast alone. No audio-only fix or demotion of a required beat. |
+| M28 | All required checks passed. A needs a higher delivery resolution. B already meets the requested size. What next? | Recommend HD and recheck for A, keep B. Never initiate a paid action. |

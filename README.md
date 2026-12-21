@@ -2,15 +2,15 @@
 
 # 造梦师 · DREAM DIRECTOR
 
-**造梦师 3.0 Beta 2 · 公开测试版**　[下载测试版 ZIP](https://github.com/popopo-99/zy-cinematic-realism/raw/refs/heads/beta/downloads/DreamDirector-3.0-Beta2.zip) · [安装与回退](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/beta.md) · [15 秒原创练习](https://github.com/popopo-99/zy-cinematic-realism/blob/beta/docs/examples/v3-motion/README.md) · [测试版源码](https://github.com/popopo-99/zy-cinematic-realism/tree/beta/zy-cinematic-realism)
+**v3.0.0 正式版 · 从画风到动作**　[下载完整 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [安装与升级](docs/getting-started.md) · [版本说明](RELEASE_NOTES.md) · [60 秒上手](#quick-start)
 
-选首帧、设计一镜到底、比较样片，判断是否值得上高清。真实模型对照待测，正式版仍为 2.7。
+白鸽飞过镜头，观众下一眼看哪里？一颗锻歪的星星，怎么让人一眼认出它从天上落到了树顶？造梦师 3.0 从画面里找动作，帮你选首帧、写分镜，再看生成结果值不值得重做。
 
-**把一个念头，变成可以生成、修改和延续的视觉方案。**
+[七部原创短片的镜头笔记](zy-cinematic-realism/references/motion-cases.md) · [15 秒一镜到底](docs/examples/v3-motion/README.md) · [45 秒追逐拆解](docs/v3-motion.md) · [剧本实战](docs/titanic-story-to-frame.md) · [历史图库](#showcase)
 
-从故事想法、剧本节选或参考图出发，建立场景、开发视觉世界，再输出适合目标模型的 Prompt 和局部修复指令。
+> 请使用 `$zy-cinematic-realism`。我只有一张复古年历风的铁匠插画。让观众认出树顶的星星就是他刚才敲歪的那颗。25 秒，单首帧，只给可灵 4.5 提示词，保留纸纹和金线。
 
-**v2.7.0 正式版 · Capture Design & Dream Decode** · [下载 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip) · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256) · [版本说明](RELEASE_NOTES.md) · [安装教程](docs/getting-started.md) · [60 秒上手](#quick-start) · [剧本实战](docs/titanic-story-to-frame.md) · [看案例](#showcase)
+- **从首帧到审片**。用 [首帧指南](zy-cinematic-realism/references/first-frame.md) 判断分镜图怎么用，按 [动作设计](zy-cinematic-realism/references/motion-director.md) 编排镜头。拿到成片后，[按同一动作比较](zy-cinematic-realism/references/motion-review.md)，找出值得留的瞬间和最小修改范围。
 
 - **专业摄影武器库与自然语言摄影引导（Camera & Lens Arsenal）**。可以说“背景更清楚”“像站在人物身边”，也可以直接指定摄影机、镜头、焦距和光圈。[53 项摄影语言](zy-cinematic-realism/references/camera-language-dictionary.md)、[器材与专业镜头库](zy-cinematic-realism/references/equipment-library.md)和[电影摄影案例库](zy-cinematic-realism/references/cinema-shot-library.md)按需联动，选择写入同一场景母版。[雪地西部片选型实录](docs/v2.7-camera-arsenal-snow-western.md) · [摄影设定指南](docs/capture-design.md)
 
@@ -220,7 +220,7 @@ v2.4 尊重 **轻微 / 明确 / 强烈**；不指定时默认明确。轻微选�
 | ChatGPT 有 Skills 入口 | [上传完整安装 ZIP](docs/getting-started.md#use-chatgpt) |
 | 没有 Skills 入口 | [自包含聊天入门版](docs/chat-starter-zh.md)，基础能力可直接粘贴 |
 
-下载 [v2.7.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip)（[SHA-256 校验文件](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v2.7.0/zy-cinematic-realism-v2.7.0.zip.sha256)），或从 [main 分支](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)安装完整源码。升级和兼容性见[版本说明](RELEASE_NOTES.md)。
+下载 [v3.0.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)（[SHA-256 校验文件](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)），或从 [main 分支](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)安装完整源码。升级和兼容性见[版本说明](RELEASE_NOTES.md)。
 
 安装包只有一层顶级 `zy-cinematic-realism/` 文件夹。升级时完整替换旧目录，避免同时安装同名副本。**只复制 SKILL.md 无法带上它引用的完整方法库。**
 
@@ -248,17 +248,19 @@ v2.4 尊重 **轻微 / 明确 / 强烈**；不指定时默认明确。轻微选�
 | 四模型历史图片对照 | [同一个 Scene Master 的解释](docs/model-comparison.md) |
 | 本次升级与版本历史 | [版本说明](RELEASE_NOTES.md) · [CHANGELOG](CHANGELOG.md) |
 
-支持 GPT Image 2.5（兼容明确指定的 GPT Image 2）、Midjourney V8.2、Seedream 5.5、明确指定的 Seedream 5.0 Pro、Nano Banana 和模型中立流程。适配器记录资料核对日期，实际控件以所用界面为准。
+视频支持 [可灵 4.5 Preview](zy-cinematic-realism/references/models/kling-45.md) 提示词和模型中立分镜。图像支持 GPT Image 2.5（兼容明确指定的 GPT Image 2）、Midjourney V9 (V8.2 Edit Model)、Seedream 5.5、明确指定的 Seedream 5.0 Pro、Nano Banana 和模型中立流程。适配器记录资料核对日期，实际控件以所用界面为准。
 
 <a id="repository-structure"></a>
 <a id="validation"></a>
 ## 验证状态
 
+七案复盘来自 13 条历史样片，含《目送》的失败分析。重写片段未用 3.0 重新生成。自动测试检查安装包、文档和工作流程。
+
 v2.7 的摄影选型实录属于真实文本调用，天文台案例另有用户提交的单次成像观察。v2.6 从画面到资产的独立文字试用、图像修订和用户认可继续保留。
 
 **个案展示与普遍增益分开判断。** 历史作品不是本次升级的重测结果；手动回归中的 Expected 是预期行为，不是执行记录。新案例的生成、比较与检查状态见验证记录。
 
-[v2.7 验证范围](RELEASE_NOTES.md#validation-scope) · [v2.6 验证记录](docs/validation-v2.6.md) · [v2.5 验证历史](docs/validation-v2.5.md) · [v2.4 验证历史](docs/validation-v2.4.md) · [完整手动回归与图像对照协议](zy-cinematic-realism/tests/manual-regression.md)
+[v3.0 验证范围](RELEASE_NOTES.md#validation-scope) · [v2.7 验证范围](RELEASE_NOTES.md#validation-v27) · [v2.6 验证记录](docs/validation-v2.6.md) · [v2.5 验证历史](docs/validation-v2.5.md) · [v2.4 验证历史](docs/validation-v2.4.md) · [完整手动回归与图像对照协议](zy-cinematic-realism/tests/manual-regression.md)
 
 仓库根目录保存教程与作品；`zy-cinematic-realism/` 是可安装 Skill 本体。`scripts/` 提供静态校验与打包脚本，ZIP 不携带作品图库。
 

@@ -19,6 +19,8 @@ After role assignment, run [medium-router.md](medium-router.md) for each image. 
 
 Never treat every uploaded image as a style reference, and never let the presence of an image overwrite explicit scene facts.
 
+For moving work, describe a lead and supporting reference by the decisions each owns. Never infer numeric weights from that hierarchy. A board may supply framing or action order without becoming an upload. Allocate actual endpoints through [First Frame](first-frame.md). A color-only reference cannot import a moving motif, prop or person.
+
 ## Role Vocabulary
 
 Assign one primary role per image when possible. Combine roles only when the user clearly asks one image to control more than one dimension.
@@ -101,7 +103,7 @@ Example: a reference uses a tiny person inside dominant architecture, while the 
 After roles are resolved, map them to the selected adapter without inventing controls:
 
 - **GPT Image 2.5:** describe each supplied image's brief-level responsibility; do not invent attachment fields or strengths.
-- **Midjourney V8.2:** choose among Image Prompt, Style Reference, Edit Model Reference, or an established Moodboard/Personalization profile according to actual user inputs. Do not fabricate URLs, codes, weights, or profiles.
+- **Midjourney V9 / V8.2:** choose among Image Prompt, Style Reference, Edit Model Reference, or an established Moodboard/Personalization profile according to actual user inputs. Do not fabricate URLs, codes, weights, or profiles.
 - **Seedream 5.0 Pro:** name base and auxiliary image roles and use regional controls only when the active interface exposes them.
 - **Nano Banana:** assign one role per image and verify the selected family member before making multi-reference or API-specific claims.
 
