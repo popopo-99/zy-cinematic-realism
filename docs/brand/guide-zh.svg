@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="38" viewBox="0 0 96 38" role="img" aria-label="安装指南">
+  <rect x=".5" y=".5" width="95" height="37" rx="6" fill="#121a1c" stroke="#455154"/>
+  <path d="M72 23l8-8m-7 0h7v7" stroke="#ffbc49" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="39" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#fff5df">安装指南</text>
+</svg>
