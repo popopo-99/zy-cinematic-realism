@@ -1,9 +1,9 @@
 <a id="top"></a>
 
-<a href="docs/model-comparison.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/coast-dark.webp">
-  <img width="100%" src="docs/brand/coast.webp" alt="Dream Director 造梦师. A masked rider stands beside a black horse on the left and leans back into the breaking surf on the right. Open all four studies.">
-</picture></a>
+<picture>
+  <source media="(max-width: 768px)" srcset="docs/brand/dream-director-mobile.webp">
+  <img width="100%" src="docs/brand/dream-director-desktop.webp" alt="Dream Director v3.0. The DD mark inside a glowing blue and mint cube. Break the Dream · Build it Better">
+</picture>
 
 **Dream Director 3.0** is a visual skill for ChatGPT and Codex. Start with a reference, write image prompts, plan shots and review takes.
 
@@ -15,7 +15,12 @@
 
 ### The stance on the left, the surf on the right
 
-Attach the [Midjourney still](docs/images/v2/model-compiler-midjourney.webp) first and the [Nano Banana still](docs/images/v2/model-compiler-nano-banana.webp) second. Give Dream Director this brief.
+<p align="center">
+  <a href="docs/images/v2/model-compiler-midjourney.webp"><img width="49%" src="docs/images/v2/model-compiler-midjourney.webp" alt="Image 1, Midjourney. A rider in a silver mask stands beside a black horse."></a>
+  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="Image 2, Nano Banana. A wave breaks behind the rider’s shoulder, scattering backlit spray."></a>
+</p>
+
+Attach the [left image from Midjourney](docs/images/v2/model-compiler-midjourney.webp) first for the rider and pose, then the [right image from Nano Banana](docs/images/v2/model-compiler-nano-banana.webp) for the spray. Send both originals to Dream Director with this brief.
 
 ```text
 Use $zy-cinematic-realism.
@@ -29,7 +34,7 @@ as backlit spray fills the air.
 One vertical Midjourney V9 prompt.
 ```
 
-<sub>The cover comes from a [v2.0 comparison](docs/model-comparison.md) that also includes [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) and [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp). The brief above is a new exercise.</sub>
+<sub>This new exercise uses two originals from the [v2.0 four-model comparison](docs/model-comparison.md). The same set includes images from [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) and [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp).</sub>
 
 <a id="showcase"></a>
 <a id="dream-decode"></a>

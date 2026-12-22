@@ -1,9 +1,9 @@
 <a id="top"></a>
 
-<a href="docs/model-comparison.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/coast-dark.webp">
-  <img width="100%" src="docs/brand/coast.webp" alt="Dream Director 造梦师。左图，银甲骑士与黑马并肩站在海边。右图，浪花打来，骑士仰身扶着黑马。打开四张原图的对照。">
-</picture></a>
+<picture>
+  <source media="(max-width: 768px)" srcset="docs/brand/dream-director-mobile.webp">
+  <img width="100%" src="docs/brand/dream-director-desktop.webp" alt="造梦师 Dream Director v3.0，蓝青色光立方中的 DD 标志。Break the Dream · Build it Better">
+</picture>
 
 **造梦师 3.0**　ChatGPT 和 Codex 的视觉创作 Skill。用参考图定画风，写提示词、排分镜、审样片。
 
@@ -15,7 +15,12 @@
 
 ### 留下左图的站姿，借右图的浪
 
-把封面两张原图按顺序发给造梦师。图一用 [Midjourney 原图](docs/images/v2/model-compiler-midjourney.webp)，图二用 [Nano Banana 原图](docs/images/v2/model-compiler-nano-banana.webp)。
+<p align="center">
+  <a href="docs/images/v2/model-compiler-midjourney.webp"><img width="49%" src="docs/images/v2/model-compiler-midjourney.webp" alt="图一，Midjourney。戴银色面甲的骑士站在黑马身旁。"></a>
+  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="图二，Nano Banana。海浪从骑士肩后炸开，水珠在逆光里散开。"></a>
+</p>
+
+先上传[左图（Midjourney）](docs/images/v2/model-compiler-midjourney.webp)定人物和站姿，再上传[右图（Nano Banana）](docs/images/v2/model-compiler-nano-banana.webp)取浪花。把下面这段话和两张原图一起发给造梦师。
 
 ```text
 请用 $zy-cinematic-realism。
@@ -26,7 +31,7 @@
 给我一条 Midjourney V9 竖幅提示词。
 ```
 
-<sub>封面选自 [v2.0 四模型对照](docs/model-comparison.md)，另有 [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) 和 [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp) 两张原图。上面是新练习。</sub>
+<sub>这道新练习用的是 [v2.0 四模型对照](docs/model-comparison.md)中的两张原图。同组还有 [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) 和 [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp) 的作品。</sub>
 
 <a id="showcase"></a>
 <a id="dream-decode"></a>
