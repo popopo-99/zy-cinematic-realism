@@ -44,29 +44,29 @@
 <table>
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/watching.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="眼睛转过去时，列车已经走远。"><br><strong>目送</strong></a><br>
+    <a href="docs/films/watching.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="眼睛转过去时，列车已经走远。"><br><sub><strong>目送</strong></sub></a><br>
     <sub>视线错位</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/shared-breath.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="车里的哈欠传给窗外的机械巨人。"><br><strong>共呼吸</strong></a><br>
+    <a href="docs/films/shared-breath.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="车里的哈欠传给窗外的机械巨人。"><br><sub><strong>共呼吸</strong></sub></a><br>
     <sub>反应节奏</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/shooting-stars.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="女孩望着树顶那颗有一个歪角的星星。"><br><strong>流星的由来</strong></a><br>
+    <a href="docs/films/shooting-stars.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="女孩望着树顶那颗有一个歪角的星星。"><br><sub><strong>流星的由来</strong></sub></a><br>
     <sub>道具伏笔</sub>
   </td>
 </tr>
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/no-record.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="读报的人没动，影子跑了。"><br><strong>查无此人</strong></a><br>
+    <a href="docs/films/no-record.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="读报的人没动，影子跑了。"><br><sub><strong>查无此人</strong></sub></a><br>
     <sub>影子叙事</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/white-dove.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="白鸽飞散，露出人的轮廓。"><br><strong>白鸽</strong></a><br>
+    <a href="docs/films/white-dove.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="白鸽飞散，露出人的轮廓。"><br><sub><strong>白鸽</strong></sub></a><br>
     <sub>负形构图</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/billiards.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="视线沿着吊灯落在白球上。"><br><strong>台球</strong></a><br>
+    <a href="docs/films/billiards.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="视线沿着吊灯落在白球上。"><br><sub><strong>台球</strong></sub></a><br>
     <sub>循环剪辑</sub>
   </td>
 </tr>

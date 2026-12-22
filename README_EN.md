@@ -44,29 +44,29 @@ Here’s the editing question I’d send Dream Director with these two shots.
 <table>
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/watching_EN.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="A late glance misses the train."><br><strong>Watching It Go</strong></a><br>
+    <a href="docs/films/watching_EN.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="A late glance misses the train."><br><sub><strong>Watching It Go</strong></sub></a><br>
     <sub>Eyelines</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/shared-breath_EN.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="A yawn passes from the train to a metal giant."><br><strong>Shared Breath</strong></a><br>
+    <a href="docs/films/shared-breath_EN.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="A yawn passes from the train to a metal giant."><br><sub><strong>Shared Breath</strong></sub></a><br>
     <sub>Timing</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/shooting-stars_EN.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="A girl smiles at the crooked star on the tree."><br><strong>Where Shooting Stars Come From</strong></a><br>
+    <a href="docs/films/shooting-stars_EN.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="Where Shooting Stars Come From. A girl smiles at the crooked star on the tree."><br><sub><strong>Shooting Stars</strong></sub></a><br>
     <sub>The star</sub>
   </td>
 </tr>
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/no-record_EN.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="A man keeps reading while his shadow runs away."><br><strong>No Record Found</strong></a><br>
+    <a href="docs/films/no-record_EN.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="A man keeps reading while his shadow runs away."><br><sub><strong>No Record Found</strong></sub></a><br>
     <sub>Shadows</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/white-dove_EN.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="A flock of doves outlines a man."><br><strong>White Dove</strong></a><br>
+    <a href="docs/films/white-dove_EN.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="A flock of doves outlines a man."><br><sub><strong>White Dove</strong></sub></a><br>
     <sub>Silhouette</sub>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="docs/films/billiards_EN.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="A row of lights leads the eye to the cue ball."><br><strong>Billiards</strong></a><br>
+    <a href="docs/films/billiards_EN.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="A row of lights leads the eye to the cue ball."><br><sub><strong>Billiards</strong></sub></a><br>
     <sub>Looping</sub>
   </td>
 </tr>
