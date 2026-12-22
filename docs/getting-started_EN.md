@@ -1,163 +1,97 @@
-# Installation and First Use
+# Your first shot with Dream Director
 
-This guide covers **v3.0.0 stable**. Download the [complete installation ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip) ([SHA-256 checksum](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)), or install the complete [main-branch source](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism). See the [English release notes](../RELEASE_NOTES.md#release-notes-en) for changes.
+To try it before installing, paste the [chat starter](chat-starter-en.md) into a conversation. You can work through the shot below without rendering a video.
 
+[ChatGPT](#use-chatgpt) · [Codex](#install-codex) · [中文](getting-started.md)
 
-**Upgrade or roll back.** All editions share `$zy-cinematic-realism`. Back up the old folder outside the discovery path, replace it completely and reload. Check for v3.0.0 on the Public edition line in SKILL.md and the display name “造梦师 · Dream Director 3.0”. To roll back, restore the backup or use [2.7](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) or an [archived beta](beta.md). Pick the versioned ZIP. GitHub’s Source code archive contains the entire repository.
+## Start with a shot that went wrong
 
-**Try it.** Ask “Use $zy-cinematic-realism to explain the failed opening in 目送. I have only first and last frame slots and want a full-screen opening. Give me one fix.” Look for one standalone frame plus written directions for eye tracking. This check requires no render.
+<p align="center">
+  <a href="films/frames/watching-0.webp"><img width="32%" src="films/frames/watching-0.webp" alt="Opening frame with all three panels"></a>
+  <a href="films/frames/watching-6_1.webp"><img width="32%" src="films/frames/watching-6_1.webp" alt="6.1s, the distant eye opens first"></a>
+  <a href="films/frames/watching-9_7.webp"><img width="32%" src="films/frames/watching-9_7.webp" alt="9.7s, the near eye turns after the train has left"></a>
+</p>
 
-[Seven cases](../zy-cinematic-realism/references/motion-cases.md) · [15-second exercise](examples/v3-motion/README.md) · [Photography and style transfer](v2.7-quick-start.md)
-
-<a id="install-codex"></a>
-## Install in Codex
-
-According to the current OpenAI documentation, Codex discovers Skills in the user-level `$HOME/.agents/skills` and project-level `.agents/skills` directories. You can also ask the built-in `$skill-installer` to install from another GitHub repository. See [OpenAI: Build skills](https://learn.chatgpt.com/docs/build-skills).
-
-### Method 1: Ask Codex to install from GitHub
-
-Enter this in Codex:
+These frames come from [Watching It Go](films/watching_EN.md). I wanted the city to watch the last train leave. The entire storyboard showed up on screen. Open each still, then attach all three in order to a chat that accepts images.
 
 ```text
-Use $skill-installer to install zy-cinematic-realism from this GitHub repository:
-https://github.com/popopo-99/zy-cinematic-realism
-Use the main branch and the skill folder zy-cinematic-realism.
+I want the giant faces to follow the last train.
+Here are my opening frame and two stills at 6.1s and 9.7s.
+Will trimming the first second save it?
+I can only supply a start and end frame.
+Suggest an opening shot and one line for when the eye moves.
 ```
 
-If your Codex interface offers a Skills installation or local import entry point, you can also choose the ZIP from the latest Release or the extracted `zy-cinematic-realism` folder. Entry points vary by product interface.
+Compare the answer with the clip. Trimming removes the panels, but the glance still lands too late. I’d start with one full-frame view of the train and write “As the engine passes the bridge of the nose, the nearest eye opens and tracks the last carriage while it’s still in frame.”
 
-### Method 2: Install manually
+## Install the full skill
 
-Extract the [complete v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip), or download main, then copy the complete `zy-cinematic-realism` folder into the user-level Skills directory.
+**[Download v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)** · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [Release notes](../RELEASE_NOTES.md#release-notes-en)
 
-**Windows**
-
-```text
-%USERPROFILE%\.agents\skills\zy-cinematic-realism
-```
-
-**macOS / Linux**
-
-```text
-$HOME/.agents/skills/zy-cinematic-realism
-```
-
-You can also install it for one project only:
-
-```text
-your-project/.agents/skills/zy-cinematic-realism
-```
-
-Codex normally discovers the change automatically. Restart Codex if the Skill does not appear. After installation, enter:
-
-```text
-Use $zy-cinematic-realism to turn “two detectives riding a night bus back to the station
-after a failed interrogation” into a grounded cinematic still prompt.
-```
+The chat starter covers the basics. The versioned ZIP includes the director library, model guides and [notes on all seven films](../zy-cinematic-realism/references/motion-cases.md). The [videos stay on GitHub](../README_EN.md#motion) to keep the installer small.
 
 <a id="use-chatgpt"></a>
-## Use in ChatGPT
 
-### If your account has a Skills installation entry point
+### In ChatGPT
 
-According to the current OpenAI documentation, Personal Skills are generally available to ChatGPT Business, Enterprise, Healthcare, and Edu users, subject to workspace settings and permissions. Do not assume the feature is enabled for every ChatGPT account. See [OpenAI: Skills in ChatGPT](https://help.openai.com/en/articles/20001066).
+If your workspace offers skill uploads, open **Plugins → Skills → Create → Upload from your computer**. Upload the complete ZIP. Once installation finishes, enter `$zy-cinematic-realism` in a fresh chat. If there’s no upload option, use the [chat starter](chat-starter-en.md). [ChatGPT help](https://help.openai.com/en/articles/20001066)
 
-If Skills are available in your account or workspace:
+<a id="install-codex"></a>
 
-1. Open **Plugins** in the sidebar.
-2. Open **Skills** in the Plugin Directory.
-3. Choose **Create**, then **Upload from your computer**.
-4. Download and upload the [complete v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip); do not upload only the entry file.
-5. After scanning and installation finish, enter `$zy-cinematic-realism` or describe a cinematic prompt task directly.
+### In Codex
 
-Personal Skills currently need to be added separately in desktop and web/mobile interfaces; they do not automatically synchronize across those interfaces.
-
-### If your account does not have a Skills entry point
-
-Paste the full [self-contained chat starter](chat-starter-en.md) into an AI conversation that can read text and, when needed, images. Add your idea or references. It includes basic scene creation, reference roles, medium preservation, and scoped repair without requiring repository access.
-
-This basic edition does not contain all 38 directors, creative cards, or model parameter adapters. Full capability requires the complete installed folder or access to the relevant references. **Pasting SKILL.md alone is not a complete installation.**
-
-### Check the installation
+Ask Codex to install the skill from GitHub.
 
 ```text
-Use $zy-cinematic-realism:
-A woman just off work holds hot coffee with both hands inside a rainy-night convenience store, looking away from camera.
-Give me a Midjourney prompt and briefly explain the key visual decisions.
+Use $skill-installer to install the skill from
+https://github.com/popopo-99/zy-cinematic-realism
+Branch main, folder zy-cinematic-realism.
 ```
 
-Expect a scene-specific prompt without another model question. If the Skill is missing, check for an accidentally nested duplicate folder. Replace the complete old folder when upgrading; avoid duplicate installations.
+<details>
+<summary>Manual installation, upgrades and rollback</summary>
 
-### Start with a story or screenplay
+Extract the ZIP. Put the whole `zy-cinematic-realism` folder in one location below. Copying only `SKILL.md` leaves out the reference files.
 
-Attach the story or screenplay excerpt you want to develop, then describe the task naturally:
+- Windows　`%USERPROFILE%\.agents\skills\zy-cinematic-realism`
+- macOS / Linux　`$HOME/.agents/skills/zy-cinematic-realism`
+- Project only　`.agents/skills/zy-cinematic-realism`
+
+Before upgrading, move a backup outside the skills directory and replace the entire folder. Reload, then check that `SKILL.md` lists `v3.0.0` as the public edition. If the skill is missing, look for two nested folders with the same name and restart Codex.
+
+To roll back, restore your backup or reinstall [2.7](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) or a [beta](beta.md). [Codex installation guide](https://learn.chatgpt.com/docs/build-skills)
+
+</details>
+
+## Check your installation
 
 ```text
-Use $zy-cinematic-realism:
-I have a short story. Develop a scene art concept to discuss with the director.
-Propose candidate spaces, materials, character looks, props, and light.
-Separate source facts, story interpretation, and new design proposals.
-Start with a model-neutral plan.
-Here is the excerpt:
-(Paste the passage you want to develop here.)
+Use $zy-cinematic-realism and read the notes on Watching It Go (目送).
+When do the eye and the train need to share the frame?
+Rewrite just that line. Hold off on rendering.
 ```
 
-Art concepts help a director discuss the visual world; spaces, materials, character looks, props, and light remain candidate designs. To see a change in the story, you can directly ask “Choose key frames where the relationship changes.” Each frame shows one specific moment, without requiring an art-concept pass first. The Skill follows the current request; one sentence is enough to start.
+Look for an answer that has the eye move while the train is still visible. Now try it with a shot of your own.
 
-The Skill reads the characters' goals, resistance, and change from accessible text. Designs absent from the passage are identified as proposals. For an analysis-only pass, say “Analyze first; no prompt yet” and receive analysis only.
+## Bring your own story
 
-An art concept or frame plan is not the final prompt. When you need one, ask “Compile this art concept for Midjourney,” or “Keep the accepted visual decisions and compile the selected frame.” If the initial request already asks for a prompt, the Skill compiles it directly. It keeps the established model; you can also request a model-neutral prompt first. It does not generate images automatically; actual generation needs the image features in your environment.
+Paste a passage and tell Dream Director where you’re stuck. Try “They’re dancing the whole time. Which frame would show her taking the lead?” In [the dance study](titanic-story-to-frame.md) she steps ahead and pulls him along in frame two.
 
-For a full script, name the scenes you want to develop. A movie title still needs a readable excerpt or source. Film memory, subtitles, and film stills do not replace screenplay evidence.
+[![Three moments on the dance floor](brand/dance.webp)](titanic-story-to-frame.md)
 
-The [Titanic third-class dance example](titanic-story-to-frame.md) shows script actions becoming original visual development: the P01 direction and new P02/P03 images confirmed usable by the user. These are original development images, not film stills.
+When you’re ready, ask for a Midjourney V9 prompt for that single moment. In a new conversation, attach the selected images again along with your [project notes](../zy-cinematic-realism/references/project-handoff.md), especially for recurring characters.
 
-[The Last Photo art-concept and key-frame trial](last-photo-art-development.md) includes three images confirmed usable by the user: the empty-chair invitation, shoulder lean with a small smile, and empty-room art concept. They show the different purposes of relationship key frames and scene design.
-
-### Prepare assets from a frame
+<details>
+<summary>An optional brief for your next shot</summary>
 
 ```text
-Use $zy-cinematic-realism:
-Continue this look. Next are a reverse and a hand insert.
-Prepare only the necessary asset plan and prompts; do not generate images.
-Character sheets control identity/clothes; narrative images keep my style reference.
+Where are we and what just happened?
+Who is doing what, and where are we watching from?
+Which reference detail needs to stay?
+Do I want a single image, a shot list or a prompt?
+Which model will I use?
 ```
 
-Reuse adequate assets. Unseen backs, shoes or geometry remain proposed design. Neutral reference lighting and backgrounds do not become the shot's look. Actual generation follows the requested scope; an authorized end-to-end visual prototype can continue through inspection and local repair.
+</details>
 
-[Last Bus Testimony](last-bus-testimony-asset-pack.md) records actual images and acceptance scopes.
-
-### Resume in a new conversation
-
-Supply the full Decode Card or Project Handoff Card again. Reattach accessible images when identity depends on them; text cards do not replace visual identity references. The Skill does not automatically save projects or synchronize cards between conversations.
-
-[Back to README](../README_EN.md) · [Project Handoff Card rules](../zy-cinematic-realism/references/project-handoff.md)
-
----
-
-This card is optional; one sentence is enough to start.
-
-
-## Complete Input Card
-
-Copy this card when you first use the Skill. It is fine to leave fields blank:
-
-```text
-Use $zy-cinematic-realism:
-
-Story genre:
-Time and place:
-Characters:
-What just happened:
-Small action in this moment:
-Emotion:
-Preferred witness position:
-What you most want to avoid:
-Target model (leave blank if unsure):
-
-Output:
-1. Scene Master
-2. Target-model-native prompt
-3. Scene-specific constraints and Avoid block
-```
-
+[The Last Photograph](last-photo-art-development.md) · [Planning a reverse angle](last-bus-testimony-asset-pack.md) · [Home](../README_EN.md)

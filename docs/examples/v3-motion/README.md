@@ -4,7 +4,13 @@
 
 [安装 3.0](../../getting-started.md) · [七案镜头笔记](../../../zy-cinematic-realism/references/motion-cases.md) · [45 秒追逐复盘](../../v3-motion.md)
 
-先用一张窗墙追逐图练习。下文的候选词尚待试拍。先检查客户端允许的输入方式与时长。若支持单首帧，优先让结尾开放。如果必须上传尾帧，另做一张沿同一排窗格奔跑的落点图，单独记录这个条件。
+先看一眼[原来那条 45 秒横版追逐戏](../../films/nocturne.md#chase)。这次只借窗格翻转的几秒，改成竖屏，跟着薇拉拍到底。下面是待试拍的练习。
+
+<p align="center">
+  <a href="../../films/nocturne.md#chase"><img width="100%" src="../../films/watch/roll.webp" alt="45 秒横版原片中的窗格翻转片段"></a>
+</p>
+
+如果能只传首帧，就给结尾留点余地。如果必须传尾帧，选一张薇拉已经沿着同一排窗格跑起来的图。
 
 ## 哪一张更适合当首帧
 

@@ -1,16 +1,26 @@
-# 造梦师 3.0 · 一张首帧如何带出 45 秒追逐
+# 《第七号夜曲》这 45 秒，怎么从一张图开始？
 
-[七案镜头笔记](../zy-cinematic-realism/references/motion-cases.md#nocturne) · 第一次试用可从 [15 秒原创练习](examples/v3-motion/README.md) 开始。
+[看两条完整样片](films/nocturne.md#chase) · [七部片子的拍摄笔记](../zy-cinematic-realism/references/motion-cases.md) · [另做一条 15 秒竖屏练习](examples/v3-motion/README.md)
 
-本例根据《第七号夜曲》成片重建，未用新版重新生成。时间段是建议，画面观察点来自成片。先停在 00:05，两侧亮窗接近竖直。00:06 亮窗横置，00:07 两侧楼面再次竖起。连续回放这两秒，确认视线有没有丢掉参照物。再对照 00:15 的黑豹、00:27 的白发束和 00:37 的钟面。
+我想让观众跟着薇拉往下掉，掉到一半，忽然发现脚底下有路。最省事的办法是借用现成的窗框。
 
-![第 5、6、7 秒窗格从竖直到横置再到竖直的运镜示意](brand/nocturne-roll.webp)
+<p align="center">
+  <a href="films/nocturne.md#chase"><img width="100%" src="films/watch/roll.webp" alt="《第七号夜曲》高清版追逐片段"></a>
+</p>
 
-<sub>镜头方向示意图。仅供读图，画面按窗格朝向重绘，未使用原片截帧。上传时请选独立首帧。</sub>
+把高清版停在第 5、6、7 秒。先看两边的金色窗格，竖着，横过来，再立起来。点开任意一张都能放大看。
 
-## 第一步，确定首帧
+<p align="center">
+  <a href="films/frames/nocturne-5.webp"><img width="32%" src="films/frames/nocturne-5.webp" alt="5 秒，两侧的金色窗格竖立"></a>
+  <a href="films/frames/nocturne-6.webp"><img width="32%" src="films/frames/nocturne-6.webp" alt="6 秒，亮窗横过画面"></a>
+  <a href="films/frames/nocturne-7.webp"><img width="32%" src="films/frames/nocturne-7.webp" alt="7 秒，楼面重新立起"></a>
+</p>
 
-已有原图直接沿用。重新构思时可以给 MJ V9 以下指令。黑白两人的距离留给第一个动作。
+下面的提示词是我看完片子后重新写的，方便你拿自己的首帧试。时间是建议值，还没用这段文字重新跑过。
+
+## 第一步，给两个人留出交手的距离
+
+有原图就沿用。要从头画，可以试试下面这段 Midjourney V9 提示词。让两个人隔开一点，第一下交手才有地方发力。
 
 <!-- still:start -->
 > 1990s American hand-painted cel animation, Dark Deco city in rain, Vera at upper left diving toward a silver-haired rival in a white coat at lower right. Vera has bronze skin, slick black hair with one ivory streak, opaque black jacket zipped to the throat fully covering the chest. Open diagonal gap between the two figures, steep view down converging façades, violet shadows and amber windows --ar 16:9 --v 9
@@ -18,7 +28,7 @@
 
 ## 第二步，给可灵 4.5 Preview 一张首帧
 
-选择横屏 16:9，45 秒，尾帧留空。若有样片选项，先检查动作再做高清。以下是一条多镜头提示词。
+这条按 16:9 横屏、45 秒来写，只放首帧，尾帧留空。如果你那边只能做 15 秒，试试[单独的短版练习](examples/v3-motion/README.md)。
 
 <!-- motion:start -->
 > 延续首帧的美式手绘赛璐珞画风，深紫雨夜，纯黑阴影，暖金窗光。薇拉古铜肤色，黑发一束象牙白，不透明黑夹克拉至领口，胸前完整覆盖。对手银白短发、白色长外套。全程无对白，雨声贯穿。
@@ -50,7 +60,7 @@
 
 优先试第二种。它延续首帧的追逐关系，观众能跟着窗框辨认方向，代价是应给窗框留出画面空间。
 
-## 第五步，怎样做一次有证据的审片
+## 第五步，薇拉的脚踩实了吗？
 
 把约 5、6、7 秒三处连起来看。亮窗从竖直转为横置，再次竖起。三个观察点能说明朝向变化，是否顺畅仍需原速回看，声音另听。
 
@@ -62,7 +72,14 @@
 
 ## 第六步，暗部什么时候要保留
 
-用 15、27、37、43 秒附近的四张静帧，在同样大小下看彩色缩略图、灰度和模糊灰度。这里只判断静帧的阅读层次。
+先把手机拿远一点，看看你能不能同时找到黑豹和白衣人。最后这张，我会特意停一下。
+
+<p align="center">
+  <a href="films/frames/nocturne-15.webp"><img width="24%" src="films/frames/nocturne-15.webp" alt="15 秒，黑豹"></a>
+  <a href="films/frames/nocturne-27.webp"><img width="24%" src="films/frames/nocturne-27.webp" alt="27 秒，浅色发束"></a>
+  <a href="films/frames/nocturne-37.webp"><img width="24%" src="films/frames/nocturne-37.webp" alt="37 秒，钟面"></a>
+  <a href="films/frames/nocturne-43.webp"><img width="24%" src="films/frames/nocturne-43.webp" alt="43 秒，左侧黑豹与右侧白衣人"></a>
+</p>
 
 | 时间 | 看见了什么 | 导演判断 |
 |---|---|---|

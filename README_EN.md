@@ -5,39 +5,103 @@
   <img width="100%" src="docs/brand/dream-director-desktop.webp" alt="Dream Director v3.0. The DD mark inside a glowing blue and mint cube. Break the Dream · Build it Better">
 </picture>
 
-**Dream Director 3.0** is a visual skill for ChatGPT and Codex. Start with a reference, write image prompts, plan shots and review takes.
+I’m ZY, a designer and animator. I built **Dream Director** for ChatGPT and Codex. I bring it sketches, storyboards and rough cuts when I’m stuck on the next shot. Try it with a frame of your own.
 
-**[Download v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[Install](docs/getting-started_EN.md)　[Try in chat](docs/chat-starter-en.md)　[Seven films](#motion)　[Tools](#advanced)　[中文](README.md)
+**[Download 3.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[Install](#install)　[Try in chat](docs/chat-starter-en.md)　[中文](README.md)
 
-<a id="input-card"></a>
+<a id="motion"></a>
+
+## Nocturne 07
+
+Victor buys a painting. By the end of this scene in his private gallery, I wanted him inside the frame.
+
+<p align="center">
+  <a href="docs/films/frames/night-panther-portrait.webp"><img width="100%" src="docs/films/frames/night-panther-portrait.webp" alt="Victor looks up at a black panther in a gilt frame."></a>
+</p>
+
+**00:50**　Victor looks up at the panther. A gilt frame holds it in place.
+
+<p align="center">
+  <a href="docs/films/frames/night-panther-standoff.webp"><img width="100%" src="docs/films/frames/night-panther-standoff.webp" alt="Beyond the panther’s paw and the broken glass, Victor backs up against the window."></a>
+</p>
+
+**01:32**　Look to the right again. The window frames Victor now.
+
+Here’s the editing question I’d send Dream Director along with these two stills.
+
+> I want the audience to spot the panther in the room a few seconds before Victor does. I have room for one more shot. Where would you hide the panther?
+
+**[See the shot I used →](docs/films/nocturne_EN.md)**
+
+## Six more shorts
+
+Open any frame or title for the full takes and my editing notes.
+
+### What happens if a reaction comes half a beat late?
+
+<p align="center">
+  <a href="docs/films/watching_EN.md"><img width="32%" src="docs/films/frames/watching-6_1.webp" alt="Watching It Go"></a>
+  <a href="docs/films/shared-breath_EN.md"><img width="32%" src="docs/films/watch/yawn.webp" alt="Shared Breath"></a>
+  <a href="docs/films/shooting-stars_EN.md"><img width="31.53%" src="docs/films/frames/christmas-16_5.webp" alt="Where Shooting Stars Come From"></a>
+</p>
+
+[**Watching It Go**](docs/films/watching_EN.md)　The train is gone by the time the eye turns. I stopped at the test render.
+
+[**Shared Breath**](docs/films/shared-breath_EN.md)　Can the steel face outside stifle a yawn?
+
+[**Where Shooting Stars Come From**](docs/films/shooting-stars_EN.md)　The girl smiles. Did the little smith see it?
+
+### What catches your eye on a phone?
+
+<p align="center">
+  <a href="docs/films/no-record_EN.md"><img width="32%" src="docs/films/frames/no-record-hand-14_9.webp" alt="No Record Found"></a>
+  <a href="docs/films/white-dove_EN.md"><img width="32%" src="docs/films/frames/white-dove-13_25.webp" alt="White Dove"></a>
+  <a href="docs/films/billiards_EN.md"><img width="32%" src="docs/films/frames/billiards-aim-3_75.webp" alt="Billiards"></a>
+</p>
+
+[**No Record Found**](docs/films/no-record_EN.md)　The man keeps reading. His shadow makes a run for it.
+
+[**White Dove**](docs/films/white-dove_EN.md)　As the flock parts, a figure appears in the space between the birds.
+
+[**Billiards**](docs/films/billiards_EN.md)　Cover the row of lamps. Do you still look at the cue ball first?
+
 <a id="quick-start"></a>
+<a id="input-card"></a>
 <a id="model-comparison"></a>
 
-### The stance on the left, the surf on the right
+## Try it with two references
+
+I want the rider as close to the horse as she is on the left, with the spray from the right. Ask for both at once and she tends to lean back with the wave.
 
 <p align="center">
   <a href="docs/images/v2/model-compiler-midjourney.webp"><img width="49%" src="docs/images/v2/model-compiler-midjourney.webp" alt="Image 1, Midjourney. A rider in a silver mask stands beside a black horse."></a>
-  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="Image 2, Nano Banana. A wave breaks behind the rider’s shoulder, scattering backlit spray."></a>
+  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49.3%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="Image 2, Nano Banana. A wave breaks behind the rider’s shoulder, scattering backlit spray."></a>
 </p>
 
-Attach the [left image from Midjourney](docs/images/v2/model-compiler-midjourney.webp) first for the rider and pose, then the [right image from Nano Banana](docs/images/v2/model-compiler-nano-banana.webp) for the spray. Send both originals to Dream Director with this brief.
+Attach the two frames in order. The detail I’d call out is **the sliver of sky between the mask and the horse**.
 
 ```text
-Use $zy-cinematic-realism.
-Keep the rider and pose from image one.
-Leave a sliver of sky between the
-silver mask and the horse’s head.
-Borrow only the surf from image two.
-A wave breaks behind her shoulder.
-Horse and rider hold their ground
-as backlit spray fills the air.
-One vertical Midjourney V9 prompt.
+$zy-cinematic-realism
+Keep the rider upright
+as in image one.
+Leave a sliver of sky
+between her mask and
+the horse’s head.
+From image two, take
+only the spray behind
+her shoulder.
+One portrait prompt
+for Midjourney V9.
 ```
 
-<sub>This new exercise uses two originals from the [v2.0 four-model comparison](docs/model-comparison.md). The same set includes images from [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) and [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp).</sub>
+[Left image](docs/images/v2/model-compiler-midjourney.webp) · [Right image](docs/images/v2/model-compiler-nano-banana.webp) · [Compare the models](docs/model-comparison.md)
 
 <a id="showcase"></a>
 <a id="dream-decode"></a>
+<a id="story-to-frame"></a>
+
+<details>
+<summary><strong>Two more exercises · Reflections on a bus and a change of lead</strong></summary>
 
 ### Can their eyes meet if neither man turns?
 
@@ -45,48 +109,45 @@ One vertical Midjourney V9 prompt.
 
 The interrogation went badly. On the last bus home neither detective speaks. A light passes across the window.
 
-<details>
-<summary><strong>Try an eight-second take with this still</strong></summary>
+<strong>Try an eight-second take with this still</strong>
 
 Attach the [night bus](docs/images/hero-night-bus.png) as the only opening frame.
 
 ```text
-Use $zy-cinematic-realism.
-One eight-second take from the back row.
-Neither man turns. As the bus passes
-a streetlight, two faces appear in
-the right window. Their eyes meet
-in the glass. Hold for one beat.
-The light falls behind the bus.
-Only rain streaks remain on the glass.
-Keep the deep shadows and cool green
-ceiling lights. Kling 4.5 prompt only.
+$zy-cinematic-realism
+Eight seconds, one take
+from the back row.
+Neither man turns.
+A streetlight passes.
+Two faces appear in
+the right window.
+Their eyes meet there.
+Hold for one beat.
+The light fades.
+Only rain streaks remain.
+Keep the deep shadows
+and cool green lighting.
+Kling 4.5 prompt only.
 ```
 
 Watch once on mute. If you miss the exchange, lengthen just the reflection.
 
-</details>
-
-<details>
-<summary>Take the light into a watch repair shop</summary>
+**Take the light into a watch repair shop**
 
 ```text
-Use $zy-cinematic-realism.
-Borrow only the color contrast,
+$zy-cinematic-realism
+Borrow just the colors,
 shadows and reflections.
-Before dawn, a watchmaker closes
-a pocket watch at the bench.
-Chest-up. Keep a touch of warmth
-on the hand and lid. Leave the bus,
-detectives and clothes behind.
-Give me a Midjourney V9 prompt.
+Before dawn, a watchmaker
+closes a pocket watch.
+Chest-up. Keep warm light
+on the hand and lid.
+Leave the bus, detectives
+and clothes behind.
+Midjourney V9 prompt.
 ```
 
 [Reference](docs/images/hero-night-bus.webp) · [Five visual rules](docs/dream-decode-example.md) · [Decode Card](zy-cinematic-realism/references/decode-card.md)
-
-</details>
-
-<a id="story-to-frame"></a>
 
 ### By the second frame, she leads
 
@@ -96,43 +157,45 @@ Watch their hands. He leads in the first frame. In the second, she steps ahead a
 
 [*Titanic* screenplay exercise and stills](docs/titanic-story-to-frame.md) · [The Last Photograph](docs/last-photo-art-development.md) · [Last Bus Testimony, the reverse shot](docs/last-bus-testimony-asset-pack.md)
 
-<a id="motion"></a>
+</details>
 
-## Seven films. Which shots survived?
+<a id="install-codex"></a>
+<a id="use-chatgpt"></a>
+<a id="install"></a>
 
-**We dropped this take of *Watching It Go*.** The three-panel storyboard appeared on screen. Even with that first second cut, the far faces woke before the near ones. By the time the nearest eye moved, the train had left the frame.
+## Install or upgrade
 
-[Why the shot failed](zy-cinematic-realism/references/motion-cases.md#farewell) · [Who catches the yawn in *Shared Breath*?](zy-cinematic-realism/references/motion-cases.md#breath)
+**[v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)** · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [Release notes](RELEASE_NOTES.md#release-notes-en)
 
-| Film | What to watch |
-| --- | --- |
-| [White Dove](zy-cinematic-realism/references/motion-cases.md#dove) | Which lock of hair appears as the white wing clears the lens? |
-| [Billiards](zy-cinematic-realism/references/motion-cases.md#billiards) | The table returns. Does the cut catch on the third replay? |
-| [Nocturne 07](zy-cinematic-realism/references/motion-cases.md#nocturne) | Vera plants her foot on a window frame. The wall rolls into a runway. |
-| [No Record Found](zy-cinematic-realism/references/motion-cases.md#missing) | A shadow climbs a trouser leg and casts a shadow of its own. |
-| [Where Shooting Stars Come From](zy-cinematic-realism/references/motion-cases.md#meteor) | You recognized the bent tip. Why did the smith tip the whole bucket? |
+- **ChatGPT**　[Upload the full ZIP](docs/getting-started_EN.md#use-chatgpt) if you have Skills. You can also [try it in a chat](docs/chat-starter-en.md).
+- **Codex**　Import the whole [zy-cinematic-realism folder](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism) using the [install guide](docs/getting-started_EN.md#install-codex).
 
-[The seven studies](zy-cinematic-realism/references/motion-cases.md) document decisions on 13 earlier clips in written notes. The proposed revisions await new renders. The full notes and both exercises below are in Chinese.
+<details>
+<summary>Upgrading from a beta or an earlier release?</summary>
 
-**[Nocturne 07 · First-frame and motion prompts for a 15-second take](docs/examples/v3-motion/README.md)** · [45-second chase breakdown](docs/v3-motion.md)
+All editions use `$zy-cinematic-realism`. Back up the old folder, replace the entire folder and reload. Check the version. Replacing just the entry file leaves out the cases and reference library.
 
+</details>
+
+<a id="advanced"></a>
 <a id="core-workflows"></a>
 <a id="use-cases"></a>
-<a id="advanced"></a>
 <a id="asset-pack"></a>
 <a id="continuity"></a>
 <a id="prompt-doctor"></a>
 
-## Choose a starting point
+## Notes and tools
 
-| You have | Try asking | Guide |
-| --- | --- | --- |
-| A script | Find the turn in their relationship. Develop just the setting. | [Story](zy-cinematic-realism/references/story-visual-development.md) |
-| Two references | Use the first for color and the second for framing. | [Decode](zy-cinematic-realism/references/dream-decode.md) |
-| A first frame | I only have start and end slots. Describe the eye movement in words. | [Frames](zy-cinematic-realism/references/first-frame.md) · [Shots](zy-cinematic-realism/references/motion-director.md) |
-| Approved artwork | Plan a reverse shot. Add only the missing references. | [Assets](zy-cinematic-realism/references/asset-pack.md) · [Continuity](zy-cinematic-realism/references/continuity-cards.md) |
-| Two takes | Align the cue strikes. Is either take ready for HD? | [Review](zy-cinematic-realism/references/motion-review.md) |
-| One issue | Keep the face and framing. Fix only the bright background. | [Repair](zy-cinematic-realism/references/result-repair.md) |
+[45-second chase](docs/v3-motion.md) · [Portrait exercise](docs/examples/v3-motion/README.md) · [Notes on all seven films](zy-cinematic-realism/references/motion-cases.md) (in Chinese)
+
+<details>
+<summary><strong>Shot planning, continuity and revisions</strong></summary>
+
+- **Before the shoot** · [Scenes from a script](zy-cinematic-realism/references/story-visual-development.md) · [Reading a reference](zy-cinematic-realism/references/dream-decode.md) · [Opening frames](zy-cinematic-realism/references/first-frame.md) · [Shot planning](zy-cinematic-realism/references/motion-director.md)
+- **Another angle on the same character** · [Cast and prop sheets](zy-cinematic-realism/references/asset-pack.md) · [Continuity](zy-cinematic-realism/references/continuity-cards.md)
+- **After the first render** · [Compare takes](zy-cinematic-realism/references/motion-review.md) · [Fix a detail](zy-cinematic-realism/references/result-repair.md)
+
+</details>
 
 <a id="historical-director-comparison"></a>
 <a id="director-method"></a>
@@ -145,15 +208,20 @@ Watch their hands. He leads in the first frame. In the second, she steps ahead a
 
 On the left we see what the detective is comparing. On the right we watch through glass, as if standing outside the door. [All six views and prompts](docs/director-style-comparison.md) come from the v1.2 comparison.
 
-Choose a subtle, clear or strong influence while retaining locked action and camera positions. [38 directors](zy-cinematic-realism/references/directors/index.md) · [How strength works](zy-cinematic-realism/references/director-routing.md)
+If you only want the lighting, tell it to keep the blocking and camera position. [38 directors](zy-cinematic-realism/references/directors/index.md) · [How strength works](zy-cinematic-realism/references/director-routing.md)
 
 </details>
 
 <a id="model-router"></a>
 
+<details>
+<summary><strong>Supported image and video models</strong></summary>
+
 **Image prompts**　Midjourney V9, GPT Image 2.5, Seedream 5.5 and Nano Banana. Explicit requests can target GPT Image 2, Seedream 5.0 Pro or Midjourney V8.2 editing.
 
 **Video prompts**　[Kling 4.5 Preview](zy-cinematic-realism/references/models/kling-45.md) and model-neutral shot plans. Render in your chosen tool. Available timing, aspect ratio and input slots depend on its interface.
+
+</details>
 
 <details>
 <summary><strong>Photography, visual references and continuity</strong></summary>
@@ -164,24 +232,11 @@ Choose a subtle, clear or strong influence while retaining locked action and cam
 
 </details>
 
-<a id="install-codex"></a>
-<a id="use-chatgpt"></a>
-<a id="install"></a>
-
-## Install or upgrade
-
-**[Download the v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)** · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [Release notes](RELEASE_NOTES.md#release-notes-en)
-
-- **ChatGPT**　[Upload the ZIP](docs/getting-started_EN.md#use-chatgpt) if your interface offers Skills. Otherwise try the [standalone chat starter](docs/chat-starter-en.md).
-- **Codex**　Follow the [installation guide](docs/getting-started_EN.md#install-codex) to import the [complete folder](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism).
-
-Stable and beta editions share `$zy-cinematic-realism`. Back up the old folder, replace it completely and reload. Copying just the entry file leaves out the cases and reference library.
-
 <a id="repository-structure"></a>
 <a id="validation"></a>
 
 <details>
-<summary>Validation and history</summary>
+<summary><strong>Validation and history</strong></summary>
 
 Automated checks cover versions, links, package contents and checksums. Each study identifies its original context. Manual test briefs support independent review of the generated work.
 

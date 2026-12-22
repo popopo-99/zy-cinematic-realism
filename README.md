@@ -5,36 +5,99 @@
   <img width="100%" src="docs/brand/dream-director-desktop.webp" alt="造梦师 Dream Director v3.0，蓝青色光立方中的 DD 标志。Break the Dream · Build it Better">
 </picture>
 
-**造梦师 3.0**　ChatGPT 和 Codex 的视觉创作 Skill。用参考图定画风，写提示词、排分镜、审样片。
+我是 ZY，做设计，也拍动画。**造梦师 Dream Director** 是我写给 ChatGPT 和 Codex 的一个 Skill。我会把草图、分镜、没拍好的片段发给它，一起琢磨下一镜怎么拍。你也可以拿自己的图试试。
 
-**[下载 v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[安装指南](docs/getting-started.md)　[免安装试用](docs/chat-starter-zh.md)　[短片七案](#motion)　[工具库](#advanced)　[English](README_EN.md)
+**[下载 3.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[安装](#install)　[免安装试用](docs/chat-starter-zh.md)　[English](README_EN.md)
 
-<a id="input-card"></a>
+<a id="motion"></a>
+
+## 第七号夜曲
+
+维克托买了一幅画。我想让他在自己的收藏室里，慢慢变成画里的人。
+
+<p align="center">
+  <a href="docs/films/frames/night-panther-portrait.webp"><img width="100%" src="docs/films/frames/night-panther-portrait.webp" alt="维克托仰头看画，金色画框里的黑豹低头望向他。"></a>
+</p>
+
+**00:50**　维克托看着画框里的黑豹。
+
+<p align="center">
+  <a href="docs/films/frames/night-panther-standoff.webp"><img width="100%" src="docs/films/frames/night-panther-standoff.webp" alt="镜头贴着黑豹的前爪，碎玻璃另一头是退到窗边的维克托。"></a>
+</p>
+
+**01:32**　再看窗框，里面是维克托。
+
+我会把这两帧发给造梦师，问它一个问题。
+
+> 黑豹已经进屋了。我想让观众比维克托早几秒发现它。中间只能加一镜，你会怎么拍？
+
+**[看我拍的那一镜 →](docs/films/nocturne.md)**
+
+## 另外六部短片
+
+点开画面，就能看样片和拍摄笔记。
+
+### 一个动作，晚半拍会怎样？
+
+<p align="center">
+  <a href="docs/films/watching.md"><img width="32%" src="docs/films/frames/watching-6_1.webp" alt="目送"></a>
+  <a href="docs/films/shared-breath.md"><img width="32%" src="docs/films/watch/yawn.webp" alt="共呼吸"></a>
+  <a href="docs/films/shooting-stars.md"><img width="31.53%" src="docs/films/frames/christmas-16_5.webp" alt="流星的由来"></a>
+</p>
+
+[**目送**](docs/films/watching.md)　眼珠转过去时，车已经走了。
+
+[**共呼吸**](docs/films/shared-breath.md)　窗外那张铁脸能忍住哈欠吗？
+
+[**流星的由来**](docs/films/shooting-stars.md)　女孩笑了，小铁匠看见了吗？
+
+### 缩到手机上，第一眼看见什么？
+
+<p align="center">
+  <a href="docs/films/no-record.md"><img width="32%" src="docs/films/frames/no-record-hand-14_9.webp" alt="查无此人"></a>
+  <a href="docs/films/white-dove.md"><img width="32%" src="docs/films/frames/white-dove-13_25.webp" alt="白鸽"></a>
+  <a href="docs/films/billiards.md"><img width="32%" src="docs/films/frames/billiards-aim-3_75.webp" alt="台球"></a>
+</p>
+
+[**查无此人**](docs/films/no-record.md)　读报的人没动，影子跑了。
+
+[**白鸽**](docs/films/white-dove.md)　白鸽散开，正好空出一个人。
+
+[**台球**](docs/films/billiards.md)　遮住吊灯，还会先看白球吗？
+
 <a id="quick-start"></a>
+<a id="input-card"></a>
 <a id="model-comparison"></a>
 
-### 留下左图的站姿，借右图的浪
+## 拿两张图试一次
+
+我喜欢左图里骑士和黑马挨得那么近，也喜欢右图的浪。麻烦的是，一说「把两张合起来」，骑士很容易跟着往后仰。
 
 <p align="center">
   <a href="docs/images/v2/model-compiler-midjourney.webp"><img width="49%" src="docs/images/v2/model-compiler-midjourney.webp" alt="图一，Midjourney。戴银色面甲的骑士站在黑马身旁。"></a>
-  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="图二，Nano Banana。海浪从骑士肩后炸开，水珠在逆光里散开。"></a>
+  <a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="49.3%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="图二，Nano Banana。海浪从骑士肩后炸开，水珠在逆光里散开。"></a>
 </p>
 
-先上传[左图（Midjourney）](docs/images/v2/model-compiler-midjourney.webp)定人物和站姿，再上传[右图（Nano Banana）](docs/images/v2/model-compiler-nano-banana.webp)取浪花。把下面这段话和两张原图一起发给造梦师。
+把两张图从左到右发给造梦师，试试这段话。
 
 ```text
-请用 $zy-cinematic-realism。
-第一张定人物和站姿。骑士贴近黑马，
-银色面甲和马头之间只留一线天空。
-第二张只取浪花，浪从她肩后炸开。
-人和马都站稳，水珠在逆光里散开。
-给我一条 Midjourney V9 竖幅提示词。
+$zy-cinematic-realism
+按第一张的站姿，骑士站直。
+面甲和马头之间只留一线天。
+第二张只借浪花。
+让浪花从她肩后打上来。
+请写竖版提示词。
+我用 Midjourney V9。
 ```
 
-<sub>这道新练习用的是 [v2.0 四模型对照](docs/model-comparison.md)中的两张原图。同组还有 [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) 和 [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp) 的作品。</sub>
+[打开左图](docs/images/v2/model-compiler-midjourney.webp) · [打开右图](docs/images/v2/model-compiler-nano-banana.webp) · [模型对照](docs/model-comparison.md)
 
 <a id="showcase"></a>
 <a id="dream-decode"></a>
+<a id="story-to-frame"></a>
+
+<details>
+<summary><strong>再试两题 · 车窗与舞池</strong></summary>
 
 ### 两个人都没回头，怎么让他们对视？
 
@@ -42,43 +105,41 @@
 
 审讯失败。两名侦探坐末班车回家，谁也没开口。车窗上闪过一道光。
 
-<details>
-<summary><strong>拿这张原图做一个 8 秒长镜头</strong></summary>
+<strong>拿这张原图做一个 8 秒长镜头</strong>
 
 把[夜班车原图](docs/images/hero-night-bus.png)作为唯一首帧，附上这段要求。
 
 ```text
-请用 $zy-cinematic-realism。
-8 秒，一镜到底。机位留在后排。
+$zy-cinematic-realism
+8 秒，一镜到底。
+机位留在后排。
 两个人都不回头。
-车驶过路灯，右侧玻璃上浮出两张脸。
-两道目光在倒影里相遇，停一拍。
-路灯退到车后，玻璃只剩下雨痕。
+车驶过路灯。
+右侧车窗映出两张脸。
+两人在倒影里对视，停一拍。
+路灯远去，窗上只剩雨痕。
 保留冷绿顶灯和大片暗部。
 只给可灵 4.5 提示词。
 ```
 
 生成后静音看一次。如果两道目光一闪就过去，只延长倒影停留的时间。
 
-</details>
-
-<details>
-<summary>只借车厢的光，换成凌晨的修表铺</summary>
+**只借车厢的光，换成凌晨的修表铺**
 
 ```text
-请用 $zy-cinematic-realism。
-参考图只管冷暖、暗部和玻璃反射。
-凌晨，修表师在工作台前合上怀表。
-胸像中景，手和表盖上留一点暖光。
-不带入公交、侦探或原来的服装。
-给我 Midjourney V9 提示词。
+$zy-cinematic-realism
+只借原图的冷暖和暗部，
+保留玻璃反光。
+凌晨，修表师在工作台前
+合上怀表。
+胸像中景。
+手和表盖上留一点暖光。
+去掉公交、侦探和原服装。
+只要提示词。
+我用 Midjourney V9。
 ```
 
 [参考原图](docs/images/hero-night-bus.webp)　[拆解五条视觉规律](docs/dream-decode-example.md)　[解梦卡](zy-cinematic-realism/references/decode-card.md)
-
-</details>
-
-<a id="story-to-frame"></a>
 
 ### 看到第二张，领舞的人换了
 
@@ -88,65 +149,71 @@
 
 [《泰坦尼克号》剧本练习与原图](docs/titanic-story-to-frame.md)　[原创故事《最后一张照片》](docs/last-photo-art-development.md)　[《末班证词》反打](docs/last-bus-testimony-asset-pack.md)
 
-<a id="motion"></a>
+</details>
 
-## 七部短片，哪些镜头值得留？
+<a id="install-codex"></a>
+<a id="use-chatgpt"></a>
+<a id="install"></a>
 
-**《目送》这版，我们放弃了。** 开场误把三格分镜一起放了出来。即使剪掉这一秒，后排的眼睛依然比前排先睁开。等最近的眼睛终于转动，列车已经出了画。
+## 安装与升级
 
-[看《目送》失败复盘](zy-cinematic-realism/references/motion-cases.md#farewell)　[再看《共呼吸》，谁接住了乘客的哈欠？](zy-cinematic-realism/references/motion-cases.md#breath)
+**[安装包 v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)** · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [版本说明](RELEASE_NOTES.md)
 
-| 再看一遍 | 留意这一刻 |
-| --- | --- |
-| [白鸽](zy-cinematic-realism/references/motion-cases.md#dove) | 白翼扫过镜头，先露出哪一缕头发？ |
-| [台球](zy-cinematic-realism/references/motion-cases.md#billiards) | 球桌回到原位，连播三次还有停顿吗？ |
-| [第七号夜曲](zy-cinematic-realism/references/motion-cases.md#nocturne) | 薇拉的鞋底踩实窗框，墙面才转成跑道。 |
-| [查无此人](zy-cinematic-realism/references/motion-cases.md#missing) | 影子沿着裤脚爬上去，自己却多了一道影子。 |
-| [流星的由来](zy-cinematic-realism/references/motion-cases.md#meteor) | 观众记住了星星的弯尖，能说出小铁匠为什么倒出整桶星星吗？ |
+- **ChatGPT**　有 Skills 入口就[上传 ZIP](docs/getting-started.md#use-chatgpt)。找不到入口，可以先用[免安装版](docs/chat-starter-zh.md)。
+- **Codex**　按[安装教程](docs/getting-started.md#install-codex)导入[整个目录](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)。
 
-[七案手记](zy-cinematic-realism/references/motion-cases.md) 记录了 13 条历史样片的取舍。这里提供文字复盘，改写的镜头还未重新生成。
+<details>
+<summary>已经装过旧版或 Beta？</summary>
 
-**[《第七号夜曲》15 秒首帧与运镜提示词](docs/examples/v3-motion/README.md)**　[45 秒追逐拆解](docs/v3-motion.md)
+几个版本共用 `$zy-cinematic-realism` 这个名字。先备份旧目录，再换掉整个文件夹。重新加载后检查版本号。只换入口文件会漏掉案例和参考库。
 
+</details>
+
+<a id="advanced"></a>
 <a id="core-workflows"></a>
 <a id="use-cases"></a>
-<a id="advanced"></a>
-
 <a id="asset-pack"></a>
 <a id="continuity"></a>
 <a id="prompt-doctor"></a>
 
-## 按手上的材料找工具
+## 拍片手记与工具
 
-| 手上有 | 可以直接这样说 | 深入了解 |
-| --- | --- | --- |
-| 一段剧本 | 先找出两人关系转变的一刻，只做场景美术概念。 | [剧本开发](zy-cinematic-realism/references/story-visual-development.md) |
-| 两张参考 | 第一张只管颜色，第二张只管构图。 | [解梦](zy-cinematic-realism/references/dream-decode.md) |
-| 一张首帧 | 只有首尾帧入口，中间的追视写进动作。 | [选帧](zy-cinematic-realism/references/first-frame.md) · [分镜](zy-cinematic-realism/references/motion-director.md) |
-| 一组定稿 | 下一镜要反打，只补缺少的参考。 | [资产](zy-cinematic-realism/references/asset-pack.md) · [连续性](zy-cinematic-realism/references/continuity-cards.md) |
-| 两条样片 | 对齐出杆那一刻，判断哪条值得上高清。 | [审片](zy-cinematic-realism/references/motion-review.md) |
-| 一处问题 | 构图和脸都保留，只修过亮的背景。 | [局部修复](zy-cinematic-realism/references/result-repair.md) |
+[横版追逐戏](docs/v3-motion.md) · [竖屏长镜头](docs/examples/v3-motion/README.md) · [七部短片](zy-cinematic-realism/references/motion-cases.md)
+
+<details>
+<summary><strong>分镜、人物连续性和改片</strong></summary>
+
+- **开拍前**　[从剧本挑画面](zy-cinematic-realism/references/story-visual-development.md) · [拆参考图](zy-cinematic-realism/references/dream-decode.md) · [选首帧](zy-cinematic-realism/references/first-frame.md) · [写分镜](zy-cinematic-realism/references/motion-director.md)
+- **换个角度拍同一个人**　[准备人物和道具图](zy-cinematic-realism/references/asset-pack.md) · [把前一镜的细节带过来](zy-cinematic-realism/references/continuity-cards.md)
+- **拿到第一版以后**　[比较两条样片](zy-cinematic-realism/references/motion-review.md) · [只改出问题的地方](zy-cinematic-realism/references/result-repair.md)
+
+</details>
 
 <a id="historical-director-comparison"></a>
 <a id="director-method"></a>
 <a id="creative-grammar"></a>
 
 <details>
-<summary><strong>换个机位再看一次 · 证据室的六种拍法</strong></summary>
+<summary><strong>同一间证据室的六种拍法</strong></summary>
 
 <p><a href="docs/images/director-style-comparison/baseline.webp"><img width="49%" src="docs/images/director-style-comparison/baseline.webp" alt="基准构图，侦探举着员工卡比对墙上投影"></a> <a href="docs/images/director-style-comparison/wong-kar-wai.webp"><img width="49%" src="docs/images/director-style-comparison/wong-kar-wai.webp" alt="王家卫方法参考，门框和玻璃遮住侦探的一部分"></a></p>
 
 左边先看清侦探在比对什么，右边隔着玻璃看他，更像有人在门外目睹这一刻。[六种视角与完整提示词](docs/director-style-comparison.md) 来自 v1.2 的同场景对照。
 
-当前工作流可指定轻微、明确或强烈的参考程度，优先保留你锁定的动作和机位。[38 位导演索引](zy-cinematic-realism/references/directors/index.md) · [参考强度](zy-cinematic-realism/references/director-routing.md)
+如果只想借一点光影，记得说清楚动作和机位要留着。[38 位导演索引](zy-cinematic-realism/references/directors/index.md) · [参考强度](zy-cinematic-realism/references/director-routing.md)
 
 </details>
 
 <a id="model-router"></a>
 
+<details>
+<summary><strong>支持哪些图像和视频模型？</strong></summary>
+
 **图像**　Midjourney V9、GPT Image 2.5、Seedream 5.5、Nano Banana。可按需指定 GPT Image 2、Seedream 5.0 Pro 或 Midjourney V8.2 编辑流程。
 
 **视频**　[可灵 4.5 Preview](zy-cinematic-realism/references/models/kling-45.md) 和通用分镜。造梦师交付方案和提示词，生成在你选择的工具中进行。可用时长、画幅和输入位置以实际界面为准。
+
+</details>
 
 <details>
 <summary><strong>摄影、画风迁移和连续创作资料库</strong></summary>
@@ -157,24 +224,11 @@
 
 </details>
 
-<a id="install-codex"></a>
-<a id="use-chatgpt"></a>
-<a id="install"></a>
-
-## 安装与升级
-
-**[下载 v3.0.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　·　[SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)　·　[版本说明](RELEASE_NOTES.md)
-
-- **ChatGPT**　有 Skills 入口时[上传完整 ZIP](docs/getting-started.md#use-chatgpt)。没有入口时，粘贴[基础聊天版](docs/chat-starter-zh.md)即可试用。
-- **Codex**　按[安装教程](docs/getting-started.md#install-codex)导入仓库中的 [zy-cinematic-realism 文件夹](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)。
-
-旧版和测试版共用 `$zy-cinematic-realism`。先备份旧目录，再整体替换，重新加载后检查版本号。只复制入口文件会遗漏案例和参考库。
-
 <a id="repository-structure"></a>
 <a id="validation"></a>
 
 <details>
-<summary>验证范围与版本历史</summary>
+<summary><strong>验证范围与版本历史</strong></summary>
 
 自动检查覆盖版本、资源引用、安装包内容和校验值。作品来自各自标注的创作阶段。人工回归题用于复测，画质与叙事需要查看实际输出。
 
@@ -191,4 +245,4 @@
 
 项目采用 [CC BY-NC 4.0](LICENSE)。改编分享请保留署名与来源，商业使用或重新打包售卖需另获授权。生成的提示词与作品不自动归项目作者所有。
 
-[授权与联系](docs/licensing.md)　·　[NOTICE](NOTICE.md)　·　[反馈问题](https://github.com/popopo-99/zy-cinematic-realism/issues)　·　[返回顶部 ↑](#top)
+[授权](docs/licensing.md) · [NOTICE](NOTICE.md) · [反馈问题](https://github.com/popopo-99/zy-cinematic-realism/issues) · [回顶部 ↑](#top)

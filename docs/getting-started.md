@@ -1,162 +1,97 @@
-# 安装与第一次使用
+# 第一次用造梦师
 
-本文对应 **v3.0.0 正式版**。下载[完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)（[SHA-256 校验文件](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)），或安装 [main 分支完整源码](https://github.com/popopo-99/zy-cinematic-realism/tree/main/zy-cinematic-realism)。具体更新见[版本说明](../RELEASE_NOTES.md)。
+想先看看它能帮你做什么？打开[聊天版](chat-starter-zh.md)，把里面的文字贴进对话，再试试下面这个镜头。只要看图和改提示词，暂时用不上生成积分。
 
+[安装到 ChatGPT](#use-chatgpt)　·　[安装到 Codex](#install-codex)　·　[English](getting-started_EN.md)
 
-**升级或回退**　2.7、3.0 测试版和正式版共用 `$zy-cinematic-realism`。先备份现有目录到 Skills 搜索范围以外，完整替换并重新加载。核对入口 `SKILL.md` 的 Public edition 为 v3.0.0，显示名为“造梦师 · Dream Director 3.0”。回退可恢复备份，或安装 [2.7 旧版](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) 或 [历史测试版](beta.md)。请选带版本号的安装包，GitHub 自动生成的 Source code 包含整个仓库。
+## 我拍了一条没法用的片子
 
-**先试一次**　输入“请用 $zy-cinematic-realism 讲《目送》开头为什么失败。我的入口只有首尾帧，开场要满屏，只给一种修改。” 应该先选一格能独立开场的画面，再用文字交代追视顺序。无需消耗生成积分。
+<p align="center">
+  <a href="films/frames/watching-0.webp"><img width="32%" src="films/frames/watching-0.webp" alt="开场，三格分镜同时出现"></a>
+  <a href="films/frames/watching-6_1.webp"><img width="32%" src="films/frames/watching-6_1.webp" alt="6.1 秒，远处睁眼，近处闭眼"></a>
+  <a href="films/frames/watching-9_7.webp"><img width="32%" src="films/frames/watching-9_7.webp" alt="9.7 秒，近处眼睛转动，车已出画"></a>
+</p>
 
-[七案镜头笔记](../zy-cinematic-realism/references/motion-cases.md) · [15 秒练习](examples/v3-motion/README.md) · [摄影和画风迁移](v2.7-quick-start.md)
-
-<a id="install-codex"></a>
-## 安装到 Codex
-
-OpenAI 当前文档说明，Codex 会从用户级 `$HOME/.agents/skills` 与项目级 `.agents/skills` 目录发现 Skill；也可以让内置的 `$skill-installer` 从其他 GitHub 仓库安装。详见 [OpenAI：Build skills](https://learn.chatgpt.com/docs/build-skills)。
-
-### 方法一：让 Codex 从 GitHub 安装
-
-在 Codex 中输入：
+这是[《目送》的 15 秒样片](films/watching.md)。我想让一座城市目送末班车，开场却蹦出了整张分镜表。把上面三张截图依次发到能看图的对话里，附上这几句。
 
 ```text
-请使用 $skill-installer，从下面的 GitHub 仓库安装 zy-cinematic-realism：
-https://github.com/popopo-99/zy-cinematic-realism
-使用 main 分支，Skill 文件夹为 zy-cinematic-realism。
+我想让巨脸看着末班车开过去。
+这是开场、第 6.1 秒和第 9.7 秒的截图。
+剪掉开头一秒能救吗？
+我只能传首帧和尾帧。帮我选开场画面，
+再写一句话，交代眼睛什么时候动。
 ```
 
-如果当前 Codex 界面提供 Skills 安装或本地导入入口，也可以选择 Release 下载的 ZIP，或解压后的 `zy-cinematic-realism` 文件夹。不同产品界面的入口可能不同。
+对照原片看看。第一秒剪得掉，眼睛转晚了这件事还在。下一次可以用一张铺满画面的列车图开场，接着写「车头经过鼻梁，最近的眼睛睁开，视线跟着还在画里的车尾往右走。」
 
-### 方法二：手动安装
+## 装完整的 3.0
 
-解压 [v3.0.0 完整安装 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)，或下载 main 分支源码，将完整的 `zy-cinematic-realism` 文件夹复制到用户级 Skills 目录。
+**[下载 v3.0.0 安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　·　[SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)　·　[更新说明](../RELEASE_NOTES.md)
 
-**Windows**
-
-```text
-%USERPROFILE%\.agents\skills\zy-cinematic-realism
-```
-
-**macOS / Linux**
-
-```text
-$HOME/.agents/skills/zy-cinematic-realism
-```
-
-也可以只在某个项目中安装：
-
-```text
-项目目录/.agents/skills/zy-cinematic-realism
-```
-
-Codex 通常会自动发现变更；如果没有出现，请重新启动 Codex。安装后输入：
-
-```text
-请使用 $zy-cinematic-realism，把“两个侦探在审讯失败后坐夜班公交车回警局”转换成真实电影单帧 Prompt。
-```
+聊天版适合先试一张图。要用完整的导演库、模型说明和[七部片子的笔记](../zy-cinematic-realism/references/motion-cases.md)，下载上面带版本号的 ZIP。样片放在[GitHub 的短片区](../README.md#motion)，不用跟着安装包一起下载。
 
 <a id="use-chatgpt"></a>
-## 在 ChatGPT 中使用
 
-### 有 Skills 安装入口
+### 在 ChatGPT 里用
 
-根据 OpenAI 当前说明，Personal Skills 通常面向 ChatGPT Business、Enterprise、Healthcare 和 Edu 用户，实际可用性还会受到工作区设置和权限影响。不要假设所有 ChatGPT 账户都已经开放此功能。详见 [OpenAI：Skills in ChatGPT](https://help.openai.com/en/articles/20001066)。
+如果你的界面提供 Skills 上传功能，打开 **Plugins → Skills → Create → Upload from your computer**。上传整个 ZIP，等安装完成后，在新对话里输入 `$zy-cinematic-realism`。找不到上传入口也可以继续用[聊天版](chat-starter-zh.md)。[查看 ChatGPT 说明](https://help.openai.com/en/articles/20001066)
 
-如果你的账户或工作区已经开放 Skills：
+<a id="install-codex"></a>
 
-1. 在侧边栏打开 **Plugins / 插件**。
-2. 在 Plugin Directory 中进入 **Skills**。
-3. 选择 **Create**，再选择 **Upload from your computer**。
-4. 下载并上传 [v3.0.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)；不要只上传入口文件。
-5. 扫描和安装完成后，输入 `$zy-cinematic-realism`，或直接描述电影感 Prompt 任务。
+### 在 Codex 里用
 
-Personal Skills 需要分别添加到桌面端和 Web / 移动端，目前不会自动跨这些界面同步。
-
-### 没有 Skills 入口
-
-打开[自包含聊天入门版](chat-starter-zh.md)，将全文粘贴到能读取文字、并在需要时读取图片的 AI 对话，再附上想法或参考图。它包含基础创作、参考职责、媒介保真和局部修复规则，不需要访问仓库文件。
-
-这是基础聊天版，不包含完整的 38 位导演库、风格卡和模型参数适配器。完整能力需要安装整个 Skill 文件夹，或让对话能够访问其所需 references。**只复制 SKILL.md 不等于安装完整 Skill。**
-
-### 确认安装成功
+把下面这段发给 Codex，可以直接从 GitHub 安装。
 
 ```text
-请使用 $zy-cinematic-realism：
-雨夜便利店里，一个刚下班的女人双手握着热咖啡，不看镜头。
-直接给我 Seedream 5.5 普通提示词。
+请用 $skill-installer 安装这个项目里的 Skill。
+https://github.com/popopo-99/zy-cinematic-realism
+分支 main，目录 zy-cinematic-realism。
 ```
 
-收到提示词后，复制到 Seedream 5.5 生成。若 Skill 未出现，检查是否误放成两层同名目录。升级时避免同时保留两个同名副本。
+<details>
+<summary>手动安装、升级和回退</summary>
 
-### 从故事或剧本开始
+解压后把整个 `zy-cinematic-realism` 文件夹放到下面任意一个位置。只复制 `SKILL.md` 会漏掉参考资料。
 
-安装后直接附上你要开发的故事或剧本节选，用普通中文说明任务：
+- Windows　`%USERPROFILE%\.agents\skills\zy-cinematic-realism`
+- macOS / Linux　`$HOME/.agents/skills/zy-cinematic-realism`
+- 只在当前项目使用　`.agents/skills/zy-cinematic-realism`
+
+升级前，把旧目录备份到 Skills 目录以外，再整体替换。重新加载后，打开文件夹里的 `SKILL.md`，检查 `Public edition` 是否为 `v3.0.0`。如果找不到，先排除套了两层同名文件夹的情况，再重启 Codex。
+
+回退可以恢复备份，也可以装回 [2.7](https://github.com/popopo-99/zy-cinematic-realism/releases/tag/v2.7.0) 或[测试版](beta.md)。[Codex 安装说明](https://learn.chatgpt.com/docs/build-skills)
+
+</details>
+
+## 装好以后试这一句
 
 ```text
-请使用 $zy-cinematic-realism：
-我有一段短故事，先做给导演讨论的场景美术概念。
-提出空间、材料、人物造型、道具和光线的候选设计。
-区分原文事实、剧情解读和新增设计，先给模型中立方案。
-下面是故事节选：
-（在此粘贴你要开发的片段）
+请用 $zy-cinematic-realism 翻一下《目送》的笔记。
+车和眼睛要在什么时候同时出现在画面里？
+只改这一句，先别生成视频。
 ```
 
-美术概念帮助导演讨论视觉世界，空间、材料、人物造型、道具与光线仍是候选设计。想看故事里的关系变化，也可以直接说“挑人物关系变化的关键画面”；每张只选一个具体瞬间，不要求先做美术概念。按你这次的请求展开，一句话就能开始。
+如果回答里提到了末班车还在画面里时眼睛就得动，你可以接着换自己的镜头试试。
 
-会先根据可读文字理解人物的目标、阻力与变化；原文没有的设计会标为建议。若只想读懂剧情，写“先只分析，不给 Prompt”，就只交分析。
+## 换成你自己的故事
 
-美术方案或关键画面计划还不是最终 Prompt。需要提示词时，可以说“把这个美术概念编译成 Midjourney Prompt”，或“保留已接受的视觉设定，把选定的关键画面编译成 Prompt”；若一开始已要求 Prompt，就直接编译。沿用对话中已确定的模型，也可以先要模型中立 Prompt；Skill 不自动生图，实际生成需要你所用环境的生图功能。
+贴一小段剧本，说说你卡在哪里。比如「这里两个人一直在跳舞，你帮我挑一张能看出她开始主动的画面」。[舞会的三张图](titanic-story-to-frame.md)里，第二张是她先迈步，回头拉他。
 
-上传整个剧本时，说明想开发的场次；给电影名时，还需要可读取的片段或来源。电影记忆、字幕与电影剧照不能代替剧本文字证据。
+[![舞会的三个瞬间](brand/dance.webp)](titanic-story-to-frame.md)
 
-[《泰坦尼克号》三等舱舞会实战](titanic-story-to-frame.md)展示原文动作怎样进入原创视觉开发，包含 P01 认可方向及用户确认可用的新 P02/P03，配图为原创开发结果，非电影剧照。
+要继续画，就补一句「给我这一个瞬间的 Midjourney V9 提示词」。换对话时，带上选中的图和[项目交接卡](../zy-cinematic-realism/references/project-handoff.md)，特别是还要出现的角色。
 
-[《最后一张照片》美术概念与关键画面试用](last-photo-art-development.md)包含用户确认可用的空椅邀请、靠肩小笑和无人空间美术三张图，展示人物关系与场景设计的不同用途。
-
-### 在新对话恢复
-
-把完整解梦卡或项目交接卡重新提供给新对话。角色身份需要参考图时，也要重新附上可访问的图片；文字卡不能代替图片身份参考。Skill 不会自动保存项目或在对话之间同步卡片。
-
-[返回 README](../README.md) · [项目交接卡规则](../zy-cinematic-realism/references/project-handoff.md)
-
----
-
-这张卡片可选；一句话也能开始，无需填满表格。
-
-
-## 完整输入卡片
-
-第一次使用时，可以直接复制这张卡片。填不完也没关系：
+<details>
+<summary>需要把想法写下来时，用这张小抄</summary>
 
 ```text
-请使用 $zy-cinematic-realism：
-
-故事类型：
-时间与地点：
-人物：
-刚刚发生了什么：
-此刻的小动作：
-情绪：
-希望的观察位置：
-最不想出现的效果：
-目标模型（不确定可留空）：
-
-请输出：
-1. Scene Master
-2. 目标模型原生 Prompt
-3. 当前场景专属约束与 Avoid
+故事发生在哪里，刚才出了什么事？
+谁在做什么，观众从哪儿看？
+参考图里，哪一点一定要保留？
+我这次要一张图、一段分镜，还是一条提示词？
+准备在哪个模型里跑？
 ```
 
+</details>
 
-### 从认可画面准备后续素材
-
-```text
-请使用 $zy-cinematic-realism：
-这张画面的影调可以继续，后面要反打和手部近景。
-先准备必要资产方案与 Prompt，不要生图。
-人物页只控制身份和服装，正式画面沿用我的风格参考。
-```
-
-已有素材能用就复用，未展示的背面、鞋或空间标为候选设计。角色页和证物页的中性背景与照明不会自动成为成片影调。只有要求实际图片时才进入生成；明确授权的完整视觉试作可以继续到检查和局部修复。
-
-[《末班证词》实际案例](last-bus-testimony-asset-pack.md)展示这一流程及认可范围。
-
+[看《最后一张照片》的场景设计](last-photo-art-development.md)　·　[给《末班证词》补反打](last-bus-testimony-asset-pack.md)　·　[回到首页](../README.md)
