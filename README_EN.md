@@ -1,46 +1,69 @@
 <a id="top"></a>
 
-<h1 align="center"><a href="docs/dream-decode-example.md"><img src="docs/brand/dream-director-en.webp" width="100%" alt="Dream Director 3.0 · 造梦师. Two detectives sit apart on a night bus. Open the visual breakdown."></a></h1>
+<a href="docs/model-comparison.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/coast-dark.webp">
+  <img width="100%" src="docs/brand/coast.webp" alt="Dream Director 造梦师. A masked rider stands beside a black horse on the left and leans back into the breaking surf on the right. Open all four studies.">
+</picture></a>
 
-<p align="center"><strong>A visual skill for ChatGPT and Codex</strong><br>Turn artwork into image prompts and shot plans. Review takes and decide what to keep.</p>
+**Dream Director 3.0** is a visual skill for ChatGPT and Codex. Start with a reference, write image prompts, plan shots and review takes.
 
-<p align="center">
-  <a href="https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip"><img src="docs/brand/get-en.svg" width="118" alt="Download v3.0.0 ZIP"></a>&nbsp;
-  <a href="docs/getting-started_EN.md"><img src="docs/brand/guide-en.svg" width="96" alt="Installation guide"></a>
-</p>
-
-<p align="center"><a href="#quick-start">Start</a> · <a href="#motion">Films</a> · <a href="#showcase">Gallery</a> · <a href="#advanced">Library</a> · <a href="README.md">中文</a></p>
+**[Download v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[Install](docs/getting-started_EN.md)　[Try in chat](docs/chat-starter-en.md)　[Seven films](#motion)　[Tools](#advanced)　[中文](README.md)
 
 <a id="input-card"></a>
 <a id="quick-start"></a>
+<a id="model-comparison"></a>
 
-## 01　Start on the night bus
+### The stance on the left, the surf on the right
 
-Two detectives are riding home after a failed interrogation. Neither will speak first. **Can a passing light make their eyes meet just once?**
-
-After installation, attach the [unlettered cover](docs/images/hero-night-bus.png) and paste this request. You can also try the [standalone chat starter](docs/chat-starter-en.md).
+Attach the [Midjourney still](docs/images/v2/model-compiler-midjourney.webp) first and the [Nano Banana still](docs/images/v2/model-compiler-nano-banana.webp) second. Give Dream Director this brief.
 
 ```text
 Use $zy-cinematic-realism.
-One opening image of a night bus.
-Eight seconds, one continuous take
-from the back row. Both detectives
-keep their heads still.
-Two faces appear in the right
-window. Their eyes briefly meet.
-The reflections fade as the bus
-passes a streetlight. Keep deep
-shadows, rain on the glass and
-cool green ceiling lights.
-Kling 4.5 prompt only.
+Keep the rider and pose from image one.
+Leave a sliver of sky between the
+silver mask and the horse’s head.
+Borrow only the surf from image two.
+A wave breaks behind her shoulder.
+Horse and rider hold their ground
+as backlit spray fills the air.
+One vertical Midjourney V9 prompt.
 ```
 
-This is a new exercise using the cover. Watch the result once on mute. Can you follow both glances before the light fades? If they pass too quickly, try lengthening only the reflection.
+<sub>The cover comes from a [v2.0 comparison](docs/model-comparison.md) that also includes [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) and [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp). The brief above is a new exercise.</sub>
 
+<a id="showcase"></a>
 <a id="dream-decode"></a>
 
+### Can their eyes meet if neither man turns?
+
+[![Two detectives sit apart on a night bus under cool green lights.](docs/brand/night-bus.webp)](docs/images/hero-night-bus.png)
+
+The interrogation went badly. On the last bus home neither detective speaks. A light passes across the window.
+
 <details>
-<summary><strong>Prefer a still? Take the light from the bus into a watch repair shop.</strong></summary>
+<summary><strong>Try an eight-second take with this still</strong></summary>
+
+Attach the [night bus](docs/images/hero-night-bus.png) as the only opening frame.
+
+```text
+Use $zy-cinematic-realism.
+One eight-second take from the back row.
+Neither man turns. As the bus passes
+a streetlight, two faces appear in
+the right window. Their eyes meet
+in the glass. Hold for one beat.
+The light falls behind the bus.
+Only rain streaks remain on the glass.
+Keep the deep shadows and cool green
+ceiling lights. Kling 4.5 prompt only.
+```
+
+Watch once on mute. If you miss the exchange, lengthen just the reflection.
+
+</details>
+
+<details>
+<summary>Take the light into a watch repair shop</summary>
 
 ```text
 Use $zy-cinematic-realism.
@@ -54,73 +77,39 @@ detectives and clothes behind.
 Give me a Midjourney V9 prompt.
 ```
 
-[Reference](docs/images/hero-night-bus.webp) · [Five visual rules and a transfer example](docs/dream-decode-example.md) · [Decode Card](zy-cinematic-realism/references/decode-card.md)
+[Reference](docs/images/hero-night-bus.webp) · [Five visual rules](docs/dream-decode-example.md) · [Decode Card](zy-cinematic-realism/references/decode-card.md)
 
 </details>
 
-<a id="motion"></a>
-
-## 02　Turn the windows into a runway
-
-[![Nocturne 07. The window bands are vertical at 5 seconds, horizontal at 6 and vertical again at 7.](docs/brand/nocturne-roll.webp)](docs/v3-motion.md)
-
-<sub>Nocturne 07　/　00:05 — 00:07　/　Diagram of the camera roll, drawn for this guide.</sub>
-
-Give the audience something to follow through the roll. Hold one gold window frame in view until Vera’s foot plants. The wall becomes a runway.
-
-**[15-second continuous shot with prompts](docs/examples/v3-motion/README.md)** · [45-second chase breakdown](docs/v3-motion.md)
-
-### Seven films, seven questions
-
-| Shot notes | What to look for |
-| --- | --- |
-| [White Dove](zy-cinematic-realism/references/motion-cases.md#dove) | After white feathers fill the frame, who draws your eye first? |
-| [Billiards](zy-cinematic-realism/references/motion-cases.md#billiards) | The camera returns to the table. Does the cut still catch on replay? |
-| [Nocturne 07](zy-cinematic-realism/references/motion-cases.md#nocturne) | Can you track the chase through a camera roll and a transformation? |
-| [No Record Found](zy-cinematic-realism/references/motion-cases.md#missing) | How can a shadow climb a trouser leg without casting a second shadow? |
-| [Where Shooting Stars Come From](zy-cinematic-realism/references/motion-cases.md#meteor) | You recognize the crooked star. Can you tell why the smith tips the bucket? |
-| [Watching It Go](zy-cinematic-realism/references/motion-cases.md#farewell) · **Failed take** | Why does cutting the opening storyboard still leave the glances out of order? |
-| [Shared Breath](zy-cinematic-realism/references/motion-cases.md#breath) | A machine catches a yawn. Can you spot the distant response on a muted phone? |
-
-[The seven studies](zy-cinematic-realism/references/motion-cases.md) include observations from 13 earlier clips, proposed rewrites and decisions about which takes to keep. The rewrites await new renders. The full notes and the two exercises are in Chinese.
-
-<a id="showcase"></a>
 <a id="story-to-frame"></a>
 
-## 03　Tell a scene in three frames
+### By the second frame, she leads
 
 [![Three dance concepts. She follows, takes the lead and shares a laugh.](docs/brand/dance.webp)](docs/titanic-story-to-frame.md)
 
-**Follow, lead, laugh.** Watch their hands to see who leads. Open the strip for full-size concept frames and prompts from the v2.5 *Titanic* screenplay study.
+Watch their hands. He leads in the first frame. In the second, she steps ahead and pulls him along. By the time they reach the table, they’re laughing together.
 
-[Screenplay study](docs/titanic-story-to-frame.md) · [The Last Photograph](docs/last-photo-art-development.md) · [Last Bus Testimony, from an approved shot to its reverse](docs/last-bus-testimony-asset-pack.md)
+[*Titanic* screenplay exercise and stills](docs/titanic-story-to-frame.md) · [The Last Photograph](docs/last-photo-art-development.md) · [Last Bus Testimony, the reverse shot](docs/last-bus-testimony-asset-pack.md)
 
-<a id="historical-director-comparison"></a>
-<a id="director-method"></a>
-<a id="creative-grammar"></a>
+<a id="motion"></a>
 
-### One evidence room. Where should we stand?
+## Seven films. Which shots survived?
 
-<p><a href="docs/images/director-style-comparison/baseline.webp"><img width="49%" src="docs/images/director-style-comparison/baseline.webp" alt="Baseline. A detective compares a card with a projected face."></a> <a href="docs/images/director-style-comparison/wong-kar-wai.webp"><img width="49%" src="docs/images/director-style-comparison/wong-kar-wai.webp" alt="Wong Kar-wai reference. A door frame and glass partly obscure the detective."></a></p>
+**We dropped this take of *Watching It Go*.** The three-panel storyboard appeared on screen. Even with that first second cut, the far faces woke before the near ones. By the time the nearest eye moved, the train had left the frame.
 
-On the left we see what the detective is comparing. On the right we watch through glass, as if standing outside the door. [All six views and prompts](docs/director-style-comparison.md) come from the v1.2 comparison.
+[Why the shot failed](zy-cinematic-realism/references/motion-cases.md#farewell) · [Who catches the yawn in *Shared Breath*?](zy-cinematic-realism/references/motion-cases.md#breath)
 
-<details>
-<summary>Four more views · Kubrick, Villeneuve, Fincher and Malick</summary>
+| Film | What to watch |
+| --- | --- |
+| [White Dove](zy-cinematic-realism/references/motion-cases.md#dove) | Which lock of hair appears as the white wing clears the lens? |
+| [Billiards](zy-cinematic-realism/references/motion-cases.md#billiards) | The table returns. Does the cut catch on the third replay? |
+| [Nocturne 07](zy-cinematic-realism/references/motion-cases.md#nocturne) | Vera plants her foot on a window frame. The wall rolls into a runway. |
+| [No Record Found](zy-cinematic-realism/references/motion-cases.md#missing) | A shadow climbs a trouser leg and casts a shadow of its own. |
+| [Where Shooting Stars Come From](zy-cinematic-realism/references/motion-cases.md#meteor) | You recognized the bent tip. Why did the smith tip the whole bucket? |
 
-<p><img width="49%" src="docs/images/director-style-comparison/stanley-kubrick.webp" alt="Kubrick reference. A frontal view of the evidence wall."> <img width="49%" src="docs/images/director-style-comparison/denis-villeneuve.webp" alt="Villeneuve reference. A lit wall deep inside a dark room."><br><img width="49%" src="docs/images/director-style-comparison/david-fincher.webp" alt="Fincher reference. The detective seen from behind."> <img width="49%" src="docs/images/director-style-comparison/terrence-malick.webp" alt="Malick reference. A low angle near the hand and card."></p>
+[The seven studies](zy-cinematic-realism/references/motion-cases.md) document decisions on 13 earlier clips in written notes. The proposed revisions await new renders. The full notes and both exercises below are in Chinese.
 
-Shown in reading order. Choose a subtle, clear or strong influence while retaining locked action and camera positions. [38 directors](zy-cinematic-realism/references/directors/index.md) · [How strength works](zy-cinematic-realism/references/director-routing.md)
-
-</details>
-
-<a id="model-comparison"></a>
-
-### One black horse, four image models
-
-<p><a href="docs/images/v2/model-compiler-gpt-image-2.webp"><img width="25%" src="docs/images/v2/model-compiler-gpt-image-2.webp" alt="GPT Image 2, armored figure leaning back beside the horse"></a><a href="docs/images/v2/model-compiler-midjourney.webp"><img width="25%" src="docs/images/v2/model-compiler-midjourney.webp" alt="Midjourney, armored figure standing by the horse"></a><a href="docs/images/v2/model-compiler-seedream-5-pro.webp"><img width="25%" src="docs/images/v2/model-compiler-seedream-5-pro.webp" alt="Seedream 5.0 Pro, ocean spray behind the figure"></a><a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="25%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="Nano Banana, black horse and armored figure at the water’s edge"></a></p>
-
-Left to right — **GPT Image 2, Midjourney, Seedream 5.0 Pro, Nano Banana**. Look at how each balances the figure’s pose against the surf. [The original v2.0 comparison](docs/model-comparison.md) records the conditions and limitations.
+**[Nocturne 07 · First-frame and motion prompts for a 15-second take](docs/examples/v3-motion/README.md)** · [45-second chase breakdown](docs/v3-motion.md)
 
 <a id="core-workflows"></a>
 <a id="use-cases"></a>
@@ -129,7 +118,7 @@ Left to right — **GPT Image 2, Midjourney, Seedream 5.0 Pro, Nano Banana**. Lo
 <a id="continuity"></a>
 <a id="prompt-doctor"></a>
 
-## 04　Choose a starting point
+## Choose a starting point
 
 | You have | Try asking | Guide |
 | --- | --- | --- |
@@ -139,6 +128,21 @@ Left to right — **GPT Image 2, Midjourney, Seedream 5.0 Pro, Nano Banana**. Lo
 | Approved artwork | Plan a reverse shot. Add only the missing references. | [Assets](zy-cinematic-realism/references/asset-pack.md) · [Continuity](zy-cinematic-realism/references/continuity-cards.md) |
 | Two takes | Align the cue strikes. Is either take ready for HD? | [Review](zy-cinematic-realism/references/motion-review.md) |
 | One issue | Keep the face and framing. Fix only the bright background. | [Repair](zy-cinematic-realism/references/result-repair.md) |
+
+<a id="historical-director-comparison"></a>
+<a id="director-method"></a>
+<a id="creative-grammar"></a>
+
+<details>
+<summary><strong>Inside the evidence room · Six camera positions</strong></summary>
+
+<p><a href="docs/images/director-style-comparison/baseline.webp"><img width="49%" src="docs/images/director-style-comparison/baseline.webp" alt="Baseline. A detective compares a card with a projected face."></a> <a href="docs/images/director-style-comparison/wong-kar-wai.webp"><img width="49%" src="docs/images/director-style-comparison/wong-kar-wai.webp" alt="Wong Kar-wai reference. A door frame and glass partly obscure the detective."></a></p>
+
+On the left we see what the detective is comparing. On the right we watch through glass, as if standing outside the door. [All six views and prompts](docs/director-style-comparison.md) come from the v1.2 comparison.
+
+Choose a subtle, clear or strong influence while retaining locked action and camera positions. [38 directors](zy-cinematic-realism/references/directors/index.md) · [How strength works](zy-cinematic-realism/references/director-routing.md)
+
+</details>
 
 <a id="model-router"></a>
 
@@ -159,7 +163,7 @@ Left to right — **GPT Image 2, Midjourney, Seedream 5.0 Pro, Nano Banana**. Lo
 <a id="use-chatgpt"></a>
 <a id="install"></a>
 
-## 05　Install or upgrade
+## Install or upgrade
 
 **[Download the v3.0.0 ZIP](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)** · [SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256) · [Release notes](RELEASE_NOTES.md#release-notes-en)
 

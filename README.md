@@ -1,119 +1,107 @@
 <a id="top"></a>
 
-<h1 align="center"><a href="docs/dream-decode-example.md"><img src="docs/brand/dream-director-zh.webp" width="100%" alt="造梦师 3.0 · Dream Director。雨夜末班车上，两位侦探隔着空座沉默。点击查看画风拆解。"></a></h1>
+<a href="docs/model-comparison.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/coast-dark.webp">
+  <img width="100%" src="docs/brand/coast.webp" alt="Dream Director 造梦师。左图，银甲骑士与黑马并肩站在海边。右图，浪花打来，骑士仰身扶着黑马。打开四张原图的对照。">
+</picture></a>
 
-<p align="center"><strong>造梦师 3.0 · ChatGPT / Codex Skill</strong><br>从画风出发，写提示词、做分镜、审片。</p>
+**造梦师 3.0**　ChatGPT 和 Codex 的视觉创作 Skill。用参考图定画风，写提示词、排分镜、审样片。
 
-<p align="center">
-  <a href="https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip"><img src="docs/brand/get-zh.svg" width="108" alt="下载造梦师 v3.0.0 正式版 ZIP"></a>&nbsp;
-  <a href="docs/getting-started.md"><img src="docs/brand/guide-zh.svg" width="96" alt="安装指南"></a>
-</p>
-
-<p align="center"><a href="#quick-start">上手</a> · <a href="#motion">七案</a> · <a href="#showcase">图库</a> · <a href="#advanced">资料库</a> · <a href="README_EN.md">English</a></p>
+**[下载 v3.0.0](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　[安装指南](docs/getting-started.md)　[免安装试用](docs/chat-starter-zh.md)　[短片七案](#motion)　[工具库](#advanced)　[English](README_EN.md)
 
 <a id="input-card"></a>
 <a id="quick-start"></a>
+<a id="model-comparison"></a>
 
-## 01　从封面这班车开始
+### 留下左图的站姿，借右图的浪
 
-两个侦探审讯失败，坐末班车回去。谁都不肯先开口。**只动一道窗外的光，能不能让他们对视一次？**
-
-安装后附上[无字原图](docs/images/hero-night-bus.png)，复制下面这段。想先试试，也可以用[免安装聊天版](docs/chat-starter-zh.md)。
+把封面两张原图按顺序发给造梦师。图一用 [Midjourney 原图](docs/images/v2/model-compiler-midjourney.webp)，图二用 [Nano Banana 原图](docs/images/v2/model-compiler-nano-banana.webp)。
 
 ```text
 请用 $zy-cinematic-realism。
-这张夜班公交图是唯一首帧。
-8 秒，一镜到底，机位留在后排。
+第一张定人物和站姿。骑士贴近黑马，
+银色面甲和马头之间只留一线天空。
+第二张只取浪花，浪从她肩后炸开。
+人和马都站稳，水珠在逆光里散开。
+给我一条 Midjourney V9 竖幅提示词。
+```
+
+<sub>封面选自 [v2.0 四模型对照](docs/model-comparison.md)，另有 [GPT Image 2](docs/images/v2/model-compiler-gpt-image-2.webp) 和 [Seedream 5.0 Pro](docs/images/v2/model-compiler-seedream-5-pro.webp) 两张原图。上面是新练习。</sub>
+
+<a id="showcase"></a>
+<a id="dream-decode"></a>
+
+### 两个人都没回头，怎么让他们对视？
+
+[![雨夜公交，冷绿顶灯下，两个男人隔着空座坐在过道两侧。](docs/brand/night-bus.webp)](docs/images/hero-night-bus.png)
+
+审讯失败。两名侦探坐末班车回家，谁也没开口。车窗上闪过一道光。
+
+<details>
+<summary><strong>拿这张原图做一个 8 秒长镜头</strong></summary>
+
+把[夜班车原图](docs/images/hero-night-bus.png)作为唯一首帧，附上这段要求。
+
+```text
+请用 $zy-cinematic-realism。
+8 秒，一镜到底。机位留在后排。
 两个人都不回头。
-右侧车窗映出两张脸，视线短暂相遇。
-车驶过路灯，倒影淡去。
-保留大片暗部、玻璃雨痕和冷绿顶灯。
+车驶过路灯，右侧玻璃上浮出两张脸。
+两道目光在倒影里相遇，停一拍。
+路灯退到车后，玻璃只剩下雨痕。
+保留冷绿顶灯和大片暗部。
 只给可灵 4.5 提示词。
 ```
 
-这是用封面设计的练习。生成后先静音看一遍。能否在灯光退去前分清两道视线？如果看不清，先只延长反光停留的时间。
+生成后静音看一次。如果两道目光一闪就过去，只延长倒影停留的时间。
 
-<a id="dream-decode"></a>
+</details>
 
 <details>
-<summary><strong>想先做一张静帧？试试把公交车的光带进修表铺</strong></summary>
+<summary>只借车厢的光，换成凌晨的修表铺</summary>
 
 ```text
 请用 $zy-cinematic-realism。
-只借参考图的冷暖、暗部和玻璃反射。
+参考图只管冷暖、暗部和玻璃反射。
 凌晨，修表师在工作台前合上怀表。
 胸像中景，手和表盖上留一点暖光。
 不带入公交、侦探或原来的服装。
 给我 Midjourney V9 提示词。
 ```
 
-[无字参考图](docs/images/hero-night-bus.webp) · [五条视觉规律与画风迁移示例](docs/dream-decode-example.md) · [解梦卡](zy-cinematic-realism/references/decode-card.md)
+[参考原图](docs/images/hero-night-bus.webp)　[拆解五条视觉规律](docs/dream-decode-example.md)　[解梦卡](zy-cinematic-realism/references/decode-card.md)
 
 </details>
+
+<a id="story-to-frame"></a>
+
+### 看到第二张，领舞的人换了
+
+[![三等舱舞会的三张概念图。她先跟着跳，转身拉他走，最后两人在桌边相视而笑。](docs/brand/dance.webp)](docs/titanic-story-to-frame.md)
+
+只看两人交握的手。第一张，他带着她跳。第二张，她先迈步，回头拉他跟上。到了桌边，两个人靠在一起笑了。
+
+[《泰坦尼克号》剧本练习与原图](docs/titanic-story-to-frame.md)　[原创故事《最后一张照片》](docs/last-photo-art-development.md)　[《末班证词》反打](docs/last-bus-testimony-asset-pack.md)
 
 <a id="motion"></a>
 
-## 02　让窗格变成跑道
+## 七部短片，哪些镜头值得留？
 
-[![《第七号夜曲》运镜示意，约 5 秒两侧亮窗竖直，6 秒横置，7 秒再次竖起。](docs/brand/nocturne-roll.webp)](docs/v3-motion.md)
+**《目送》这版，我们放弃了。** 开场误把三格分镜一起放了出来。即使剪掉这一秒，后排的眼睛依然比前排先睁开。等最近的眼睛终于转动，列车已经出了画。
 
-<sub>《第七号夜曲》　／　00:05 — 00:07　／　按窗格朝向绘制的示意图，非影片截帧。</sub>
+[看《目送》失败复盘](zy-cinematic-realism/references/motion-cases.md#farewell)　[再看《共呼吸》，谁接住了乘客的哈欠？](zy-cinematic-realism/references/motion-cases.md#breath)
 
-翻转镜头时，先给观众一件可以盯住的东西。跟着那根金色窗框，直到薇拉的鞋底踩实。同一面墙，就成了她脚下的跑道。
-
-**[15 秒一镜到底，含首帧和视频提示词](docs/examples/v3-motion/README.md)**　·　[45 秒追逐拆解](docs/v3-motion.md)
-
-### 七部短片，七个具体问题
-
-| 镜头笔记 | 看片时先看什么 |
+| 再看一遍 | 留意这一刻 |
 | --- | --- |
-| [白鸽](zy-cinematic-realism/references/motion-cases.md#dove) | 白翼遮住镜头，观众下一眼能找到谁？ |
-| [台球](zy-cinematic-realism/references/motion-cases.md#billiards) | 回到同一张球桌，连播时还会顿一下吗？ |
-| [第七号夜曲](zy-cinematic-realism/references/motion-cases.md#nocturne) | 机位翻转、人变成豹，如何跟住同一条追逐路线？ |
-| [查无此人](zy-cinematic-realism/references/motion-cases.md#missing) | 黑影从地砖爬上裤脚，怎么避免它自己又长出一道影子？ |
-| [流星的由来](zy-cinematic-realism/references/motion-cases.md#meteor) | 认出了弯尖星，观众也看懂了小铁匠为什么倒出整桶星吗？ |
-| [目送](zy-cinematic-realism/references/motion-cases.md#farewell) · **反例** | 三格分镜出现在片头。剪掉第一秒，追视顺序为什么还是错的？ |
-| [共呼吸](zy-cinematic-realism/references/motion-cases.md#breath) | 一次哈欠传到机械巨脸，静音看手机还能读到远处的回应吗？ |
+| [白鸽](zy-cinematic-realism/references/motion-cases.md#dove) | 白翼扫过镜头，先露出哪一缕头发？ |
+| [台球](zy-cinematic-realism/references/motion-cases.md#billiards) | 球桌回到原位，连播三次还有停顿吗？ |
+| [第七号夜曲](zy-cinematic-realism/references/motion-cases.md#nocturne) | 薇拉的鞋底踩实窗框，墙面才转成跑道。 |
+| [查无此人](zy-cinematic-realism/references/motion-cases.md#missing) | 影子沿着裤脚爬上去，自己却多了一道影子。 |
+| [流星的由来](zy-cinematic-realism/references/motion-cases.md#meteor) | 观众记住了星星的弯尖，能说出小铁匠为什么倒出整桶星星吗？ |
 
-[完整七案](zy-cinematic-realism/references/motion-cases.md) 收录 13 条历史样片的文字观察、提示词改写与选片理由。改写片段尚未重新生成。
+[七案手记](zy-cinematic-realism/references/motion-cases.md) 记录了 13 条历史样片的取舍。这里提供文字复盘，改写的镜头还未重新生成。
 
-<a id="showcase"></a>
-<a id="story-to-frame"></a>
-
-## 03　看一场戏如何变成三张图
-
-[![三等舱舞会的三张视觉开发图，依次是跟随舞步、主动拉手、桌边相笑。](docs/brand/dance.webp)](docs/titanic-story-to-frame.md)
-
-**跟着跳 → 拉他走 → 一起笑。** 只看两个人的手，就能读到谁在带领舞步。这三张图来自 v2.5 的《泰坦尼克号》剧本练习。点击画面可查看单张大图和提示词。
-
-[剧本与分镜](docs/titanic-story-to-frame.md)　·　[原创故事《最后一张照片》](docs/last-photo-art-development.md)　·　[《末班证词》从定稿到反打](docs/last-bus-testimony-asset-pack.md)
-
-<a id="historical-director-comparison"></a>
-<a id="director-method"></a>
-<a id="creative-grammar"></a>
-
-### 同一间证据室，站在哪里看？
-
-<p><a href="docs/images/director-style-comparison/baseline.webp"><img width="49%" src="docs/images/director-style-comparison/baseline.webp" alt="基准构图，侦探举着员工卡比对墙上投影"></a> <a href="docs/images/director-style-comparison/wong-kar-wai.webp"><img width="49%" src="docs/images/director-style-comparison/wong-kar-wai.webp" alt="王家卫方法参考，门框和玻璃遮住侦探的一部分"></a></p>
-
-左边先看清侦探在比对什么，右边隔着玻璃看他，更像有人在门外目睹这一刻。[六种视角与完整提示词](docs/director-style-comparison.md) 来自 v1.2 的同场景对照。
-
-<details>
-<summary>再看四种视角 · 库布里克、维伦纽瓦、芬奇、马力克</summary>
-
-<p><img width="49%" src="docs/images/director-style-comparison/stanley-kubrick.webp" alt="库布里克参考，正面展开的证据墙"> <img width="49%" src="docs/images/director-style-comparison/denis-villeneuve.webp" alt="维伦纽瓦参考，远处的亮墙和大片暗室"><br><img width="49%" src="docs/images/director-style-comparison/david-fincher.webp" alt="芬奇参考，背影与投影"> <img width="49%" src="docs/images/director-style-comparison/terrence-malick.webp" alt="马力克参考，低机位靠近手和卡片"></p>
-
-按阅读顺序排列。当前工作流可指定轻微、明确或强烈的参考程度，优先保留你锁定的动作和机位。[38 位导演索引](zy-cinematic-realism/references/directors/index.md) · [参考强度](zy-cinematic-realism/references/director-routing.md)
-
-</details>
-
-<a id="model-comparison"></a>
-
-### 同一匹黑马，四个模型怎么画？
-
-<p><a href="docs/images/v2/model-compiler-gpt-image-2.webp"><img width="25%" src="docs/images/v2/model-compiler-gpt-image-2.webp" alt="GPT Image 2，银甲人物在黑马旁后仰"></a><a href="docs/images/v2/model-compiler-midjourney.webp"><img width="25%" src="docs/images/v2/model-compiler-midjourney.webp" alt="Midjourney，银甲人物站在黑马身侧"></a><a href="docs/images/v2/model-compiler-seedream-5-pro.webp"><img width="25%" src="docs/images/v2/model-compiler-seedream-5-pro.webp" alt="Seedream 5.0 Pro，海浪与银甲人物"></a><a href="docs/images/v2/model-compiler-nano-banana.webp"><img width="25%" src="docs/images/v2/model-compiler-nano-banana.webp" alt="Nano Banana，海岸上的黑马和银甲人物"></a></p>
-
-从左到右为 **GPT Image 2、Midjourney、Seedream 5.0 Pro、Nano Banana**。海岸、黑马、银甲保持一致，人物的姿态和浪花的分量各不相同。[查看 v2.0 原始条件](docs/model-comparison.md)。这组样张仅供比较构图。
+**[《第七号夜曲》15 秒首帧与运镜提示词](docs/examples/v3-motion/README.md)**　[45 秒追逐拆解](docs/v3-motion.md)
 
 <a id="core-workflows"></a>
 <a id="use-cases"></a>
@@ -123,7 +111,7 @@
 <a id="continuity"></a>
 <a id="prompt-doctor"></a>
 
-## 04　按手上的材料找工具
+## 按手上的材料找工具
 
 | 手上有 | 可以直接这样说 | 深入了解 |
 | --- | --- | --- |
@@ -133,6 +121,21 @@
 | 一组定稿 | 下一镜要反打，只补缺少的参考。 | [资产](zy-cinematic-realism/references/asset-pack.md) · [连续性](zy-cinematic-realism/references/continuity-cards.md) |
 | 两条样片 | 对齐出杆那一刻，判断哪条值得上高清。 | [审片](zy-cinematic-realism/references/motion-review.md) |
 | 一处问题 | 构图和脸都保留，只修过亮的背景。 | [局部修复](zy-cinematic-realism/references/result-repair.md) |
+
+<a id="historical-director-comparison"></a>
+<a id="director-method"></a>
+<a id="creative-grammar"></a>
+
+<details>
+<summary><strong>换个机位再看一次 · 证据室的六种拍法</strong></summary>
+
+<p><a href="docs/images/director-style-comparison/baseline.webp"><img width="49%" src="docs/images/director-style-comparison/baseline.webp" alt="基准构图，侦探举着员工卡比对墙上投影"></a> <a href="docs/images/director-style-comparison/wong-kar-wai.webp"><img width="49%" src="docs/images/director-style-comparison/wong-kar-wai.webp" alt="王家卫方法参考，门框和玻璃遮住侦探的一部分"></a></p>
+
+左边先看清侦探在比对什么，右边隔着玻璃看他，更像有人在门外目睹这一刻。[六种视角与完整提示词](docs/director-style-comparison.md) 来自 v1.2 的同场景对照。
+
+当前工作流可指定轻微、明确或强烈的参考程度，优先保留你锁定的动作和机位。[38 位导演索引](zy-cinematic-realism/references/directors/index.md) · [参考强度](zy-cinematic-realism/references/director-routing.md)
+
+</details>
 
 <a id="model-router"></a>
 
@@ -153,7 +156,7 @@
 <a id="use-chatgpt"></a>
 <a id="install"></a>
 
-## 05　安装与升级
+## 安装与升级
 
 **[下载 v3.0.0 完整安装包](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip)**　·　[SHA-256](https://github.com/popopo-99/zy-cinematic-realism/releases/download/v3.0.0/zy-cinematic-realism-v3.0.0.zip.sha256)　·　[版本说明](RELEASE_NOTES.md)
 
