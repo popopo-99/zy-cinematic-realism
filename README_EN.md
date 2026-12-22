@@ -16,54 +16,61 @@ I’m ZY, a designer and animator. I built **Dream Director** for ChatGPT and Co
 Victor buys a painting. By the end of this scene in his private gallery, I wanted him inside the frame.
 
 <p align="center">
-  <a href="docs/films/frames/night-panther-portrait.webp"><img width="100%" src="docs/films/frames/night-panther-portrait.webp" alt="Victor looks up at a black panther in a gilt frame."></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/films/frames/night-panther-portrait.webp">
+    <img width="100%" src="docs/films/watch/night-panther-portrait.webp" alt="Victor looks up at a black panther in a gilt frame.">
+  </picture>
 </p>
 
 **00:50**　Victor looks up at the panther. A gilt frame holds it in place.
 
 <p align="center">
-  <a href="docs/films/frames/night-panther-standoff.webp"><img width="100%" src="docs/films/frames/night-panther-standoff.webp" alt="Beyond the panther’s paw and the broken glass, Victor backs up against the window."></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/films/frames/night-panther-standoff.webp">
+    <img width="100%" src="docs/films/watch/night-panther-standoff.webp" alt="Beyond the panther’s paw and the broken glass, Victor backs up against the window.">
+  </picture>
 </p>
 
 **01:32**　Look to the right again. The window frames Victor now.
 
-Here’s the editing question I’d send Dream Director along with these two stills.
+Here’s the editing question I’d send Dream Director with these two shots.
 
 > I want the audience to spot the panther in the room a few seconds before Victor does. I have room for one more shot. Where would you hide the panther?
 
 **[See the shot I used →](docs/films/nocturne_EN.md)**
 
-## Six more shorts
+## Shorts and production notes
 
-Open any frame or title for the full takes and my editing notes.
-
-### What happens if a reaction comes half a beat late?
-
-<p align="center">
-  <a href="docs/films/watching_EN.md"><img width="32%" src="docs/films/frames/watching-6_1.webp" alt="Watching It Go"></a>
-  <a href="docs/films/shared-breath_EN.md"><img width="32%" src="docs/films/watch/yawn.webp" alt="Shared Breath"></a>
-  <a href="docs/films/shooting-stars_EN.md"><img width="31.53%" src="docs/films/frames/christmas-16_5.webp" alt="Where Shooting Stars Come From"></a>
-</p>
-
-[**Watching It Go**](docs/films/watching_EN.md)　The train is gone by the time the eye turns. I stopped at the test render.
-
-[**Shared Breath**](docs/films/shared-breath_EN.md)　Can the steel face outside stifle a yawn?
-
-[**Where Shooting Stars Come From**](docs/films/shooting-stars_EN.md)　The girl smiles. Did the little smith see it?
-
-### What catches your eye on a phone?
-
-<p align="center">
-  <a href="docs/films/no-record_EN.md"><img width="32%" src="docs/films/frames/no-record-hand-14_9.webp" alt="No Record Found"></a>
-  <a href="docs/films/white-dove_EN.md"><img width="32%" src="docs/films/frames/white-dove-13_25.webp" alt="White Dove"></a>
-  <a href="docs/films/billiards_EN.md"><img width="32%" src="docs/films/frames/billiards-aim-3_75.webp" alt="Billiards"></a>
-</p>
-
-[**No Record Found**](docs/films/no-record_EN.md)　The man keeps reading. His shadow makes a run for it.
-
-[**White Dove**](docs/films/white-dove_EN.md)　As the flock parts, a figure appears in the space between the birds.
-
-[**Billiards**](docs/films/billiards_EN.md)　Cover the row of lamps. Do you still look at the cue ball first?
+<table>
+<tr>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/watching_EN.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="A late glance misses the train."><br><strong>Watching It Go</strong></a><br>
+    <sub>Eyelines</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/shared-breath_EN.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="A yawn passes from the train to a metal giant."><br><strong>Shared Breath</strong></a><br>
+    <sub>Timing</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/shooting-stars_EN.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="A girl smiles at the crooked star on the tree."><br><strong>Where Shooting Stars Come From</strong></a><br>
+    <sub>The star</sub>
+  </td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/no-record_EN.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="A man keeps reading while his shadow runs away."><br><strong>No Record Found</strong></a><br>
+    <sub>Shadows</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/white-dove_EN.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="A flock of doves outlines a man."><br><strong>White Dove</strong></a><br>
+    <sub>Silhouette</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/billiards_EN.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="A row of lights leads the eye to the cue ball."><br><strong>Billiards</strong></a><br>
+    <sub>Looping</sub>
+  </td>
+</tr>
+</table>
 
 <a id="quick-start"></a>
 <a id="input-card"></a>

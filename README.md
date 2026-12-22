@@ -16,54 +16,61 @@
 维克托买了一幅画。我想让他在自己的收藏室里，慢慢变成画里的人。
 
 <p align="center">
-  <a href="docs/films/frames/night-panther-portrait.webp"><img width="100%" src="docs/films/frames/night-panther-portrait.webp" alt="维克托仰头看画，金色画框里的黑豹低头望向他。"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/films/frames/night-panther-portrait.webp">
+    <img width="100%" src="docs/films/watch/night-panther-portrait.webp" alt="维克托仰头看画，金色画框里的黑豹低头望向他。">
+  </picture>
 </p>
 
 **00:50**　维克托看着画框里的黑豹。
 
 <p align="center">
-  <a href="docs/films/frames/night-panther-standoff.webp"><img width="100%" src="docs/films/frames/night-panther-standoff.webp" alt="镜头贴着黑豹的前爪，碎玻璃另一头是退到窗边的维克托。"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/films/frames/night-panther-standoff.webp">
+    <img width="100%" src="docs/films/watch/night-panther-standoff.webp" alt="镜头贴着黑豹的前爪，碎玻璃另一头是退到窗边的维克托。">
+  </picture>
 </p>
 
 **01:32**　再看窗框，里面是维克托。
 
-我会把这两帧发给造梦师，问它一个问题。
+我会把这两个镜头发给造梦师，问它一个问题。
 
 > 黑豹已经进屋了。我想让观众比维克托早几秒发现它。中间只能加一镜，你会怎么拍？
 
 **[看我拍的那一镜 →](docs/films/nocturne.md)**
 
-## 另外六部短片
+## 短片与拍摄笔记
 
-点开画面，就能看样片和拍摄笔记。
-
-### 一个动作，晚半拍会怎样？
-
-<p align="center">
-  <a href="docs/films/watching.md"><img width="32%" src="docs/films/frames/watching-6_1.webp" alt="目送"></a>
-  <a href="docs/films/shared-breath.md"><img width="32%" src="docs/films/watch/yawn.webp" alt="共呼吸"></a>
-  <a href="docs/films/shooting-stars.md"><img width="31.53%" src="docs/films/frames/christmas-16_5.webp" alt="流星的由来"></a>
-</p>
-
-[**目送**](docs/films/watching.md)　眼珠转过去时，车已经走了。
-
-[**共呼吸**](docs/films/shared-breath.md)　窗外那张铁脸能忍住哈欠吗？
-
-[**流星的由来**](docs/films/shooting-stars.md)　女孩笑了，小铁匠看见了吗？
-
-### 缩到手机上，第一眼看见什么？
-
-<p align="center">
-  <a href="docs/films/no-record.md"><img width="32%" src="docs/films/frames/no-record-hand-14_9.webp" alt="查无此人"></a>
-  <a href="docs/films/white-dove.md"><img width="32%" src="docs/films/frames/white-dove-13_25.webp" alt="白鸽"></a>
-  <a href="docs/films/billiards.md"><img width="32%" src="docs/films/frames/billiards-aim-3_75.webp" alt="台球"></a>
-</p>
-
-[**查无此人**](docs/films/no-record.md)　读报的人没动，影子跑了。
-
-[**白鸽**](docs/films/white-dove.md)　白鸽散开，正好空出一个人。
-
-[**台球**](docs/films/billiards.md)　遮住吊灯，还会先看白球吗？
+<table>
+<tr>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/watching.md"><img width="100%" src="docs/films/frames/watching-6_1.webp" alt="眼睛转过去时，列车已经走远。"><br><strong>目送</strong></a><br>
+    <sub>视线错位</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/shared-breath.md"><img width="100%" src="docs/films/watch/yawn.webp" alt="车里的哈欠传给窗外的机械巨人。"><br><strong>共呼吸</strong></a><br>
+    <sub>反应节奏</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/shooting-stars.md"><img width="98.53%" src="docs/films/frames/christmas-16_5.webp" alt="女孩望着树顶那颗有一个歪角的星星。"><br><strong>流星的由来</strong></a><br>
+    <sub>道具伏笔</sub>
+  </td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/no-record.md"><img width="100%" src="docs/films/frames/no-record-hand-14_9.webp" alt="读报的人没动，影子跑了。"><br><strong>查无此人</strong></a><br>
+    <sub>影子叙事</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/white-dove.md"><img width="100%" src="docs/films/frames/white-dove-13_25.webp" alt="白鸽飞散，露出人的轮廓。"><br><strong>白鸽</strong></a><br>
+    <sub>负形构图</sub>
+  </td>
+  <td width="33%" align="center" valign="top">
+    <a href="docs/films/billiards.md"><img width="100%" src="docs/films/frames/billiards-aim-3_75.webp" alt="视线沿着吊灯落在白球上。"><br><strong>台球</strong></a><br>
+    <sub>循环剪辑</sub>
+  </td>
+</tr>
+</table>
 
 <a id="quick-start"></a>
 <a id="input-card"></a>
